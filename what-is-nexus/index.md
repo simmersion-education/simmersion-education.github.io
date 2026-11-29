@@ -1,12 +1,12 @@
 # What is Nexus?
 
-> In a world where AI does the calculating, Nexus trains the judgement.
+Nexus trains decision making in a technical world.
+
+> Conquer difficulties, not people. Problem-solving is the real battle.
 
 Nexus is a facilitated multiplayer starship crew simulation from [Simmersion Education](https://simmersion.education/). Cadets take part as themselves, working together as the crew of a simulated starship — not as made-up characters.
 
 It is a structured, immersive mission, not a worksheet and not a role-playing game. Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. The game engine supports the mission; it does not replace the human guide.
-
-Problem-solving is the real battle, not fighting people.
 
 - Try the free practice run: [Cadet Training on the public demo](https://nexus.simmersion.education/)
 - Register interest: [ed@edventures.uk](mailto:ed@edventures.uk)
@@ -118,7 +118,7 @@ No. Cadets take part as themselves, in a crew aboard a simulated starship. Peopl
 
 ### What do they actually learn?
 
-Crews practise systems thinking on interconnected ship systems; reading data and using judgement; investigating faults; and teamwork and communication. They also use real ideas from maths and physics where the ship needs them, including flight that uses thrust, coast and braking. The line we use is: in a world where AI does the calculating, Nexus trains the judgement. Problem-solving is the real battle, not fighting people.
+Crews practise systems thinking on interconnected ship systems; reading data and using judgement; investigating faults; and teamwork and communication. They also use real ideas from maths and physics where the ship needs them, including flight that uses thrust, coast and braking. The lines we use are: Nexus trains decision making in a technical world. Conquer difficulties, not people. Problem-solving is the real battle.
 
 ### How does a session run? Is it online or in person?
 
