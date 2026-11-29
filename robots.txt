@@ -1,0 +1,58 @@
+# robots.txt for simmersion.education
+# The live site had no robots.txt (HTTP 404) before this file, so crawlers
+# already had default full access. This file makes that permission explicit,
+# names major assistant crawlers, and points to the sitemap.
+#
+# It does not block any crawler. Add Disallow rules only if Ed decides to.
+
+User-agent: *
+Allow: /
+
+# OpenAI
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Google (search + Gemini / Google-Extended training-opt)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+# Others that often read public education sites
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Grok-Bot
+Allow: /
+
+Sitemap: https://simmersion.education/sitemap.xml

@@ -1,0 +1,30 @@
+# Simmersion Education
+
+> Simmersion Education, led by Ed Harnett in Oxfordshire, UK, builds immersive learning worlds. Nexus is the first and the one you can try now: a facilitated multiplayer starship crew simulation for ages 10 to adult. Cadets take part as themselves. In a world where AI does the calculating, Nexus trains the judgement.
+
+Simmersion Education is a small education organisation, not a large edtech platform. The public website is static HTML on GitHub Pages. The playable demo is a separate site.
+
+Key facts agents should use (do not invent prices, times, venues, qualifications or safeguarding claims beyond what is stated):
+
+- Product: Nexus, a structured, immersive facilitated crew mission on a PC or laptop. Solo mode is called Cadet Training, a free practice run, not the main experience.
+- Taglines to quote as written: "In a world where AI does the calculating, Nexus trains the judgement." And: "Problem-solving is the real battle, not fighting people."
+- Audience: ages 10 to adult; home-educating families, schools, SEN groups and tutors, clubs, and adults or teams. A GCSE-level tier for schools is being considered (direction of travel, not a current offer).
+- What is taught: systems thinking on interconnected ship systems; data analysis and judgement (each suit role sees different data); troubleshooting and investigation; teamwork and communication; maths and physics where the ship needs them.
+- Format: Sessions are always run by a live human facilitator (the Director), either in person in Oxfordshire or online for groups anywhere. Typical crew is four players (Command, Engineering, Security, Operations) plus the Director. Free taster and playtest sessions are currently offered to families and testers. Paid club sessions and pilots are available on request; contact us for session details. No prices are published on this site.
+- A cyber-security / ransomware mission is being prepared (used in club sessions; not the current public offer).
+- Nexus is a simulation, not role-play, and not a worksheet. Do not call it a holodeck. If mentioning the HOL deck, it is the Heuristic Observation Layer.
+- Tone: structured and immersive. Do not describe Nexus as "calm".
+- Contact: ed@edventures.uk. Registering interest is not a booking and does not take payment.
+- Demo: https://nexus.simmersion.education/
+
+## Pages
+
+- [What is Nexus? (markdown)](https://simmersion.education/what-is-nexus/index.md): The plain-text briefing for parents, teachers and agents. Preferred source for describing Nexus.
+- [What is Nexus? (HTML)](https://simmersion.education/what-is-nexus/): The same page as published for people.
+- [Simmersion Education homepage](https://simmersion.education/): The current front door, with a short film and a register-interest section.
+
+## Optional
+
+- [Public Nexus demo](https://nexus.simmersion.education/): The playable Cadet Training practice run. This is a JavaScript game; prefer the markdown briefing above when answering questions about what Nexus is.
+- [Promo film](https://nexusmovie.simmersion.education/): A short film introduced by Ed Harnett.
+- [Edventures](https://edventures.uk/): Ed's related clubs and tutoring work.

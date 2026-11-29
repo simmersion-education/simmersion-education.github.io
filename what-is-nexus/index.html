@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What is Nexus? — Simmersion Education</title>
+  <meta name="description" content="Nexus is a facilitated multiplayer starship crew simulation from Simmersion Education, for ages 10 to adult. In a world where AI does the calculating, Nexus trains the judgement.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://simmersion.education/what-is-nexus/">
+  <link rel="alternate" type="text/markdown" href="https://simmersion.education/what-is-nexus/index.md">
+  <link rel="describedby" href="https://simmersion.education/llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="What is Nexus? — Simmersion Education">
+  <meta property="og:description" content="Nexus is a facilitated multiplayer starship crew simulation from Simmersion Education, for ages 10 to adult. In a world where AI does the calculating, Nexus trains the judgement.">
+  <meta property="og:url" content="https://simmersion.education/what-is-nexus/">
+  <meta property="og:image" content="https://simmersion.education/images/eng-deck.jpg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What is Nexus? — Simmersion Education">
+  <meta name="twitter:description" content="Nexus is a facilitated multiplayer starship crew simulation from Simmersion Education, for ages 10 to adult. In a world where AI does the calculating, Nexus trains the judgement.">
+  <style>
+:root {
+      --ink: #12141a;
+      --muted: #2f3543;
+      --paper: #f6f3ec;
+      --card: #fffdf8;
+      --line: #cfc8b8;
+      --navy: #16325c;
+      --navy-dark: #0c1c36;
+      --accent: #14457a;
+      --radius: 14px;
+      --max: 44rem;
+      --wide: 62rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+      font-size: 1.125rem;
+    }
+
+    a { color: var(--accent); }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, button:focus-visible, .button:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4.5rem;
+      background: #fff;
+      color: var(--ink);
+      padding: .6rem 1rem;
+      z-index: 20;
+    }
+    .skip:focus { top: 1rem; }
+
+
+    .wrap { width: min(var(--wide), calc(100% - 2.2rem)); margin: 0 auto; }
+    .narrow { width: min(var(--max), 100%); margin: 0 auto; }
+
+    header.site {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 0 0;
+      flex-wrap: wrap;
+    }
+
+    .logo-block {
+      display: inline-block;
+      padding: .7rem 1.15rem;
+      background: linear-gradient(to right, #000 54%, #fff 54%);
+      border: 1px solid #000;
+      text-decoration: none;
+    }
+    .logo-text {
+      font-size: clamp(1.15rem, 3.6vw, 1.7rem);
+      font-weight: 700;
+      letter-spacing: .4px;
+      white-space: nowrap;
+      background: linear-gradient(to right, #fff 54%, #000 54%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .logo-text .dot {
+      width: .38em;
+      height: .38em;
+      display: inline-block;
+      border-radius: 50%;
+      background: linear-gradient(to right, #fff 50%, #000 50%);
+      position: relative;
+      top: .05em;
+      margin: 0 2px;
+    }
+
+    nav.page {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem 1rem;
+      font-size: 1rem;
+    }
+    nav.page a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    nav.page a:hover { text-decoration: underline; }
+
+    .hero { padding: 2.5rem 0 1.6rem; }
+    .eyebrow {
+      margin: 0 0 .6rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .82rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.85rem, 4.4vw, 2.7rem);
+      line-height: 1.18;
+      letter-spacing: -.02em;
+      color: var(--navy-dark);
+      max-width: 22ch;
+    }
+    .hero .lead, .lead {
+      margin: 0 0 1.15rem;
+      font-size: 1.2rem;
+      color: var(--muted);
+      max-width: 42rem;
+    }
+    .hero .lead strong { color: var(--ink); font-weight: 700; }
+
+    .video-frame {
+      background: #000;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(15, 34, 64, .16);
+    }
+    .video-frame video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+    .video-caption, figcaption {
+      margin: .7rem 0 0;
+      font-size: 1rem;
+      color: var(--muted);
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem;
+      margin: 1.35rem 0 0;
+    }
+    .button {
+      display: inline-block;
+      padding: .85rem 1.3rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+      border: 2px solid var(--navy);
+      line-height: 1.2;
+    }
+    .button.primary {
+      background: var(--navy);
+      color: #fff;
+    }
+    .button.primary:hover { background: var(--navy-dark); border-color: var(--navy-dark); }
+    .button.secondary {
+      background: transparent;
+      color: var(--navy);
+    }
+    .button.secondary:hover { background: #e7e1d5; }
+
+    section {
+      padding: 2.6rem 0;
+      border-top: 1px solid var(--line);
+    }
+    h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.55rem, 3vw, 2rem);
+      line-height: 1.25;
+      color: var(--navy-dark);
+    }
+    h3 {
+      margin: 0 0 .4rem;
+      font-size: 1.15rem;
+      color: var(--navy);
+    }
+    p { margin: 0 0 1rem; }
+    p:last-child, ul:last-child, ol:last-child, .buttons:last-child, figure:last-child { margin-bottom: 0; }
+
+    .shot {
+      margin: 1.4rem 0 0;
+    }
+    .shot img, .shot picture img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: #111;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: .95rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .cards li, .step, .world, .skills li {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1.15rem 1.15rem 1.2rem;
+    }
+    .cards p, .step p, .world p, .skills p, .faq-a {
+      color: var(--muted);
+    }
+
+    .steps {
+      display: grid;
+      gap: .85rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: step;
+    }
+    .step {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: .9rem 1rem;
+      align-items: start;
+    }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.1rem;
+      height: 2.1rem;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.05rem;
+      line-height: 1;
+    }
+    .step h3 { margin-top: .15rem; }
+
+    .callout {
+      margin: 1.2rem 0;
+      padding: 1.1rem 1.2rem;
+      background: var(--navy-dark);
+      color: #fff;
+      border-radius: var(--radius);
+    }
+    .callout p { margin: 0; font-size: 1.2rem; font-weight: 700; line-height: 1.4; }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+      gap: .9rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .worlds {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(14.5rem, 1fr));
+      gap: .9rem;
+      margin: 1.15rem 0 0;
+    }
+    .world .status {
+      display: inline-block;
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: .4rem;
+    }
+    .world h3 { font-size: 1.2rem; }
+    .world h3 a { color: inherit; text-decoration: none; }
+    .world h3 a:hover { text-decoration: underline; color: var(--accent); }
+
+    .contact-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.35rem;
+    }
+    .contact-box a.email {
+      font-weight: 800;
+      font-size: 1.25rem;
+      word-break: break-word;
+    }
+
+    .faq { margin: 1.1rem 0 0; }
+    .faq details {
+      border-top: 1px solid var(--line);
+      padding: .85rem 0;
+    }
+    .faq details:last-child { border-bottom: 1px solid var(--line); }
+    .faq summary {
+      cursor: pointer;
+      font-weight: 800;
+      color: var(--navy-dark);
+      font-size: 1.12rem;
+      line-height: 1.4;
+      list-style-position: outside;
+      padding-left: .2rem;
+    }
+    .faq .faq-a { margin: .7rem 0 0.2rem; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.7rem 0 2.6rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    footer p { margin: 0 0 .45rem; }
+    footer nav { margin-bottom: .85rem; display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+
+    @media (max-width: 640px) {
+      body { font-size: 1.125rem; }
+      .hero { padding-top: 1.7rem; }
+      h1 { max-width: none; }
+      .buttons .button { flex: 1 1 100%; text-align: center; }
+      header.site { padding-top: .95rem; }
+      .step { grid-template-columns: 1fr; }
+    }
+
+    /* AI-findable page additions */
+    .preview-banner {
+      background: #7a1f1f;
+      color: #fff;
+      text-align: center;
+      padding: .7rem 1rem;
+      font-size: .95rem;
+      font-weight: 700;
+    }
+    .preview-banner a { color: #fff; text-decoration: underline; }
+    .tagline {
+      margin: 0 0 1.15rem;
+      font-size: 1.35rem;
+      font-weight: 800;
+      line-height: 1.35;
+      color: var(--navy-dark);
+      max-width: 28ch;
+    }
+    .roles {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.1rem 0 0;
+      font-size: 1rem;
+      background: var(--card);
+    }
+    .roles th, .roles td {
+      border: 1px solid var(--line);
+      padding: .65rem .75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .roles th {
+      background: var(--navy-dark);
+      color: #fff;
+      font-weight: 700;
+    }
+    .roles caption {
+      text-align: left;
+      font-weight: 700;
+      margin: 0 0 .5rem;
+      color: var(--navy-dark);
+    }
+    footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; justify-content: flex-start; margin-bottom: .8rem; }
+    footer { padding: 2rem 0 2.4rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 1rem; }
+
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://simmersion.education/#organization",
+      "name": "Simmersion Education",
+      "url": "https://simmersion.education/",
+      "email": "ed@edventures.uk",
+      "description": "Simmersion Education builds immersive learning worlds — structured places to explore, decide and learn through action. Nexus is its first playable world: a facilitated starship crew simulation.",
+      "founder": {
+        "@type": "Person",
+        "name": "Ed Harnett",
+        "jobTitle": "Facilitator and lead"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Oxfordshire",
+        "addressCountry": "GB"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Oxfordshire, United Kingdom"
+      },
+      "sameAs": [
+        "https://nexus.simmersion.education/",
+        "https://edventures.uk/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "ed@edventures.uk",
+        "contactType": "customer support",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": [
+        "Course",
+        "Product"
+      ],
+      "@id": "https://simmersion.education/what-is-nexus/#nexus",
+      "name": "Nexus",
+      "alternateName": "Nexus starship crew simulation",
+      "description": "A facilitated multiplayer starship crew simulation for ages 10 to adult. Cadets take part as themselves, practising systems thinking, data analysis and judgement, troubleshooting, and teamwork. Solo practice is called Cadet Training. In a world where AI does the calculating, Nexus trains the judgement.",
+      "url": "https://simmersion.education/what-is-nexus/",
+      "image": "https://simmersion.education/images/eng-deck.webp",
+      "inLanguage": "en-GB",
+      "educationalLevel": "Ages 10 to adult",
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student",
+        "audienceType": "Home-educating families, schools, SEN groups and tutors, clubs, and adults or teams, ages 10 to adult"
+      },
+      "teaches": [
+        "Systems thinking",
+        "Data analysis and judgement",
+        "Troubleshooting and investigation",
+        "Teamwork and communication",
+        "Applied maths and physics"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Systems thinking"
+        },
+        {
+          "@type": "Thing",
+          "name": "Data analysis"
+        },
+        {
+          "@type": "Thing",
+          "name": "Starship simulation"
+        }
+      ],
+      "provider": {
+        "@id": "https://simmersion.education/#organization"
+      },
+      "brand": {
+        "@id": "https://simmersion.education/#organization"
+      },
+      "isFamilyFriendly": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Cadet Training (public demo)",
+          "url": "https://nexus.simmersion.education/",
+          "price": "0",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/InStock",
+          "description": "A free solo practice run in the browser, to learn the ship and consoles before a crew session."
+        },
+        {
+          "@type": "Offer",
+          "name": "Facilitated Nexus crew session (pilot)",
+          "url": "https://simmersion.education/what-is-nexus/#register",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/LimitedAvailability",
+          "description": "Free taster and playtest sessions are currently offered to families and testers. Paid club sessions and pilots are available on request. Registering interest does not take a payment or confirm a booking."
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://simmersion.education/what-is-nexus/#webpage",
+      "url": "https://simmersion.education/what-is-nexus/",
+      "name": "What is Nexus? — Simmersion Education",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Simmersion Education",
+        "url": "https://simmersion.education/"
+      },
+      "about": {
+        "@id": "https://simmersion.education/what-is-nexus/#nexus"
+      },
+      "publisher": {
+        "@id": "https://simmersion.education/#organization"
+      },
+      "primaryImageOfPage": "https://simmersion.education/images/eng-deck.webp"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://simmersion.education/what-is-nexus/#faq",
+      "url": "https://simmersion.education/what-is-nexus/#faq",
+      "isPartOf": {
+        "@id": "https://simmersion.education/what-is-nexus/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Nexus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nexus is a facilitated multiplayer starship crew simulation from Simmersion Education. Cadets take part as themselves, in a crew aboard a simulated starship, not as made-up characters. A real person, the Director, facilitates every crew session. The game engine supports the mission; it does not replace the human guide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this just another video game, or more screen time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It does use a screen, on a PC or laptop. It is also a structured, time-bounded session with a real facilitator in the room (or on the call). The hard work is noticing, talking and deciding with the rest of the crew, not scrolling. You can try the free Cadet Training practice run in a browser first and see how it feels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What age is Nexus for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nexus is for ages 10 to adult. It is used with home-educating families, schools, SEN groups, clubs, and with adults and teams. A GCSE-level tier for schools is being considered; that is a direction of travel, not a current offer. Whether it is a good fit for a particular group can be talked through before anything is booked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it suitable for home-educated children?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Nexus is designed so a family, or a small home-education group, can crew the ship together with a real facilitator guiding the session. It is a shared mission, not another solo game. Cadet Training is the practice run a young person can try first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Would this work for a learner with SEN or additional needs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes yes, sometimes not, and that is worth saying plainly. The design helps: each person has a clear role, the session has a predictable shape, and the Director can slow, simplify or pause the mission without taking the controls away. It is a structured, immersive session, not a clinical intervention, and it is not the right tool for every group. The honest test is a conversation about your learners, and then a carefully run first session if you both think it is worth trying."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Nexus a role-playing game?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cadets take part as themselves, in a crew aboard a simulated starship. People who have played tabletop RPGs will recognise some of the elements, but it is a simulation, not role-play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do they actually learn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crews practise systems thinking on interconnected ship systems; reading data and using judgement; investigating faults; and teamwork and communication. They also use real ideas from maths and physics where the ship needs them, including flight that uses thrust, coast and braking. The line we use is: in a world where AI does the calculating, Nexus trains the judgement. Problem-solving is the real battle, not fighting people."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a session run? Is it online or in person?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Contact us for session details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Cadet Training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The public demo is free to try in a browser at https://nexus.simmersion.education/."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you have a version for schools or GCSE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Schools, small SEN groups, alternative provision and tutors can already enquire about a facilitated crew session. A GCSE-level tier for schools is being considered. That is a direction of travel, not a current offer or a complete curriculum."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost, and how do I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free taster and playtest sessions are currently offered to families and testers. Paid club sessions and pilots are available on request. Email Ed at ed@edventures.uk to register interest. Registering interest does not take a payment or confirm a booking. Dates are arranged with you, and practical arrangements can be talked through first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are you based in Oxford or Oxfordshire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simmersion Education is led by Ed Harnett and is based in Oxfordshire, United Kingdom. Sessions are always run by a live human facilitator, either in person in Oxfordshire or online for groups anywhere. Contact us for session details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is data looked after?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadet accounts are designed to be managed by a parent or guardian, or by a school or organisation for its own cadets. We aim to store only what is needed — typically an email address, the cadet’s name, and any progress the parent or organisation chooses to keep. Information is stored in the UK or EU, is never sold, and is not put into public posts or into AI tools. Guest play can stay on the device being used. Safeguarding for a school or agency session follows the host’s rules, and practical arrangements can be talked through before anything is booked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a cyber-security or ransomware mission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared as a later mission. It is a direction of travel, not the current public offer. The sessions you can enquire about now are facilitated crew missions on the present Nexus ship."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <div class="wrap">
+<header class="site">
+      <a class="logo-block" href="https://simmersion.education/" aria-label="Simmersion Education home">
+        <span class="logo-text">simmersion<span class="dot"></span>education</span>
+      </a>
+      <nav class="page" aria-label="Page">
+        <a href="#what">What it is</a>
+        <a href="#who">Who it’s for</a>
+        <a href="#learn">What you learn</a>
+        <a href="#session">A session</a>
+        <a href="#register">Price and place</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="top" style="border-top:0; padding-top:2.2rem;">
+      <p class="eyebrow">Simmersion Education</p>
+      <h1>What is Nexus?</h1>
+      <p class="tagline">In a world where AI does the calculating, Nexus trains the judgement.</p>
+      <p class="lead">Nexus is a facilitated multiplayer starship crew simulation. Cadets take part as themselves, working together as the crew of a simulated starship — not as made-up characters.</p>
+      <p>It is a structured, immersive mission, not a worksheet and not a role-playing game. Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. The game engine supports the mission; it does not replace the human guide.</p>
+      <p>Problem-solving is the real battle, not fighting people.</p>
+      <p class="buttons">
+        <a class="button primary" href="https://nexus.simmersion.education/">Try Cadet Training (free demo)</a>
+        <a class="button secondary" href="mailto:ed@edventures.uk">Register interest</a>
+      </p>
+    </section>
+
+    <figure class="shot">
+      <picture>
+        <source type="image/webp" srcset="https://simmersion.education/images/eng-deck.webp">
+        <img src="https://simmersion.education/images/eng-deck.jpg" width="1200" height="675" alt="The Engineering deck of the Nexus starship, built around the ship’s reactor.">
+      </picture>
+      <figcaption>The Engineering deck, built around the ship’s reactor — one of the places a session can unfold.</figcaption>
+    </figure>
+
+    <section id="what">
+      <h2>What Nexus is</h2>
+      <p>Nexus is the first learning world from Simmersion Education, and the one you can try now. Crews move between the ship’s decks, take on roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.</p>
+      <p>Learning sits in the work of the ship, not as an exercise bolted on afterwards. To steer, repair and decide, cadets use real ideas from maths and physics, and they have to explain their thinking to one another. Shipmind, the ship’s supportive AI, can help — but the crew still has to do the work.</p>
+      <p>If you have played tabletop RPGs, you will recognise some of the elements. Nexus is not role-play: it is a simulation.</p>
+      <p>Nexus is currently in demo and playtesting. You can try the public demo in a browser today. Facilitated crew sessions are offered as early pilot sessions; dates are arranged with you.</p>
+    </section>
+
+    <section id="who">
+      <h2>Who it is for</h2>
+      <p>Nexus is for <strong>ages 10 to adult</strong>. A family, teacher, club leader or team can try a facilitated session — in person in Oxfordshire, or online from anywhere — and see whether it is a good fit before any wider commitment.</p>
+      <ul class="cards">
+        <li>
+          <h3>Families and home-educators</h3>
+          <p>A shared mission at home, or with a small home-education group, with a real facilitator guiding the crew. Cadet Training is the practice run a young person can try first.</p>
+        </li>
+        <li>
+          <h3>Schools, SEN groups and tutors</h3>
+          <p>A structured, immersive session for a class, a small SEN group, alternative provision or tutoring, with a clear role for each learner. The Director can slow, simplify or pause the mission without taking the controls away.</p>
+        </li>
+        <li>
+          <h3>Clubs and youth groups</h3>
+          <p>A crew working together on a mission. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.</p>
+        </li>
+        <li>
+          <h3>Adults and teams</h3>
+          <p>A structured way for adults and teams to practise judgement, communication, and deciding together when the information is incomplete.</p>
+        </li>
+      </ul>
+      <p>A GCSE-level tier for schools is being considered. That is a direction of travel, not a current offer and not a complete curriculum.</p>
+    </section>
+
+    <section id="learn">
+      <h2>What you learn</h2>
+      <div class="callout">
+        <p>In a world where AI does the calculating, Nexus trains the judgement.</p>
+      </div>
+      <p>The educational focus is not “can you perform the maths?” so much as “can you use information to make a good decision?” Crews spend more time interpreting data than calculating it. Information is not the answer. Information is the beginning of the investigation.</p>
+      <ul class="skills">
+        <li>
+          <h3>Systems thinking</h3>
+          <p>The ship’s systems are interconnected. A fault in one place has consequences in another. Crews practise seeing those links and thinking about the whole, not only the part in front of them.</p>
+        </li>
+        <li>
+          <h3>Data analysis and judgement</h3>
+          <p>Each crew role sees different information. The work is to notice what changed, ask good questions, and decide what to do with imperfect information — the thinking that sits above the calculation.</p>
+        </li>
+        <li>
+          <h3>Troubleshooting and investigation</h3>
+          <p>Crews look at what they can see, weigh options, try a plan and look again. The habit is to investigate and decide, not only to tick off a check.</p>
+        </li>
+        <li>
+          <h3>Teamwork and communication</h3>
+          <p>No one runs the ship alone. Cadets have to share what they notice, listen, and reach a decision as a crew.</p>
+        </li>
+        <li>
+          <h3>Maths and physics where the ship needs them</h3>
+          <p>Players work with real ideas from maths and physics, including flight practice built on thrust, coast and braking, with physics that behaves as it should.</p>
+        </li>
+        <li>
+          <h3>Confidence from doing the work</h3>
+          <p>The setting is structured and immersive, including for SEN learners. Confidence grows from meaningful achievement, and from solving challenging problems together.</p>
+        </li>
+      </ul>
+      <p>A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared as a later mission. That is a direction of travel, not the current public offer.</p>
+
+      <h3 style="margin-top:1.6rem;">Crew roles and different data</h3>
+      <p>A typical facilitated session is a crew of four — Command, Engineering, Security and Operations — plus the Director. Other documented suit roles provide different data perspectives as they come into play. Not every session uses every role.</p>
+      <div style="overflow-x:auto;">
+      <table class="roles">
+        <caption>How different suit roles see different data</caption>
+        <thead>
+          <tr><th>Suit role</th><th>Example questions</th><th>Typical data</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Engineering</td><td>Why are failures increasing? Which systems need maintenance? What caused the outage?</td><td>Power flow, thermal maps, diagnostics, maintenance logs</td></tr>
+          <tr><td>Medical</td><td>What do the bio-readings show? Is there contamination?</td><td>Vitals, toxins, contamination, bio-readings</td></tr>
+          <tr><td>Recon</td><td>Is the environment changing? What anomalies or traces appear?</td><td>Atmospheric data, terrain mapping, anomalies, movement traces</td></tr>
+          <tr><td>Security</td><td>Is this sabotage? Is there a pattern of activity?</td><td>Threat detection, motion alerts, shield status, security logs</td></tr>
+          <tr><td>Logistics</td><td>Where are resources being lost? What trend is emerging?</td><td>Drone telemetry, cargo tags, resource flows</td></tr>
+          <tr><td>Comms</td><td>What are people reporting? Are there contradictions?</td><td>Signals, interference, messages and calls</td></tr>
+          <tr><td>Hazard</td><td>What do the extreme-environment readings show? Is this zone safe to enter?</td><td>Radiation, chemical signatures, pressure and temperature extremes</td></tr>
+          <tr><td>EVO</td><td>What is happening outside the hull?</td><td>External hull integrity, vacuum diagnostics, radiation, pressure</td></tr>
+          <tr><td>Commander and Operations</td><td>What matters most? Where should effort be put? Which recommendation carries the least risk?</td><td>Inputs from every role; interpret and coordinate</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <figure class="shot">
+      <picture>
+        <source type="image/webp" srcset="https://simmersion.education/images/ops-deck.webp">
+        <img src="https://simmersion.education/images/ops-deck.jpg" width="1200" height="675" alt="The Operations deck, where the crew works around a map table.">
+      </picture>
+      <figcaption>The Operations deck, where the crew works around a map table.</figcaption>
+    </figure>
+
+    <section id="session">
+      <h2>How a session runs</h2>
+      <p>Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. Contact us for session details.</p>
+      <p>The shape is simple and predictable: a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director.</p>
+      <ol class="steps">
+        <li class="step">
+          <div>
+            <h3>The Director sets the scene</h3>
+            <p>A real facilitator briefs the crew and sets the problem — a leak, a garbled message, a hard choice. They can slow, simplify or pause the mission without taking the controls away from the cadets.</p>
+          </div>
+        </li>
+        <li class="step">
+          <div>
+            <h3>Cadets take crew roles on the decks</h3>
+            <p>Each person has a job. Cadets move between decks, use the ship’s tools, and have to talk to one another, because no one runs the ship alone.</p>
+          </div>
+        </li>
+        <li class="step">
+          <div>
+            <h3>The crew investigates and decides</h3>
+            <p>They look at what they can see, weigh options, try a plan and look again. The work is to solve the problem, not to play a part.</p>
+          </div>
+        </li>
+        <li class="step">
+          <div>
+            <h3>A short debrief</h3>
+            <p>The Director helps the crew reflect on what happened, what they noticed, and what they would do next time.</p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 style="margin-top:1.8rem;">Cadet Training, the practice run</h3>
+      <p>Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The facilitated crew mission is the real session. The public demo is free to try in a browser.</p>
+      <p class="buttons">
+        <a class="button primary" href="https://nexus.simmersion.education/">Open the public demo</a>
+        <a class="button secondary" href="https://nexusmovie.simmersion.education/">Watch the short film</a>
+      </p>
+    </section>
+
+    <figure class="shot">
+      <picture>
+        <source type="image/webp" srcset="https://simmersion.education/images/flex-deck.webp">
+        <img src="https://simmersion.education/images/flex-deck.jpg" width="1200" height="675" alt="On the Flex deck, a cadet takes a crew role and gets to work.">
+      </picture>
+      <figcaption>On the Flex deck, a cadet takes a crew role and gets to work.</figcaption>
+    </figure>
+
+    <section id="register">
+      <h2>Price, times and place</h2>
+      <p>Sessions are always run by a live human facilitator, either in person in Oxfordshire or online for groups anywhere.</p>
+      <p>Free taster and playtest sessions are currently offered to families and testers. Paid club sessions and pilots are available on request. A typical crew session is four players plus the Director. Contact us for session details.</p>
+      <p>We are taking expressions of interest for pilot sessions; dates will be arranged with you. Registering interest sends an email enquiry to Ed; it does not take a payment or confirm a booking.</p>
+      <div class="contact-box" id="contact">
+        <p>To register interest in a pilot, or talk about Nexus for a family, school, club or team, email Ed:</p>
+        <p><a class="email" href="mailto:ed@edventures.uk">ed@edventures.uk</a></p>
+        <p>There is no booking form on this page. A short email is the best first step.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Simmersion Education</h2>
+      <p>Simmersion Education builds immersive learning worlds — structured places to explore, decide and learn through action — rather than lessons or worksheets. Nexus is the first, and the one you can try now. Others are on the way.</p>
+      <p>Ed Harnett leads Simmersion Education, and is based in Oxfordshire. He has taught music, science and computer science at secondary school, and tutors a diverse range of students. He holds a Masters in Meteorology and a PGCE. He facilitates Nexus sessions himself. Clubs and tutoring with Edventures continue alongside this work.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Questions people often ask</h2>
+    <div class="faq">
+      <details>
+        <summary>What is Nexus?</summary>
+        <p class="faq-a">Nexus is a facilitated multiplayer starship crew simulation from Simmersion Education. Cadets take part as themselves, in a crew aboard a simulated starship, not as made-up characters. A real person, the Director, facilitates every crew session. The game engine supports the mission; it does not replace the human guide.</p>
+      </details>
+      <details>
+        <summary>Is this just another video game, or more screen time?</summary>
+        <p class="faq-a">It does use a screen, on a PC or laptop. It is also a structured, time-bounded session with a real facilitator in the room (or on the call). The hard work is noticing, talking and deciding with the rest of the crew, not scrolling. You can try the free Cadet Training practice run in a browser first and see how it feels.</p>
+      </details>
+      <details>
+        <summary>What age is Nexus for?</summary>
+        <p class="faq-a">Nexus is for ages 10 to adult. It is used with home-educating families, schools, SEN groups, clubs, and with adults and teams. A GCSE-level tier for schools is being considered; that is a direction of travel, not a current offer. Whether it is a good fit for a particular group can be talked through before anything is booked.</p>
+      </details>
+      <details>
+        <summary>Is it suitable for home-educated children?</summary>
+        <p class="faq-a">Yes. Nexus is designed so a family, or a small home-education group, can crew the ship together with a real facilitator guiding the session. It is a shared mission, not another solo game. Cadet Training is the practice run a young person can try first.</p>
+      </details>
+      <details>
+        <summary>Would this work for a learner with SEN or additional needs?</summary>
+        <p class="faq-a">Sometimes yes, sometimes not, and that is worth saying plainly. The design helps: each person has a clear role, the session has a predictable shape, and the Director can slow, simplify or pause the mission without taking the controls away. It is a structured, immersive session, not a clinical intervention, and it is not the right tool for every group. The honest test is a conversation about your learners, and then a carefully run first session if you both think it is worth trying.</p>
+      </details>
+      <details>
+        <summary>Is Nexus a role-playing game?</summary>
+        <p class="faq-a">No. Cadets take part as themselves, in a crew aboard a simulated starship. People who have played tabletop RPGs will recognise some of the elements, but it is a simulation, not role-play.</p>
+      </details>
+      <details>
+        <summary>What do they actually learn?</summary>
+        <p class="faq-a">Crews practise systems thinking on interconnected ship systems; reading data and using judgement; investigating faults; and teamwork and communication. They also use real ideas from maths and physics where the ship needs them, including flight that uses thrust, coast and braking. The line we use is: in a world where AI does the calculating, Nexus trains the judgement. Problem-solving is the real battle, not fighting people.</p>
+      </details>
+      <details>
+        <summary>How does a session run? Is it online or in person?</summary>
+        <p class="faq-a">Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Contact us for session details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.</p>
+      </details>
+      <details>
+        <summary>What is Cadet Training?</summary>
+        <p class="faq-a">Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The public demo is free to try in a browser at https://nexus.simmersion.education/.</p>
+      </details>
+      <details>
+        <summary>Do you have a version for schools or GCSE?</summary>
+        <p class="faq-a">Schools, small SEN groups, alternative provision and tutors can already enquire about a facilitated crew session. A GCSE-level tier for schools is being considered. That is a direction of travel, not a current offer or a complete curriculum.</p>
+      </details>
+      <details>
+        <summary>How much does it cost, and how do I book?</summary>
+        <p class="faq-a">Free taster and playtest sessions are currently offered to families and testers. Paid club sessions and pilots are available on request. Email Ed at ed@edventures.uk to register interest. Registering interest does not take a payment or confirm a booking. Dates are arranged with you, and practical arrangements can be talked through first.</p>
+      </details>
+      <details>
+        <summary>Are you based in Oxford or Oxfordshire?</summary>
+        <p class="faq-a">Simmersion Education is led by Ed Harnett and is based in Oxfordshire, United Kingdom. Sessions are always run by a live human facilitator, either in person in Oxfordshire or online for groups anywhere. Contact us for session details.</p>
+      </details>
+      <details>
+        <summary>How is data looked after?</summary>
+        <p class="faq-a">Cadet accounts are designed to be managed by a parent or guardian, or by a school or organisation for its own cadets. We aim to store only what is needed — typically an email address, the cadet’s name, and any progress the parent or organisation chooses to keep. Information is stored in the UK or EU, is never sold, and is not put into public posts or into AI tools. Guest play can stay on the device being used. Safeguarding for a school or agency session follows the host’s rules, and practical arrangements can be talked through before anything is booked.</p>
+      </details>
+      <details>
+        <summary>Is there a cyber-security or ransomware mission?</summary>
+        <p class="faq-a">A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared as a later mission. It is a direction of travel, not the current public offer. The sessions you can enquire about now are facilitated crew missions on the present Nexus ship.</p>
+      </details>
+    </div>
+    </section>
+
+    <footer>
+      <nav aria-label="Footer">
+        <a href="https://simmersion.education/">Simmersion Education</a>
+        <a href="https://nexus.simmersion.education/">Play the demo</a>
+        <a href="https://nexusmovie.simmersion.education/">Promo film</a>
+        <a href="https://edventures.uk/">Edventures</a>
+        <a href="mailto:ed@edventures.uk">ed@edventures.uk</a>
+      </nav>
+      <p>Contact: <a href="mailto:ed@edventures.uk">ed@edventures.uk</a></p>
+      <p>© Simmersion Education</p>
+    </footer>
+  </div>
+</body>
+</html>
