@@ -13,7 +13,7 @@
   <meta property="og:title" content="What is Nexus? — Simmersion Education">
   <meta property="og:description" content="Nexus trains decision making in a technical world.">
   <meta property="og:url" content="https://simmersion.education/what-is-nexus/">
-  <meta property="og:image" content="https://simmersion.education/images/eng-deck.jpg">
+  <meta property="og:image" content="https://simmersion.education/images/crew-hab-lounge.jpg">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="What is Nexus? — Simmersion Education">
@@ -398,6 +398,44 @@
     }
     footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; justify-content: flex-start; margin-bottom: .8rem; }
     footer { padding: 2rem 0 2.4rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 1rem; }
+    .headline-line {
+      margin: 0 0 1.15rem;
+      font-size: clamp(1.35rem, 3vw, 1.75rem);
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--navy-dark);
+      max-width: 28ch;
+    }
+    .tagline-block {
+      margin: 1.2rem 0 1.35rem;
+      padding: 1.05rem 1.2rem;
+      background: var(--navy-dark);
+      color: #fff;
+      border-radius: var(--radius);
+      font-size: 1.25rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+    .tagline-block p { margin: 0; color: #fff; }
+    .portraits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+      gap: .95rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .portraits figure { margin: 0; }
+    .portraits img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 28rem;
+      object-fit: contain;
+      background: #e8e4da;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+    }
 
   </style>
   <script type="application/ld+json">
@@ -447,9 +485,16 @@
       "@id": "https://simmersion.education/what-is-nexus/#nexus",
       "name": "Nexus",
       "alternateName": "Nexus starship crew simulation",
-      "description": "Nexus trains decision making in a technical world. A facilitated multiplayer starship crew simulation for ages 10 to adult. Cadets take part as themselves, practising systems thinking, data analysis and judgement, troubleshooting, and teamwork. Solo practice is called Cadet Training. Conquer difficulties, not people. Problem-solving is the real battle.",
+      "description": "Nexus trains decision making in a technical world. Nexus is a facilitated starship simulation in which crews aged 10 to adult work together on missions using real maths, physics and cyber skills, with a live facilitator, either in person in Oxfordshire or online for groups anywhere. Conquer difficulties, not people. Problem-solving is the real battle.",
       "url": "https://simmersion.education/what-is-nexus/",
-      "image": "https://simmersion.education/images/eng-deck.webp",
+      "image": [
+        "https://simmersion.education/images/crew-hab-lounge.webp",
+        "https://simmersion.education/images/cadet-autron-training.webp",
+        "https://simmersion.education/images/suit-engineering-hero.webp",
+        "https://simmersion.education/images/autron-ops-monitor.webp",
+        "https://simmersion.education/images/xautron-mozimum.webp",
+        "https://simmersion.education/images/eng-deck.webp"
+      ],
       "inLanguage": "en-GB",
       "educationalLevel": "Ages 10 to adult",
       "audience": {
@@ -522,7 +567,7 @@
       "publisher": {
         "@id": "https://simmersion.education/#organization"
       },
-      "primaryImageOfPage": "https://simmersion.education/images/eng-deck.webp"
+      "primaryImageOfPage": "https://simmersion.education/images/crew-hab-lounge.webp"
     },
     {
       "@type": "FAQPage",
@@ -659,6 +704,7 @@
       </a>
       <nav class="page" aria-label="Page">
         <a href="#what">What it is</a>
+        <a href="#characters">Crew and Autrons</a>
         <a href="#who">Who it’s for</a>
         <a href="#learn">What you learn</a>
         <a href="#session">A session</a>
@@ -671,10 +717,12 @@
     <section class="hero" id="top" style="border-top:0; padding-top:2.2rem;">
       <p class="eyebrow">Simmersion Education</p>
       <h1>What is Nexus?</h1>
-      <p class="lead">Nexus trains decision making in a technical world.</p>
-      <p class="tagline">Conquer difficulties, not people. Problem-solving is the real battle.</p>
-      <p>Nexus is a facilitated multiplayer starship crew simulation. Cadets take part as themselves, working together as the crew of a simulated starship — not as made-up characters.</p>
-      <p>It is a structured, immersive mission, not a worksheet and not a role-playing game. Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. The game engine supports the mission; it does not replace the human guide.</p>
+      <p class="headline-line">Nexus trains decision making in a technical world.</p>
+      <p class="lead">Nexus is a facilitated starship simulation in which crews aged 10 to adult work together on missions using real maths, physics and cyber skills, with a live facilitator, either in person in Oxfordshire or online for groups anywhere.</p>
+      <div class="tagline-block">
+        <p>Conquer difficulties, not people. Problem-solving is the real battle.</p>
+      </div>
+      <p>Cadets take part as themselves, working together as the crew of a simulated starship — not as made-up characters. It is a structured, immersive mission, not a worksheet and not a role-playing game. The game engine supports the mission; it does not replace the human guide.</p>
       <p class="buttons">
         <a class="button primary" href="https://nexus.simmersion.education/">Try Cadet Training (free demo)</a>
         <a class="button secondary" href="mailto:ed@edventures.uk">Register interest</a>
@@ -695,6 +743,54 @@
       <p>Learning sits in the work of the ship, not as an exercise bolted on afterwards. To steer, repair and decide, cadets use real ideas from maths and physics, and they have to explain their thinking to one another. Shipmind, the ship’s supportive AI, can help — but the crew still has to do the work.</p>
       <p>If you have played tabletop RPGs, you will recognise some of the elements. Nexus is not role-play: it is a simulation.</p>
       <p>Nexus is currently in demo and playtesting. You can try the public demo in a browser today. Facilitated crew sessions are offered as early pilot sessions; dates are arranged with you.</p>
+    </section>
+
+    <section id="characters">
+      <h2>Crew, suits and Autrons</h2>
+      <p>Cadets take specialised crew suits. Hab crew move around the ship, and Autrons — including hostile Xautrons — are part of the mission world. These stills are from the Nexus game and its official art.</p>
+      <figure class="shot">
+        <picture>
+          <source type="image/webp" srcset="https://simmersion.education/images/crew-hab-lounge.webp">
+          <img src="https://simmersion.education/images/crew-hab-lounge.jpg" width="1400" height="787" alt="A mid-game view of the Hab deck: a cadet in the Command Suit stands at the transmuter while crew members gather in the lounge.">
+        </picture>
+        <figcaption>Mid-game on the Hab deck: a cadet in the Command Suit, with crew in the lounge.</figcaption>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source type="image/webp" srcset="https://simmersion.education/images/cadet-autron-training.webp">
+          <img src="https://simmersion.education/images/cadet-autron-training.jpg" width="1400" height="767" alt="A mid-game view of the Autron training deck: a cadet in a suit faces a Mosquito xautron, with Autrons nearby.">
+        </picture>
+        <figcaption>Mid-game on the Autron training deck: a cadet in a suit, with Autrons and a Mosquito xautron.</figcaption>
+      </figure>
+      <ul class="portraits">
+        <li>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="https://simmersion.education/images/suit-engineering-hero.webp">
+              <img src="https://simmersion.education/images/suit-engineering-hero.jpg" width="896" height="1200" alt="The Engineering Suit, one of the crew roles cadets take on in Nexus.">
+            </picture>
+            <figcaption>The Engineering Suit, one of the crew roles.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="https://simmersion.education/images/autron-ops-monitor.webp">
+              <img src="https://simmersion.education/images/autron-ops-monitor.jpg" width="1400" height="793" alt="An Operations Autron, a shipboard support unit used in Nexus missions.">
+            </picture>
+            <figcaption>An Operations Autron, a shipboard support unit.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="https://simmersion.education/images/xautron-mozimum.webp">
+              <img src="https://simmersion.education/images/xautron-mozimum.jpg" width="1280" height="720" alt="A Mozimum carrier with Mosquito xautrons, hostile units crews may have to deal with in Nexus.">
+            </picture>
+            <figcaption>A Mozimum carrier and Mosquito xautrons.</figcaption>
+          </figure>
+        </li>
+      </ul>
     </section>
 
     <section id="who">

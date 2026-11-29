@@ -1,6 +1,6 @@
 # Simmersion Education
 
-> Nexus trains decision making in a technical world. Simmersion Education, led by Ed Harnett in Oxfordshire, UK, builds immersive learning worlds. Nexus is the first and the one you can try now: a facilitated multiplayer starship crew simulation for ages 10 to adult. Cadets take part as themselves. Conquer difficulties, not people. Problem-solving is the real battle.
+> Nexus trains decision making in a technical world. Nexus is a facilitated starship simulation in which crews aged 10 to adult work together on missions using real maths, physics and cyber skills, with a live facilitator, either in person in Oxfordshire or online for groups anywhere. Conquer difficulties, not people. Problem-solving is the real battle. Simmersion Education, led by Ed Harnett in Oxfordshire, UK, builds immersive learning worlds. Cadets take part as themselves.
 
 Simmersion Education is a small education organisation, not a large edtech platform. The public website is static HTML on GitHub Pages. The playable demo is a separate site.
 

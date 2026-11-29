@@ -2,11 +2,11 @@
 
 Nexus trains decision making in a technical world.
 
+Nexus is a facilitated starship simulation in which crews aged 10 to adult work together on missions using real maths, physics and cyber skills, with a live facilitator, either in person in Oxfordshire or online for groups anywhere.
+
 > Conquer difficulties, not people. Problem-solving is the real battle.
 
-Nexus is a facilitated multiplayer starship crew simulation from [Simmersion Education](https://simmersion.education/). Cadets take part as themselves, working together as the crew of a simulated starship — not as made-up characters.
-
-It is a structured, immersive mission, not a worksheet and not a role-playing game. Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. The game engine supports the mission; it does not replace the human guide.
+Cadets take part as themselves, working together as the crew of a simulated starship — not as made-up characters. It is a structured, immersive mission, not a worksheet and not a role-playing game. The game engine supports the mission; it does not replace the human guide.
 
 - Try the free practice run: [Cadet Training on the public demo](https://nexus.simmersion.education/)
 - Register interest: [ed@edventures.uk](mailto:ed@edventures.uk)
@@ -20,6 +20,30 @@ Learning sits in the work of the ship, not as an exercise bolted on afterwards. 
 If you have played tabletop RPGs, you will recognise some of the elements. Nexus is not role-play: it is a simulation.
 
 Nexus is currently in demo and playtesting. You can try the public demo in a browser today. Facilitated crew sessions are offered as early pilot sessions; dates are arranged with you.
+
+## Crew, suits and Autrons
+
+Cadets take specialised crew suits. Hab crew move around the ship, and Autrons — including hostile Xautrons — are part of the mission world. These stills are from the Nexus game and its official art.
+
+![A mid-game view of the Hab deck: a cadet in the Command Suit stands at the transmuter while crew members gather in the lounge.](https://simmersion.education/images/crew-hab-lounge.jpg)
+
+Mid-game on the Hab deck: a cadet in the Command Suit, with crew in the lounge.
+
+![A mid-game view of the Autron training deck: a cadet in a suit faces a Mosquito xautron, with Autrons nearby.](https://simmersion.education/images/cadet-autron-training.jpg)
+
+Mid-game on the Autron training deck: a cadet in a suit, with Autrons and a Mosquito xautron.
+
+![The Engineering Suit, one of the crew roles cadets take on in Nexus.](https://simmersion.education/images/suit-engineering-hero.jpg)
+
+The Engineering Suit, one of the crew roles.
+
+![An Operations Autron, a shipboard support unit used in Nexus missions.](https://simmersion.education/images/autron-ops-monitor.jpg)
+
+An Operations Autron, a shipboard support unit.
+
+![A Mozimum carrier with Mosquito xautrons, hostile units crews may have to deal with in Nexus.](https://simmersion.education/images/xautron-mozimum.jpg)
+
+A Mozimum carrier and Mosquito xautrons.
 
 ## Who it is for
 
