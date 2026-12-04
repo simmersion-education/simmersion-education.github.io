@@ -81,10 +81,13 @@ footer p{margin:0 0 .45rem}footer nav{margin-bottom:.85rem;display:flex;flex-wra
 .t-basketbrain .cta{background:#1f5a2c;border-color:#1f5a2c}
 
 /* ENVOY: parchment and burgundy */
-.t-envoy{--bg:#e9d6ac;--surface:rgba(255,248,229,.82);--ink:#2b160c;--muted:#4a2d1a;--line:#b08a57;--accent:#7a1f1b;--accent-ink:#fff6e0;--head:#5a1814;--chip-bg:#5a1814;--chip-ink:#f6e3b0;--font:Georgia,"Times New Roman",serif;--font-head:Georgia,"Palatino Linotype",serif;
- background:url(/images/envoy-parchment.jpg) center top/cover repeat-y,#e9d6ac}
-.t-envoy h1{font-style:italic;font-weight:400;letter-spacing:.01em}
-.t-envoy h2{font-weight:400}
+.t-envoy{--bg:#e9d6ac;--surface:rgba(255,248,229,.92);--ink:#1a0c06;--muted:#3a1e10;--line:#b08a57;--accent:#7a1f1b;--accent-ink:#fff6e0;--head:#3f0e0c;--chip-bg:#5a1814;--chip-ink:#f6e3b0;--font:Georgia,"Times New Roman",serif;--font-head:Georgia,"Palatino Linotype",serif;
+ background:radial-gradient(1200px 900px at 50% 8%,#f3e4c0 0%,#e9d6ac 52%,#e3c994 100%)}
+.t-envoy h1{font-style:italic;font-weight:400;letter-spacing:.01em;color:var(--head)}
+.t-envoy h2{font-weight:400;color:var(--head)}
+.t-envoy .pitch,.t-envoy .lead,.t-envoy section>p,.t-envoy figcaption,.t-envoy .caption,.t-envoy footer,.t-envoy nav.page a{color:var(--ink)}
+.t-envoy .lead,.t-envoy figcaption,.t-envoy .caption,.t-envoy footer{color:var(--muted)}
+.t-envoy nav.page a{color:var(--head)}
 .t-envoy h2::after{content:" ❦";color:#a77b2f}
 .t-envoy .logo-text{font-family:Arial,Helvetica,sans-serif}
 .t-envoy .banner{background:#5a1814;color:#f6e3b0;border:2px solid #c9a45c;outline:1px solid #5a1814;outline-offset:-6px;text-align:center;padding:.9rem 1rem;font-style:italic;font-size:1.15rem;margin:0 0 1.2rem;border-radius:4px}
