@@ -56,11 +56,14 @@ footer p{margin:0 0 .45rem}footer nav{margin-bottom:.85rem;display:flex;flex-wra
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:1.4rem}.buttons .button{flex:1 1 100%;text-align:center}}
 
 /* NEXUS: starship console */
-.t-nexus{--bg:#070d18;--surface:rgba(13,25,44,.88);--ink:#e8f1fb;--muted:#b4c6da;--line:#1f4a6c;--accent:#4fd1ff;--accent-ink:#04131f;--head:#eaf7ff;--chip-bg:#102a40;--chip-ink:#ffb45e;--font-head:"Segoe UI",system-ui,sans-serif;
- background:radial-gradient(1200px 600px at 80% -10%,rgba(79,209,255,.16),transparent 60%),linear-gradient(rgba(79,209,255,.045) 1px,transparent 1px) 0 0/100% 38px,linear-gradient(90deg,rgba(79,209,255,.045) 1px,transparent 1px) 0 0/38px 100%,#070d18}
+.t-nexus{--bg:#070d18;--surface:rgba(13,25,44,.94);--ink:#f5f9ff;--muted:#d7e4f2;--line:#1f4a6c;--accent:#4fd1ff;--accent-ink:#04131f;--head:#ffffff;--chip-bg:#102a40;--chip-ink:#ffb45e;--font-head:"Segoe UI",system-ui,sans-serif;
+ background:radial-gradient(1100px 560px at 82% -8%,rgba(79,209,255,.18),transparent 58%),radial-gradient(900px 700px at 0% 100%,rgba(12,40,72,.7),transparent 55%),linear-gradient(180deg,#0a1526 0%,#070d18 42%,#06101c 100%)}
 .t-nexus .chip{font-family:ui-monospace,Menlo,Consolas,monospace;border:1px solid #ffb45e66}
-.t-nexus h2{text-transform:uppercase;letter-spacing:.12em;font-size:1.05rem;color:#4fd1ff}
-.t-nexus h1{text-shadow:0 0 28px rgba(79,209,255,.35)}
+.t-nexus h2{text-transform:uppercase;letter-spacing:.12em;font-size:1.05rem;color:#7fe3ff}
+.t-nexus h1{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.t-nexus .pitch,.t-nexus .lead,.t-nexus section>p,.t-nexus figcaption,.t-nexus .caption,.t-nexus footer,.t-nexus .more{color:var(--ink);text-shadow:0 1px 2px rgba(0,0,0,.7)}
+.t-nexus .lead,.t-nexus figcaption,.t-nexus .caption,.t-nexus footer{color:var(--muted)}
+.t-nexus nav.page a{color:#e8f6ff;text-shadow:0 1px 2px rgba(0,0,0,.7)}
 .t-nexus .card,.t-nexus .cards li,.t-nexus .facts li,.t-nexus .steps li,.t-nexus .panel,.t-nexus .hero-art img,.t-nexus .gallery img{box-shadow:0 0 22px rgba(79,209,255,.10);border-color:#245a82}
 .t-nexus nav.page a,.t-nexus footer a,.t-nexus a{color:#7fdcff}.t-nexus .button{color:#7fdcff}.t-nexus .button.primary{color:#04131f}
 .t-nexus .cta{background:linear-gradient(135deg,#0d2742,#0a1626)}.t-nexus .cta .button.primary{color:#04131f;background:#4fd1ff;border-color:#4fd1ff}
