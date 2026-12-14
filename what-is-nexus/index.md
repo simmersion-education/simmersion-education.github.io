@@ -9,7 +9,8 @@ Nexus is a facilitated starship simulation in which crews aged 10 to adult work 
 Cadets take part as themselves, working together as the crew of a simulated starship — not as made-up characters. It is a structured, immersive mission, not a worksheet and not a role-playing game. The game engine supports the mission; it does not replace the human guide.
 
 - Try the free practice run: [Cadet Training on the public demo](https://nexus.simmersion.education/)
-- Register interest: [ed@edventures.uk](mailto:ed@edventures.uk)
+- Book a pilot session: [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/) (£22 per player, or £80 for a crew of four)
+- Email: [ed@simmersion.education](mailto:ed@simmersion.education)
 
 ## What Nexus is
 
@@ -104,9 +105,9 @@ Cadet Training is the solo practice run: a short session to learn the ship and c
 
 Sessions are always run by a live human facilitator, either in person in Oxfordshire or online for groups anywhere.
 
-Free taster and playtest sessions are currently offered to families and testers. Paid club sessions and pilots are available on request. A typical crew session is four players plus the Director. Contact us for session details.
+A pilot session is £22 per player, or £80 for a crew of four, and lasts about 90 minutes. A typical crew is four players, and with Ed's own laptops a group can be up to about 10. Larger groups and travel are quoted separately. You pay by invoice or bank transfer once a date is agreed. The booking form does not take a payment.
 
-We are taking expressions of interest for pilot sessions; dates will be arranged with you. Registering interest sends an email enquiry to Ed at ed@edventures.uk; it does not take a payment or confirm a booking.
+Nexus is still in playtesting, so this is a pilot. Book at https://simmersion.education/book-a-pilot/ or email ed@simmersion.education. You can try free solo Cadet Training first at https://nexus.simmersion.education/?solo.
 
 ## About Simmersion Education
 
@@ -158,7 +159,7 @@ Schools, small SEN groups, alternative provision and tutors can already enquire 
 
 ### How much does it cost, and how do I book?
 
-Free taster and playtest sessions are currently offered to families and testers. Paid club sessions and pilots are available on request. Email Ed at ed@edventures.uk to register interest. Registering interest does not take a payment or confirm a booking. Dates are arranged with you, and practical arrangements can be talked through first.
+A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://simmersion.education/book-a-pilot/. The form does not take a payment: once a date is agreed, you pay by invoice or bank transfer. You can also email ed@simmersion.education.
 
 ### Are you based in Oxford or Oxfordshire?
 
@@ -174,6 +175,7 @@ A cyber-security mission, including a ransomware scenario already used in club s
 
 ## Links
 
+- [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/)
 - [Simmersion Education homepage](https://simmersion.education/)
 - [Public Nexus demo (Cadet Training)](https://nexus.simmersion.education/)
 - [Short promo film](https://nexusmovie.simmersion.education/)
