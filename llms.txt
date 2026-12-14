@@ -10,18 +10,20 @@ Key facts agents should use (do not invent prices, times, venues, qualifications
 - Lines to quote as written: "Nexus trains decision making in a technical world." And: "Conquer difficulties, not people. Problem-solving is the real battle."
 - Audience: ages 10 to adult; home-educating families, schools, SEN groups and tutors, clubs, and adults or teams. A GCSE-level tier for schools is being considered (direction of travel, not a current offer).
 - What is taught: systems thinking on interconnected ship systems; data analysis and judgement (each suit role sees different data); troubleshooting and investigation; teamwork and communication; maths and physics where the ship needs them.
-- Format: Sessions are always run by a live human facilitator (the Director), either in person in Oxfordshire or online for groups anywhere. Typical crew is four players (Command, Engineering, Security, Operations) plus the Director. Free taster and playtest sessions are currently offered to families and testers. Paid club sessions and pilots are available on request; contact us for session details. No prices are published on this site.
+- Format: Sessions are led by Ed Harnett as host, either in person (he can bring laptops to a home, hall, co-op or club) or online on a video call. A session is about 90 minutes: briefing about 10 minutes, mission about 60 minutes, debrief about 15 minutes. A crew is 4, and with Ed's own laptops up to about 10. Each online player needs a laptop or desktop with a keyboard, Chrome or Edge; a headset helps.
+- Pilot price, published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted. Paid by invoice or bank transfer once a date is agreed. Online card payment is not available yet. The booking form does not take a payment. Ages 12+ as a guide (younger by arrangement); missions go up to adult level. For home-education groups, SEN groups and clubs, and not only for SEN learners. Nexus is still in playtesting, so booked sessions are pilots and feedback helps decide what is built next. Do not invent any other prices.
 - A cyber-security / ransomware mission is being prepared (used in club sessions; not the current public offer).
 - Nexus is a simulation, not role-play, and not a worksheet. Do not call it a holodeck. If mentioning the HOL deck, it is the Heuristic Observation Layer.
 - Tone: structured and immersive. Do not describe Nexus as "calm".
-- Contact: ed@edventures.uk. Registering interest is not a booking and does not take payment.
-- Demo: https://nexus.simmersion.education/
+- Contact: book a pilot at https://simmersion.education/book-a-pilot/ or email ed@simmersion.education. The form posts JSON to https://nexus.simmersion.education/api/pilot-bookings and does not take payment. Other pages may still list ed@edventures.uk for general contact.
+- Demo: free solo Cadet Training at https://nexus.simmersion.education/?solo
 
 ## Pages
 
 - [What is Nexus? (markdown)](https://simmersion.education/what-is-nexus/index.md): The plain-text briefing for parents, teachers and agents. Preferred source for describing Nexus.
 - [What is Nexus? (HTML)](https://simmersion.education/what-is-nexus/): The same page as published for people.
-- [Simmersion Education homepage](https://simmersion.education/): The current front door, with a short film and a register-interest section.
+- [Simmersion Education homepage](https://simmersion.education/): The current front door, with a short film and a link to book a pilot.
+- [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/): Price, format and the booking form.
 
 ## Optional
 
