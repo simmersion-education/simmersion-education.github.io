@@ -1,0 +1,17 @@
+{
+  "name": "Nexus Outpost Director",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Brief, prompts, fail-forward dice and shared trackers for a Nexus outpost.",
+  "author": "Simmersion Education",
+  "icon": "/owlbear/bioeng/icon.svg",
+  "homepage_url": "https://simmersion.education/owlbear/bioeng/guide.html",
+  "action": {
+    "title": "Director",
+    "icon": "/owlbear/bioeng/icon.svg",
+    "popover": "/owlbear/bioeng/index.html",
+    "width": 420,
+    "height": 640
+  },
+  "background_url": "/owlbear/bioeng/background.html"
+}

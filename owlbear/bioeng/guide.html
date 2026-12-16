@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Outpost Meridian on Owlbear Rodeo — setup</title>
+  <style>
+    :root {
+      --ink: #14202b;
+      --muted: #3e4c59;
+      --paper: #f3f0e8;
+      --card: #fffdf8;
+      --line: rgba(20, 32, 43, 0.16);
+      --accent: #16325c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Liberation Sans", sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.5;
+      font-size: 1.125rem;
+    }
+    main { width: min(42rem, calc(100% - 2rem)); margin: 0 auto; padding: 1.5rem 0 3rem; }
+    h1 { font-size: 1.8rem; line-height: 1.2; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.25rem; margin-top: 1.6rem; }
+    a { color: var(--accent); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    code, .url {
+      font-family: "Liberation Mono", ui-monospace, monospace;
+      font-size: 0.92em;
+      word-break: break-all;
+    }
+    .url, .note, ol, ul { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .url { display: block; padding: 0.8rem 1rem; margin: 0.8rem 0; }
+    .note { padding: 0.8rem 1rem; }
+    ol, ul { padding: 0.8rem 1rem 0.8rem 2rem; }
+    li { margin: 0.45rem 0; }
+    img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: #d4c09a; }
+    .tokens { display: grid; grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); gap: 0.6rem; padding: 0; list-style: none; }
+    .tokens li { margin: 0; text-align: center; font-size: 0.95rem; }
+    .tokens img { width: 6.5rem; height: auto; background: transparent; border: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="note">Private playtest for Ed. This page is not in the public site menu.</p>
+    <h1>Outpost Meridian on Owlbear Rodeo</h1>
+    <p>A Nexus crew lands at a research outpost where a bioengineering programme has slipped its tanks. The crew works out what happened, contains it, recovers what they can, and gets out. You run it as the Director. The extension does the notes, the dice and the shared trackers.</p>
+    <p>Ages 12 and up, including SEN learners. The read-aloud lines are short on purpose. Creatures are strange and dangerous, not gruesome. A low roll changes the situation. It does not end the session.</p>
+    <p>Live manifest, once this is published:</p>
+    <a class="url" href="https://simmersion.education/owlbear/bioeng/manifest.json">https://simmersion.education/owlbear/bioeng/manifest.json</a>
+    <p>The domain comes from the site CNAME, <code>simmersion.education</code>. Until the file is on that address, Owlbear cannot load it.</p>
+
+    <h2>What you need</h2>
+    <ul>
+      <li>A free Owlbear Rodeo account. The Nestling plan has 2 rooms, 200MB of storage and no dynamic lighting. One room is enough.</li>
+      <li>3 to 5 players, and 45 to 60 minutes.</li>
+      <li>The map and the token images below.</li>
+    </ul>
+
+    <h2>1. Add the extension</h2>
+    <ol>
+      <li>Sign in at <a href="https://www.owlbear.rodeo/">owlbear.rodeo</a>.</li>
+      <li>Open your profile and click <strong>Add Extension</strong>. Paste the manifest URL above.</li>
+      <li>Create the room yourself, so Owlbear gives you the GM seat. In this mission that seat is the Director. Owlbear's own label stays GM. In the create-room dialog, enable <strong>Nexus Outpost Director</strong>.</li>
+      <li>Open the room. The <strong>Director</strong> action is at the top left. Click it to open the popover.</li>
+      <li>Players join the room. They do not need to paste the manifest. If someone cannot see the action, add the same manifest URL on that person's profile and reload the room.</li>
+    </ol>
+    <p>The popover is the Director's notes: the brief, six zones, read-aloud lines and prompts. Players who open it see the situation, the dice and the trackers. They do not see the secrets, the endings or the prompts.</p>
+
+    <h2>2. Upload the map and the tokens</h2>
+    <p><a href="map/outpost-30x20.png">Download the map (PNG)</a>. The drawing below is the same plan.</p>
+    <img src="map/outpost.svg" alt="Top-down plan of Outpost Meridian. The landing apron and shuttle are at the top. Under them are the airlock, hab and lab. The growth hall and cold store are at the bottom.">
+    <ol>
+      <li>In the room, open the asset manager. With the <strong>Scenes</strong> tab active, click <strong>Add</strong>.</li>
+      <li>Choose the <strong>New</strong> tab. Drag in <code>outpost-30x20.png</code>, or use the upload button.</li>
+      <li>The <code>30x20</code> in the file name is the grid size Owlbear can read (30 columns, 20 rows). In the preview, the grid should sit on the pale lines. If it does not, use the manual grid controls at the top of the importer. See <a href="https://docs.owlbear.rodeo/docs/aligning-a-map/">Aligning a Map</a>.</li>
+      <li>Click <strong>Import</strong>, then open the scene.</li>
+      <li>With the <strong>Characters</strong> tab active, click <strong>Add</strong>, choose <strong>New</strong>, and upload the token PNGs. Use Character for the crew and the creatures.</li>
+      <li>Drag tokens onto the map. One crew token each. Put the three creatures in the growth hall when the crew gets there, or place them at the start.</li>
+    </ol>
+    <ul class="tokens">
+      <li><a href="tokens/crew-pilot.png"><img src="tokens/crew-pilot.svg" alt="Pilot token: an orange circle with a simple shuttle shape.">Pilot</a></li>
+      <li><a href="tokens/crew-survey.png"><img src="tokens/crew-survey.svg" alt="Survey token: a teal circle with a diamond compass.">Survey</a></li>
+      <li><a href="tokens/crew-systems.png"><img src="tokens/crew-systems.svg" alt="Systems token: a navy circle with a square and four ticks.">Systems</a></li>
+      <li><a href="tokens/crew-science.png"><img src="tokens/crew-science.svg" alt="Science token: a bronze circle with a simple flask.">Science</a></li>
+      <li><a href="tokens/crew-care.png"><img src="tokens/crew-care.svg" alt="Care token: a purple circle with an arc over a ring.">Care</a></li>
+      <li><a href="tokens/creature-frond.png"><img src="tokens/creature-frond.svg" alt="Frond token: a green circle with three branching stems.">Frond</a></li>
+      <li><a href="tokens/creature-grazer.png"><img src="tokens/creature-grazer.svg" alt="Grazer token: a gold circle with a plated oval body and six legs.">Grazer</a></li>
+      <li><a href="tokens/creature-lantern.png"><img src="tokens/creature-lantern.svg" alt="Lantern token: a yellow circle with a diamond seed-pod.">Lantern</a></li>
+    </ul>
+    <p>The Nestling plan has no dynamic lighting. Do not add lights. To hide a wing, draw a plain rectangle over it and delete the rectangle when the crew goes in. You can also leave the whole plan visible and reveal rooms by reading them.</p>
+    <p>Upload the PNG. An SVG copy is there if you want to edit the art. Owlbear's scene importer expects an image file such as PNG.</p>
+
+    <h2>3. Run a 45 to 60 minute session</h2>
+    <ol>
+      <li>About five minutes. Read the opening from the <strong>Brief</strong> tab. Tell the crew that a roll of 6 or less changes the job and does not stop play. Hand out tokens and jobs. Jobs can be shared.</li>
+      <li>Read the landing apron, then the airlock. Use <strong>Zones</strong> for the read-aloud line. Keep the discover lists, prompts and complications for yourself.</li>
+      <li>Let the crew choose the next room. They do not need every zone. If time is short: apron, airlock, either the hab or the lab, then the growth hall or the cold store, then an ending.</li>
+      <li>When the outcome is uncertain, open <strong>Dice</strong>, pick the check, and roll 2d6. 10 or more is a full success. 7 to 9 is a success with a cost. 6 or less means things change: something goes wrong and play continues.</li>
+      <li>The result is sent to everyone in the room. A player whose popover is closed still gets an Owlbear notification.</li>
+      <li>Open <strong>Trackers</strong> for outpost containment, crew suit integrity and samples recovered. Only the Director can change them. Move a tracker when the story supports it. Do not move one only because the dice were low.</li>
+      <li>Keep the last ten minutes for an ending on the <strong>Debrief</strong> tab, then the three questions. A retreat is a valid finish. Rafi and Samir stay safe in the cold store unless the crew brings them out.</li>
+    </ol>
+    <p>The extension reads <a href="mission.json">mission.json</a>. <a href="mission.md">mission.md</a> is the same mission for reading. Edit the JSON, then run <code>node js/write-mission-md.js</code> from this folder. Raise <code>version</code> in the manifest after a published change if Owlbear is still showing the old copy, and reload the room.</p>
+
+    <h2>Preview without a room</h2>
+    <p>Open the <a href="index.html">Director popover</a> in a browser. Outside Owlbear, dice and trackers stay in that tab. Use <strong>View as player</strong> to check the crew view. Do not open the file with a <code>file://</code> address. The page loads the mission with <code>fetch</code>, which a file address blocks.</p>
+
+    <h2>If it does not load</h2>
+    <ul>
+      <li>The manifest URL has to be the live <code>https://simmersion.education</code> address, and the extension has to be enabled on the room.</li>
+      <li>Owlbear embeds the popover in a frame. This site does not set a frame-blocking header. A host that sends <code>X-Frame-Options: DENY</code> or <code>SAMEORIGIN</code> would show a blank popover.</li>
+      <li>Owlbear's hosting notes say it makes safe requests and a CORS header is often unnecessary. GitHub Pages cannot add <code>Access-Control-Allow-Origin</code>. If Owlbear reports a CORS error, the files would need a host that can send <code>Access-Control-Allow-Origin: https://www.owlbear.rodeo</code>.</li>
+      <li>Paths in the manifest start with <code>/owlbear/bioeng/</code>. Owlbear resolves a leading slash from the host, not from the manifest's folder. A bare <code>/index.html</code> would open the public homepage.</li>
+      <li>The popover uses a local bundle of <code>@owlbear-rodeo/sdk</code> 3.1.0, so a session does not depend on a third-party CDN. Rebuild it with <code>npm install</code> and <code>npm run bundle-sdk</code> in this folder.</li>
+    </ul>
+  </main>
+</body>
+</html>
