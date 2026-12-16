@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Nexus Outpost Director</title>
+  <rect width="64" height="64" rx="12" fill="#16325c"/>
+  <path d="M32 12c1 8 1 8 9 13-7 1-9 7-9 14 0-7-2-13-9-14 8-5 8-5 9-13z" fill="#d7e7cb"/>
+  <circle cx="32" cy="46" r="4" fill="#e0a100"/>
+</svg>

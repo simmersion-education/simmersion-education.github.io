@@ -1,0 +1,19 @@
+{
+  "name": "nexus-outpost-director",
+  "private": true,
+  "type": "module",
+  "description": "Static Owlbear Rodeo Director tools for the Outpost Meridian playtest. The published site does not run a build.",
+  "scripts": {
+    "bundle-sdk": "node js/bundle-sdk.mjs",
+    "build-art": "node js/build-art.mjs",
+    "write-mission": "node js/write-mission-md.js",
+    "test": "node --test js/*.test.js"
+  },
+  "dependencies": {
+    "@owlbear-rodeo/sdk": "3.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "sharp": "0.34.5"
+  }
+}
