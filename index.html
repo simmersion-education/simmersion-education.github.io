@@ -4,7 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Simmersion Education — Nexus</title>
-  <meta name="description" content="Nexus is a facilitated starship simulation from Simmersion Education. Cadets take part as themselves, in a crew aboard a simulated starship.">
+  <meta name="description" content="Nexus is a structured, immersive multiplayer starship simulation for ages 12 and up. A Director hosts the session. For home education, SEN and clubs.">
+  <link rel="canonical" href="https://simmersion.education/">
+  <link rel="describedby" href="https://simmersion.education/llms.txt">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Simmersion Education — Nexus">
+  <meta property="og:description" content="Nexus is a structured, immersive multiplayer starship simulation for ages 12 and up. A Director hosts the session. For home education, SEN and clubs.">
+  <meta property="og:url" content="https://simmersion.education/">
+  <meta property="og:image" content="https://simmersion.education/images/eng-deck.jpg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Simmersion Education — Nexus">
+  <meta name="twitter:description" content="Nexus is a structured, immersive multiplayer starship simulation for ages 12 and up. A Director hosts the session.">
   <style>
     :root {
       --ink: #12141a;
@@ -17,7 +29,7 @@
       --accent: #14457a;
       --radius: 14px;
       --max: 44rem;
-      --wide: 62rem;
+      --wide: 64rem;
     }
 
     * { box-sizing: border-box; }
@@ -105,7 +117,8 @@
       text-decoration: none;
       font-weight: 700;
     }
-    nav.page a:hover { text-decoration: underline; }
+    nav.page a:hover,
+    nav.page a[aria-current="page"] { text-decoration: underline; }
 
     .hero { padding: 2.5rem 0 1.6rem; }
     .eyebrow {
@@ -344,24 +357,158 @@
       .step { grid-template-columns: 1fr; }
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "EducationalOrganization"],
+      "@id": "https://simmersion.education/#organization",
+      "name": "Simmersion Education",
+      "url": "https://simmersion.education/",
+      "email": "ed@simmersion.education",
+      "description": "Simmersion Education, led by Ed Harnett in Oxfordshire, builds structured, immersive learning worlds. Nexus is a multiplayer starship simulation for ages 12 and up. A Director hosts each session. BasketBrain is a retail workshop prototype about control vs chaos and shrinkage.",
+      "founder": {
+        "@type": "Person",
+        "name": "Ed Harnett",
+        "description": "Leads Simmersion Education in Oxfordshire and hosts Nexus sessions as the Director."
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Oxfordshire",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Oxfordshire, United Kingdom",
+        "Online sessions for groups anywhere"
+      ],
+      "sameAs": [
+        "https://nexus.simmersion.education/",
+        "https://edventures.uk/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "ed@simmersion.education",
+        "contactType": "enquiries",
+        "availableLanguage": "en-GB"
+      }
+    },
+    {
+      "@type": ["EducationalApplication", "SoftwareApplication"],
+      "@id": "https://simmersion.education/what-is-nexus/#nexus",
+      "name": "Nexus",
+      "alternateName": "Nexus starship crew simulation",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser on a laptop or desktop",
+      "description": "Nexus trains decision making in a technical world. It is a structured, immersive multiplayer starship simulation for ages 12 and up. Crews work together on missions using real maths, physics and cyber skills. The Director hosts the session, in person in Oxfordshire or online for groups anywhere. Cadets take part as themselves. Conquer difficulties, not people. Problem-solving is the real battle.",
+      "url": "https://simmersion.education/what-is-nexus/",
+      "image": "https://simmersion.education/images/eng-deck.jpg",
+      "inLanguage": "en-GB",
+      "educationalLevel": "Ages 12 and up",
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student",
+        "audienceType": "Ages 12 and up: home-educating families, schools, SEN groups and tutors, clubs, and adults or teams"
+      },
+      "provider": { "@id": "https://simmersion.education/#organization" },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Cadet Training (free practice run)",
+          "url": "https://nexus.simmersion.education/?solo",
+          "price": "0",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/InStock",
+          "description": "A free solo practice run in the browser, to learn the ship and consoles before a crew session."
+        },
+        {
+          "@type": "Offer",
+          "name": "Facilitated Nexus crew session (pilot)",
+          "url": "https://simmersion.education/book-a-pilot/",
+          "price": "22",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/LimitedAvailability",
+          "description": "£22 per player, or £80 for a crew of four. Pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment."
+        }
+      ]
+    },
+    {
+      "@type": ["EducationalApplication", "SoftwareApplication"],
+      "@id": "https://simmersion.education/basketbrain/#app",
+      "name": "BasketBrain",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser",
+      "description": "BasketBrain is a facilitated retail workshop prototype from Simmersion Education. Learners run a supermarket shift hour by hour, then an honest debrief names the cause. It uses plain retail terms: control vs chaos, and shrinkage. It is in playtesting and is not publicly released.",
+      "url": "https://simmersion.education/basketbrain/",
+      "image": "https://simmersion.education/images/bb-store-front.jpg",
+      "provider": { "@id": "https://simmersion.education/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://simmersion.education/#faq",
+      "url": "https://simmersion.education/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this online or in person?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Either. Ed Harnett can bring a pilot to you, at home, in a hall, at a co-op or at a club, with laptops ready. Or he can host it online on a video call. Each online player needs a laptop or desktop with a keyboard, using Chrome or Edge. A headset helps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What age is it for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nexus is for ages 12 and up. It is used with home-educating families, schools, SEN groups and clubs, and with adults and teams. It is not only for SEN learners. A session is about 90 minutes, for a crew of 4, or up to about 10 with Ed's own laptops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is data looked after?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadet accounts are designed to be managed by a parent or guardian, or by a school or organisation for its own cadets. We aim to store only what is needed — typically an email address, the cadet's name, and any progress the parent or organisation chooses to keep. Information is stored in the UK or EU, is never sold, and is not put into public posts or into AI tools. Guest play can stay on the device being used. Safeguarding for a school or agency session follows that organisation's own rules, and the practical side can be talked through before anything is booked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Nexus a role-playing game?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cadets take part as themselves, in a crew aboard a simulated starship. People who have played tabletop RPGs will recognise some of the elements, but it is not role-play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book a pilot, and what does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the booking page at https://simmersion.education/book-a-pilot/. A pilot is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email ed@simmersion.education."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="site">
-      <a class="logo-block" href="#main" aria-label="Simmersion Education">
+      <a class="logo-block" href="/" aria-label="Simmersion Education home">
         <span class="logo-text">simmersion<span class="dot"></span>education</span>
       </a>
-      <nav class="page" aria-label="Page">
-        <a href="#nexus">Nexus</a>
+      <nav class="page" aria-label="Site">
+        <a href="/" aria-current="page">Home</a>
         <a href="/what-is-nexus/">What is Nexus?</a>
+        <a href="/nexus/">Nexus</a>
         <a href="/book-a-pilot/">Book a pilot</a>
-        <a href="#who">Who it’s for</a>
-        <a href="#session">A session</a>
-        <a href="#learn">What they learn</a>
-        <a href="#pilot">Pilot</a>
-        <a href="#about">About</a>
-        <a href="#faq">FAQ</a>
+        <a href="/basketbrain/">BasketBrain</a>
+        <a href="/envoy/">Envoy</a>
+        <a href="/worlds/">All worlds</a>
       </nav>
     </header>
 
@@ -369,9 +516,9 @@
       <section class="hero" aria-labelledby="hero-title" style="border-top:0; padding-top:2.2rem;">
         <div class="narrow">
           <p class="eyebrow">Simmersion Education</p>
-          <h1 id="hero-title">Young crews learn maths, physics, teamwork and confidence aboard a starship.</h1>
+          <h1 id="hero-title">Crews aged 12 and up learn maths, physics, teamwork and confidence aboard a starship.</h1>
           <p class="lead"><strong>Nexus is a facilitated starship simulation.</strong> Cadets take part as themselves, working together as the crew.</p>
-          <p class="lead">It is our first learning world: a human-facilitated mission, supported by a game engine, with the learning built into the work of the crew.</p>
+          <p class="lead">It is our first learning world. The Director hosts the mission, a game engine supports it, and the learning sits in the work of the crew.</p>
         </div>
         <div class="video-frame">
           <video controls playsinline preload="metadata" poster="https://nexusmovie.simmersion.education/poster.jpg" title="Nexus promo film">
@@ -391,9 +538,9 @@
       <section id="nexus" aria-labelledby="nexus-title">
         <div class="narrow">
           <h2 id="nexus-title">What Nexus is</h2>
-          <p>Nexus is a browser-based starship simulation for young people. Cadets take part as themselves, in a crew aboard a simulated starship — not playing a made-up character. They move between the ship’s decks, take on crew roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.</p>
-          <p>A real person facilitates every session. That facilitator, the Director, helps the crew take part, work through the challenge and reflect on what they discovered. The game engine supports the mission; it does not replace the human guide.</p>
-          <p>Learning sits in the DNA of the work, not as an exercise bolted on afterwards. To steer, aim, repair and decide, cadets use real ideas from maths and physics, and they have to explain their thinking to one another. Shipmind, the ship’s supportive AI, is there to help — but the crew still has to do the work.</p>
+          <p>Nexus is a browser-based starship simulation for ages 12 and up. Cadets take part as themselves, in a crew aboard a simulated starship — not playing a made-up character. They move between the ship’s decks, take on crew roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.</p>
+          <p>A real person, the Director, hosts every session. They help the crew take part, work through the challenge, and talk about what they found. The game engine supports the mission. It does not replace the person in the room.</p>
+          <p>The learning is in the work, not stuck on afterwards as a worksheet. To steer, aim, repair and decide, cadets use real ideas from maths and physics, and they have to explain their thinking to one another. Shipmind, the ship’s supportive AI, is there to help — but the crew still has to do the work.</p>
           <p>If you’ve played tabletop RPGs, you’ll recognise some of the elements. Nexus is not role-play: it is a simulation.</p>
           <p>Nexus is currently in demo and playtesting. You can try the demo in a browser today, or book a facilitated pilot session.</p>
           <div class="buttons">
@@ -425,7 +572,7 @@
       <section id="who" aria-labelledby="who-title">
         <div class="narrow">
           <h2 id="who-title">Who it’s for</h2>
-          <p>Nexus is designed for young people, including SEN learners. A teacher, club leader or family can try a facilitated session and see whether it is a good fit before any wider commitment.</p>
+          <p>Nexus is for ages 12 and up, including SEN learners. A teacher, club leader or family can try a session and see whether it fits before you commit to anything more.</p>
         </div>
         <ul class="cards">
           <li>
@@ -446,7 +593,7 @@
       <section id="session" aria-labelledby="session-title">
         <div class="narrow">
           <h2 id="session-title">How a session runs</h2>
-          <p>A pilot session is led by Ed Harnett as host, in person or online, and lasts about 90 minutes. The shape is simple and predictable: a briefing, a mission, and a short debrief.</p>
+          <p>Ed Harnett hosts the session as Director, in person or online. It lasts about 90 minutes. The shape is simple: a briefing, a mission, and a short debrief.</p>
         </div>
         <ol class="steps">
           <li class="step">
@@ -488,7 +635,7 @@
           <figcaption>On the Flex deck, a cadet takes a crew role and gets to work.</figcaption>
         </figure>
         <div class="narrow" style="margin-top:1.4rem;">
-          <p>Cadet records and facilitator reports are in development, and are not a finished feature of the current demo. The sample below shows the direction of travel: skills learned, achievements, and notes from the Director, held in the cadet’s own record.</p>
+          <p>Cadet records and facilitator reports are in development, and are not a finished feature of the current demo. The sample below shows where this is heading: skills learned, achievements, and notes from the Director, held in the cadet’s own record.</p>
         </div>
         <figure class="shot">
           <picture>
@@ -501,11 +648,11 @@
 
       <section id="learn" aria-labelledby="learn-title">
         <div class="narrow">
-          <h2 id="learn-title">What children learn</h2>
+          <h2 id="learn-title">What a crew learns</h2>
           <div class="callout">
             <p>Problem-solving is the real battle, not fighting people.</p>
           </div>
-          <p>The mission asks for the same skills a good classroom wants to grow, practised in a setting that feels purposeful. Crews investigate, decide and explain their thinking. The tone is structured and immersive.</p>
+          <p>The mission asks for the same skills a good classroom wants to grow, practised in a setting that feels purposeful. Crews investigate, decide and explain their thinking. The session is structured and immersive.</p>
         </div>
         <ul class="skills">
           <li>
@@ -537,8 +684,8 @@
       <section id="pilot" aria-labelledby="pilot-title">
         <div class="narrow">
           <h2 id="pilot-title">Book a pilot session</h2>
-          <p>Pilot sessions are open to book. A session is about 90 minutes, led by Ed Harnett: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately.</p>
-          <p>The booking form does not take a payment. Once a date is agreed, you pay by invoice or bank transfer. Nexus is still in playtesting, so this is a pilot.</p>
+          <p>Pilot sessions are open to book. A session is about 90 minutes. Ed Harnett hosts it as Director: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately.</p>
+          <p>You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. Nexus is still in playtesting, so this is a pilot.</p>
           <div class="buttons">
             <a class="button primary" href="/book-a-pilot/">Book a Nexus pilot session</a>
             <a class="button secondary" href="https://nexus.simmersion.education/?solo">Try free Cadet Training</a>
@@ -594,11 +741,11 @@
             </details>
             <details>
               <summary>What age is it for?</summary>
-              <p class="faq-a">For a pilot, ages 12 and over are a guide, and younger players can take part by arrangement. Missions go right up to adult level. It is not only for SEN learners. A session is about 90 minutes, for a crew of 4, or up to about 10 with Ed’s own laptops. <a href="/book-a-pilot/">Book a Nexus pilot session</a>.</p>
+              <p class="faq-a">Nexus is for ages 12 and up. It is used with home-educating families, schools, SEN groups and clubs, and with adults and teams. It is not only for SEN learners. A session is about 90 minutes, for a crew of 4, or up to about 10 with Ed’s own laptops. <a href="/book-a-pilot/">Book a Nexus pilot session</a>.</p>
             </details>
             <details>
               <summary>How is data looked after?</summary>
-              <p class="faq-a">Cadet accounts are designed to be managed by a parent or guardian, or by a school or organisation for its own cadets. We aim to store only what is needed — typically an email address, the cadet’s name, and any progress the parent or organisation chooses to keep. Information is stored in the UK or EU, is never sold, and is not put into public posts or into AI tools. Guest play can stay on the device being used. Safeguarding for a school or agency session follows the host’s rules, and practical arrangements can be talked through before anything is booked.</p>
+              <p class="faq-a">Cadet accounts are designed to be managed by a parent or guardian, or by a school or organisation for its own cadets. We aim to store only what is needed — typically an email address, the cadet’s name, and any progress the parent or organisation chooses to keep. Information is stored in the UK or EU, is never sold, and is not put into public posts or into AI tools. Guest play can stay on the device being used. Safeguarding for a school or agency session follows that organisation’s own rules, and the practical side can be talked through before anything is booked.</p>
             </details>
             <details>
               <summary>Is Nexus a role-playing game?</summary>
@@ -606,7 +753,7 @@
             </details>
             <details>
               <summary>How do I book a pilot, and what does it cost?</summary>
-              <p class="faq-a">Use the <a href="/book-a-pilot/">booking page</a>. A pilot is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. The form does not take a payment: once a date is agreed, you pay by invoice or bank transfer. You can also email <a href="mailto:ed@simmersion.education?subject=Nexus%20pilot%20session%20booking">ed@simmersion.education</a>.</p>
+              <p class="faq-a">Use the <a href="/book-a-pilot/">booking page</a>. A pilot is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email <a href="mailto:ed@simmersion.education?subject=Nexus%20pilot%20session%20booking">ed@simmersion.education</a>.</p>
             </details>
           </div>
         </div>
@@ -616,9 +763,9 @@
         <div class="narrow">
           <h2 id="contact-title">Get in touch</h2>
           <div class="contact-box">
-            <p>To book a Nexus pilot session, use the booking form. For anything else, email Ed:</p>
-            <p><a class="email" href="mailto:ed@edventures.uk">ed@edventures.uk</a></p>
-            <p>The form does not take a payment. Ed replies by email, and you pay by invoice or bank transfer once a date is agreed.</p>
+            <p>To book a Nexus pilot, use the booking form. For anything else about Simmersion Education, email Ed:</p>
+            <p><a class="email" href="mailto:ed@simmersion.education">ed@simmersion.education</a></p>
+            <p>Ed replies by email. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment.</p>
             <div class="buttons">
               <a class="button primary" href="/book-a-pilot/">Book a Nexus pilot session</a>
             </div>
@@ -630,13 +777,14 @@
     <footer>
       <nav aria-label="Footer">
         <a href="/what-is-nexus/">What is Nexus?</a>
+        <a href="/nexus/">Nexus</a>
         <a href="/book-a-pilot/">Book a pilot</a>
+        <a href="/basketbrain/">BasketBrain</a>
         <a href="/worlds/">All worlds</a>
-        <a href="https://nexus.simmersion.education/">Play the demo</a>
-        <a href="https://nexusmovie.simmersion.education/">Promo film</a>
+        <a href="https://nexus.simmersion.education/?solo">Cadet Training</a>
         <a href="https://edventures.uk/">Edventures</a>
       </nav>
-      <p>Contact: <a href="mailto:ed@edventures.uk">ed@edventures.uk</a></p>
+      <p>Contact: <a href="mailto:ed@simmersion.education">ed@simmersion.education</a></p>
       <p>© Simmersion Education</p>
     </footer>
   </div>
