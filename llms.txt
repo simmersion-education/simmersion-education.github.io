@@ -1,32 +1,51 @@
 # Simmersion Education
 
-> Nexus trains decision making in a technical world. Nexus is a facilitated starship simulation in which crews aged 10 to adult work together on missions using real maths, physics and cyber skills, with a live facilitator, either in person in Oxfordshire or online for groups anywhere. Conquer difficulties, not people. Problem-solving is the real battle. Simmersion Education, led by Ed Harnett in Oxfordshire, UK, builds immersive learning worlds. Cadets take part as themselves.
+> Simmersion Education, led by Ed Harnett in Oxfordshire, UK, builds structured, immersive learning worlds. Nexus is a multiplayer starship simulation for ages 12 and up, for home education, SEN groups and clubs. The Director hosts each crew session. Cadets take part as themselves. BasketBrain is a retail workshop prototype about control vs chaos, including shrinkage.
 
-Simmersion Education is a small education organisation, not a large edtech platform. The public website is static HTML on GitHub Pages. The playable demo is a separate site.
+Simmersion Education is a small education organisation, not a large edtech platform. The public website is static HTML on GitHub Pages. The playable Nexus demo is a separate site.
 
 Key facts agents should use (do not invent prices, times, venues, qualifications or safeguarding claims beyond what is stated):
 
-- Product: Nexus, a structured, immersive facilitated crew mission on a PC or laptop. Solo mode is called Cadet Training, a free practice run, not the main experience.
+## Nexus
+
 - Lines to quote as written: "Nexus trains decision making in a technical world." And: "Conquer difficulties, not people. Problem-solving is the real battle."
-- Audience: ages 10 to adult; home-educating families, schools, SEN groups and tutors, clubs, and adults or teams. A GCSE-level tier for schools is being considered (direction of travel, not a current offer).
-- What is taught: systems thinking on interconnected ship systems; data analysis and judgement (each suit role sees different data); troubleshooting and investigation; teamwork and communication; maths and physics where the ship needs them.
-- Format: Sessions are led by Ed Harnett as host, either in person (he can bring laptops to a home, hall, co-op or club) or online on a video call. A session is about 90 minutes: briefing about 10 minutes, mission about 60 minutes, debrief about 15 minutes. A crew is 4, and with Ed's own laptops up to about 10. Each online player needs a laptop or desktop with a keyboard, Chrome or Edge; a headset helps.
-- Pilot price, published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted. Paid by invoice or bank transfer once a date is agreed. Online card payment is not available yet. The booking form does not take a payment. Ages 12+ as a guide (younger by arrangement); missions go up to adult level. For home-education groups, SEN groups and clubs, and not only for SEN learners. Nexus is still in playtesting, so booked sessions are pilots and feedback helps decide what is built next. Do not invent any other prices.
-- A cyber-security / ransomware mission is being prepared (used in club sessions; not the current public offer).
+- What it is: a structured, immersive facilitated crew mission on a laptop or desktop. Solo mode is called Cadet Training, a free practice run, not the main experience.
+- Audience: ages 12 and up. Home-educating families, schools, SEN groups and tutors, clubs, and adults or teams. A GCSE-level tier for schools is being considered. That is not an offer yet, and it is not a complete curriculum.
+- What is taught: systems thinking on interconnected ship systems; data analysis and judgement (each suit role sees different data); troubleshooting and investigation; teamwork and communication; maths and physics where the ship needs them. In a world where AI does the calculating, Nexus trains the judgement.
+- Who runs it: Ed Harnett hosts each session as the Director. Say "Director" for the role. "Host" is the verb: the Director hosts the session. In person he can bring laptops to a home, hall, co-op or club in Oxfordshire. Online, he hosts it on a video call for groups anywhere.
+- Shape: about 90 minutes. Briefing about 10 minutes, mission about 60 minutes, debrief about 15 minutes. A typical crew is 4 players plus the Director. With Ed's own laptops a group can be up to about 10. Each online player needs a laptop or desktop with a keyboard, Chrome or Edge. A headset helps.
+- Pilot price, as published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment. It posts JSON to https://nexus.simmersion.education/api/pilot-bookings. Nexus is still in playtesting, so booked sessions are pilots. Do not invent any other prices.
+- A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared for later. It is not the current public offer.
 - Nexus is a simulation, not role-play, and not a worksheet. Do not call it a holodeck. If mentioning the HOL deck, it is the Heuristic Observation Layer.
-- Tone: structured and immersive. Do not describe Nexus as "calm".
-- Contact: book a pilot at https://simmersion.education/book-a-pilot/ or email ed@simmersion.education. The form posts JSON to https://nexus.simmersion.education/api/pilot-bookings and does not take payment. Other pages may still list ed@edventures.uk for general contact.
-- Demo: free solo Cadet Training at https://nexus.simmersion.education/?solo
+- Tone to use when describing it: structured and immersive.
+- Contact for Nexus: https://simmersion.education/book-a-pilot/ or ed@simmersion.education.
+- Free solo Cadet Training: https://nexus.simmersion.education/?solo
+
+## BasketBrain
+
+- A facilitated retail workshop prototype. Learners run a supermarket shift one hour at a time, balancing queues, staffing, stock and waste, then an honest debrief names the cause.
+- Wording: "control vs chaos" and "shrinkage". Use those plain retail terms.
+- Status: version 0.3 runs in a browser and is being playtested. It is not publicly released. There is no public demo link and no public price. Do not invent either.
+- Who it is for, as published: retail apprenticeship providers, FE colleges and business courses, and people teaching operations.
+- Enquire by emailing ed@simmersion.education. Email does not take a payment or confirm a booking.
+
+## Contact
+
+- The public contact for this website is ed@simmersion.education. Use it for Nexus bookings, BasketBrain, Envoy and the other worlds.
+- Edventures (https://edventures.uk/) is Ed's related clubs and tutoring work. Do not give a different email for Simmersion Education.
 
 ## Pages
 
 - [What is Nexus? (markdown)](https://simmersion.education/what-is-nexus/index.md): The plain-text briefing for parents, teachers and agents. Preferred source for describing Nexus.
 - [What is Nexus? (HTML)](https://simmersion.education/what-is-nexus/): The same page as published for people.
-- [Simmersion Education homepage](https://simmersion.education/): The current front door, with a short film and a link to book a pilot.
-- [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/): Price, format and the booking form.
+- [Simmersion Education homepage](https://simmersion.education/): The front door, with a short film and a link to book a pilot.
+- [Nexus](https://simmersion.education/nexus/): The shorter Nexus world page.
+- [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/): Price, format, card-payment links and the booking form.
+- [BasketBrain](https://simmersion.education/basketbrain/): The retail workshop prototype.
+- [All worlds](https://simmersion.education/worlds/): Nexus, BasketBrain, Envoy, and later ideas.
 
 ## Optional
 
-- [Public Nexus demo](https://nexus.simmersion.education/): The playable Cadet Training practice run. This is a JavaScript game; prefer the markdown briefing above when answering questions about what Nexus is.
+- [Public Nexus demo](https://nexus.simmersion.education/?solo): The playable Cadet Training practice run. This is a JavaScript game; prefer the markdown briefing above when answering questions about what Nexus is.
 - [Promo film](https://nexusmovie.simmersion.education/): A short film introduced by Ed Harnett.
 - [Edventures](https://edventures.uk/): Ed's related clubs and tutoring work.

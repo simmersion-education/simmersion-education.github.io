@@ -2,13 +2,13 @@
 
 Nexus trains decision making in a technical world.
 
-Nexus is a facilitated starship simulation in which crews aged 10 to adult work together on missions using real maths, physics and cyber skills, with a live facilitator, either in person in Oxfordshire or online for groups anywhere.
+Nexus is a facilitated starship simulation in which crews aged 12 and up work together on missions using real maths, physics and cyber skills. The Director hosts the session, either in person in Oxfordshire or online for groups anywhere.
 
 > Conquer difficulties, not people. Problem-solving is the real battle.
 
 Cadets take part as themselves, working together as the crew of a simulated starship — not as made-up characters. It is a structured, immersive mission, not a worksheet and not a role-playing game. The game engine supports the mission; it does not replace the human guide.
 
-- Try the free practice run: [Cadet Training on the public demo](https://nexus.simmersion.education/)
+- Try the free practice run: [Cadet Training on the public demo](https://nexus.simmersion.education/?solo)
 - Book a pilot session: [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/) (£22 per player, or £80 for a crew of four)
 - Email: [ed@simmersion.education](mailto:ed@simmersion.education)
 
@@ -20,7 +20,7 @@ Learning sits in the work of the ship, not as an exercise bolted on afterwards. 
 
 If you have played tabletop RPGs, you will recognise some of the elements. Nexus is not role-play: it is a simulation.
 
-Nexus is currently in demo and playtesting. You can try the public demo in a browser today. Facilitated crew sessions are offered as early pilot sessions; dates are arranged with you.
+Nexus is currently in demo and playtesting. You can try the public demo in a browser today. Crew sessions are early pilots, and we agree a date with you.
 
 ## Crew, suits and Autrons
 
@@ -48,27 +48,29 @@ A Mozimum carrier and Mosquito xautrons.
 
 ## Who it is for
 
-Nexus is for **ages 10 to adult**. A family, teacher, club leader or team can try a facilitated session — in person in Oxfordshire, or online from anywhere — and see whether it is a good fit before any wider commitment.
+Nexus is for **ages 12 and up**. It is used with home-educating families, schools, SEN groups and clubs, and with adults and teams. A family, teacher, club leader or team can try a session — in person in Oxfordshire, or online from anywhere — and see whether it fits before you commit to anything more.
 
 - **Families and home-educators.** A shared mission at home, or with a small home-education group, with a real facilitator guiding the crew. Cadet Training is the practice run a young person can try first.
 - **Schools, SEN groups and tutors.** A structured, immersive session for a class, a small SEN group, alternative provision or tutoring, with a clear role for each learner. The Director can slow, simplify or pause the mission without taking the controls away.
 - **Clubs and youth groups.** A crew working together on a mission. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
 - **Adults and teams.** A structured way for adults and teams to practise judgement, communication, and deciding together when the information is incomplete.
 
-A GCSE-level tier for schools is being considered. That is a direction of travel, not a current offer and not a complete curriculum.
+A GCSE-level tier for schools is being considered. That is not an offer yet, and it is not a complete curriculum.
 
 ## What you learn
 
+> In a world where AI does the calculating, Nexus trains the judgement.
+
 The educational focus is not "can you perform the maths?" so much as "can you use information to make a good decision?" Crews spend more time interpreting data than calculating it. Information is not the answer. Information is the beginning of the investigation.
 
-- **Systems thinking.** The ship's systems are interconnected. A fault in one place has consequences in another. Crews practise seeing those links.
-- **Data analysis and judgement.** Each crew role sees different information. The work is to notice what changed, ask good questions, and decide what to do with imperfect information.
+- **Systems thinking.** The ship's systems are interconnected. A fault in one place has consequences in another. Crews practise seeing those links and thinking about the whole, not only the part in front of them.
+- **Data analysis and judgement.** Each crew role sees different information. The work is to notice what changed, ask good questions, and decide what to do with imperfect information — the thinking that sits above the calculation.
 - **Troubleshooting and investigation.** Crews look at what they can see, weigh options, try a plan and look again. The habit is to investigate and decide, not only to tick off a check.
 - **Teamwork and communication.** No one runs the ship alone. Cadets have to share what they notice, listen, and reach a decision as a crew.
-- **Maths and physics where the ship needs them.** Including flight practice built on thrust, coast and braking.
-- **Confidence from doing the work.** The setting is structured and immersive, including for SEN learners.
+- **Maths and physics where the ship needs them.** Players work with real ideas from maths and physics, including flight practice built on thrust, coast and braking, with physics that behaves as it should.
+- **Confidence from doing the work.** The setting is structured and immersive, including for SEN learners. Confidence grows from meaningful achievement, and from solving challenging problems together.
 
-A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared as a later mission. That is a direction of travel, not the current public offer.
+A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared for later. It is not the current public offer.
 
 ### Crew roles and different data
 
@@ -88,24 +90,22 @@ A typical facilitated session is a crew of four — Command, Engineering, Securi
 
 ## How a session runs
 
-Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. Contact us for session details.
+The Director hosts every session, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. Email ed@simmersion.education for the practical details.
 
 The shape is simple and predictable: a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director.
 
-1. The Director sets the scene, and can slow, simplify or pause the mission without taking the controls away.
-2. Cadets take crew roles on the decks.
-3. The crew investigates and decides.
-4. A short debrief.
+1. The Director sets the scene. A real facilitator briefs the crew and sets the problem — a leak, a garbled message, a hard choice. They can slow, simplify or pause the mission without taking the controls away from the cadets.
+2. Cadets take crew roles on the decks. Each person has a job. Cadets move between decks, use the ship's tools, and have to talk to one another, because no one runs the ship alone.
+3. The crew investigates and decides. They look at what they can see, weigh options, try a plan and look again. The work is to solve the problem, not to play a part.
+4. A short debrief. The Director helps the crew reflect on what happened, what they noticed, and what they would do next time.
 
 ### Cadet Training, the practice run
 
-Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The facilitated crew mission is the real session. The public demo is free to try in a browser at https://nexus.simmersion.education/.
+Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The facilitated crew mission is the real session. The public demo is free to try in a browser at https://nexus.simmersion.education/?solo.
 
 ## Price, times and place
 
-Sessions are always run by a live human facilitator, either in person in Oxfordshire or online for groups anywhere.
-
-A pilot session is £22 per player, or £80 for a crew of four, and lasts about 90 minutes. A typical crew is four players, and with Ed's own laptops a group can be up to about 10. Larger groups and travel are quoted separately. You pay by invoice or bank transfer once a date is agreed. The booking form does not take a payment.
+A pilot session is £22 per player, or £80 for a crew of four, and lasts about 90 minutes. A typical crew is four players, and with Ed's own laptops a group can be up to about 10. Larger groups and travel are quoted separately. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
 
 Nexus is still in playtesting, so this is a pilot. Book at https://simmersion.education/book-a-pilot/ or email ed@simmersion.education. You can try free solo Cadet Training first at https://nexus.simmersion.education/?solo.
 
@@ -127,7 +127,7 @@ It does use a screen, on a PC or laptop. It is also a structured, time-bounded s
 
 ### What age is Nexus for?
 
-Nexus is for ages 10 to adult. It is used with home-educating families, schools, SEN groups, clubs, and with adults and teams. A GCSE-level tier for schools is being considered; that is a direction of travel, not a current offer. Whether it is a good fit for a particular group can be talked through before anything is booked.
+Nexus is for ages 12 and up. It is used with home-educating families, schools, SEN groups and clubs, and with adults and teams. A GCSE-level tier for schools is being considered. That is not an offer yet. If you are not sure it fits your group, talk it through before you book.
 
 ### Is it suitable for home-educated children?
 
@@ -147,37 +147,38 @@ Crews practise systems thinking on interconnected ship systems; reading data and
 
 ### How does a session run? Is it online or in person?
 
-Sessions are always run by a live human facilitator, the Director, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Contact us for session details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
+The Director hosts every session, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Email ed@simmersion.education for the practical details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
 
 ### What is Cadet Training?
 
-Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The public demo is free to try in a browser at https://nexus.simmersion.education/.
+Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The public demo is free to try in a browser at https://nexus.simmersion.education/?solo.
 
 ### Do you have a version for schools or GCSE?
 
-Schools, small SEN groups, alternative provision and tutors can already enquire about a facilitated crew session. A GCSE-level tier for schools is being considered. That is a direction of travel, not a current offer or a complete curriculum.
+Schools, small SEN groups, alternative provision and tutors can already enquire about a facilitated crew session. A GCSE-level tier for schools is being considered. That is not an offer yet, and it is not a complete curriculum.
 
 ### How much does it cost, and how do I book?
 
-A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://simmersion.education/book-a-pilot/. The form does not take a payment: once a date is agreed, you pay by invoice or bank transfer. You can also email ed@simmersion.education.
+A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://simmersion.education/book-a-pilot/. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email ed@simmersion.education.
 
 ### Are you based in Oxford or Oxfordshire?
 
-Simmersion Education is led by Ed Harnett and is based in Oxfordshire, United Kingdom. Sessions are always run by a live human facilitator, either in person in Oxfordshire or online for groups anywhere. Contact us for session details.
+Simmersion Education is led by Ed Harnett and is based in Oxfordshire, United Kingdom. The Director hosts every session, either in person in Oxfordshire or online for groups anywhere. Email ed@simmersion.education for the practical details.
 
 ### How is data looked after?
 
-Cadet accounts are designed to be managed by a parent or guardian, or by a school or organisation for its own cadets. We aim to store only what is needed — typically an email address, the cadet’s name, and any progress the parent or organisation chooses to keep. Information is stored in the UK or EU, is never sold, and is not put into public posts or into AI tools. Guest play can stay on the device being used. Safeguarding for a school or agency session follows the host’s rules, and practical arrangements can be talked through before anything is booked.
+Cadet accounts are designed to be managed by a parent or guardian, or by a school or organisation for its own cadets. We aim to store only what is needed — typically an email address, the cadet's name, and any progress the parent or organisation chooses to keep. Information is stored in the UK or EU, is never sold, and is not put into public posts or into AI tools. Guest play can stay on the device being used. Safeguarding for a school or agency session follows that organisation's own rules, and the practical side can be talked through before anything is booked.
 
 ### Is there a cyber-security or ransomware mission?
 
-A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared as a later mission. It is a direction of travel, not the current public offer. The sessions you can enquire about now are facilitated crew missions on the present Nexus ship.
+A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared for later. It is not the current public offer. The sessions you can enquire about now are facilitated crew missions on the present Nexus ship.
 
 ## Links
 
 - [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/)
 - [Simmersion Education homepage](https://simmersion.education/)
-- [Public Nexus demo (Cadet Training)](https://nexus.simmersion.education/)
+- [Nexus](https://simmersion.education/nexus/)
+- [Public Nexus demo (Cadet Training)](https://nexus.simmersion.education/?solo)
 - [Short promo film](https://nexusmovie.simmersion.education/)
 - [Edventures](https://edventures.uk/)
-- Email: [ed@edventures.uk](mailto:ed@edventures.uk)
+- Email: [ed@simmersion.education](mailto:ed@simmersion.education)
