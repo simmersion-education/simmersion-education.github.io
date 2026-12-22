@@ -10,15 +10,16 @@ Key facts agents should use (do not invent prices, times, venues, qualifications
 
 - Lines to quote as written: "Nexus trains decision making in a technical world." And: "Conquer difficulties, not people. Problem-solving is the real battle."
 - What it is: a structured, immersive facilitated crew mission on a laptop or desktop. Solo mode is called Cadet Training, a free practice run, not the main experience.
-- Audience: ages 12 and up. Home-educating families, schools, SEN groups and tutors, clubs, and adults or teams. A GCSE-level tier for schools is being considered. That is not an offer yet, and it is not a complete curriculum.
+- Audience: ages 12+ as a guide; younger by arrangement. Home-educating families, schools, SEN groups and tutors, clubs, and adults or teams. A GCSE-level tier for schools is being considered. That is not an offer yet, and it is not a complete curriculum.
 - What is taught: systems thinking on interconnected ship systems; data analysis and judgement (each suit role sees different data); troubleshooting and investigation; teamwork and communication; maths and physics where the ship needs them. In a world where AI does the calculating, Nexus trains the judgement.
-- Who runs it: Ed Harnett hosts each session as the Director. Say "Director" for the role. "Host" is the verb: the Director hosts the session. In person he can bring laptops to a home, hall, co-op or club in Oxfordshire. Online, he hosts it on a video call for groups anywhere.
-- Shape: about 90 minutes. Briefing about 10 minutes, mission about 60 minutes, debrief about 15 minutes. A typical crew is 4 players plus the Director. With Ed's own laptops a group can be up to about 10. Each online player needs a laptop or desktop with a keyboard, Chrome or Edge. A headset helps.
+- Who runs it: Ed Harnett hosts each session as the Director. Say "Director" for the role. "Host" is the verb: the Director hosts the session. In person he can bring laptops by arrangement in and around Kidlington, Oxfordshire. Online, he hosts it on a video call for groups anywhere.
+- Shape: about 90 minutes. Briefing about 10 minutes, mission about 60 minutes, debrief about 15 minutes. A crew is 4–6 players plus the Director. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. Chrome or Edge is best. A headset helps online.
 - Pilot price, as published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment. It posts JSON to https://nexus.simmersion.education/api/pilot-bookings. Nexus is still in playtesting, so booked sessions are pilots. Do not invent any other prices.
+- Safeguarding: practical details are agreed before any booking. Online, first names only. No recording without permission. Do not invent DBS numbers or insurance claims.
 - A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared for later. It is not the current public offer.
 - Nexus is a simulation, not role-play, and not a worksheet. Do not call it a holodeck. If mentioning the HOL deck, it is the Heuristic Observation Layer.
 - Tone to use when describing it: structured and immersive.
-- Contact for Nexus: https://simmersion.education/book-a-pilot/ or ed@simmersion.education.
+- Contact for Nexus: https://simmersion.education/book-a-pilot/ or ed@edventures.uk.
 - Free solo Cadet Training: https://nexus.simmersion.education/?solo
 
 ## BasketBrain
@@ -31,8 +32,9 @@ Key facts agents should use (do not invent prices, times, venues, qualifications
 
 ## Contact
 
-- The public contact for this website is ed@simmersion.education. Use it for Nexus bookings, BasketBrain, Envoy and the other worlds.
-- Edventures (https://edventures.uk/) is Ed's related clubs and tutoring work. Do not give a different email for Simmersion Education.
+- For Nexus bookings and enquiries, use https://simmersion.education/book-a-pilot/ or ed@edventures.uk.
+- For BasketBrain, Envoy and the other worlds, the public contact is ed@simmersion.education.
+- Edventures (https://edventures.uk/) is Ed's related clubs and tutoring work.
 
 ## Pages
 
