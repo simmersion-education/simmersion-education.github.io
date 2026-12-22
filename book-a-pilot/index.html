@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Book a Nexus pilot session — Simmersion Education</title>
-  <meta name="description" content="Book a Nexus pilot for ages 12 and up. A structured, immersive starship simulation. The Director hosts the session. £22 per player, or £80 for a crew of four.">
+  <title>Book a Nexus session — Simmersion Education</title>
+  <meta name="description" content="Book or enquire about a 90-minute Director-led Nexus session. Ages 12+ as a guide. £22 per player, or £80 for a crew of four. Online, or in person in and around Kidlington.">
   <link rel="canonical" href="https://simmersion.education/book-a-pilot/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Book a Nexus pilot session — Simmersion Education">
-  <meta property="og:description" content="Book a Nexus pilot for ages 12 and up. A structured, immersive starship simulation. The Director hosts the session. £22 per player, or £80 for a crew of four.">
+  <meta property="og:title" content="Book a Nexus session — Simmersion Education">
+  <meta property="og:description" content="Book or enquire about a 90-minute Director-led Nexus session. Ages 12+ as a guide. £22 per player, or £80 for a crew of four.">
   <meta property="og:url" content="https://simmersion.education/book-a-pilot/">
   <meta property="og:image" content="https://simmersion.education/images/eng-deck.jpg">
   <meta property="og:locale" content="en_GB">
@@ -203,7 +203,7 @@
       color: var(--muted);
     }
 
-    .cards {
+    .cards, .facts, .prices {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
       gap: .95rem;
@@ -211,13 +211,29 @@
       padding: 0;
       list-style: none;
     }
-    .cards li, .step {
+    .cards li, .step, .facts li, .prices li {
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 12px;
       padding: 1.15rem 1.15rem 1.2rem;
     }
-    .cards p, .step p { color: var(--muted); }
+    .cards p, .step p, .facts p, .prices p { color: var(--muted); }
+    .facts strong, .prices strong {
+      display: block;
+      font-size: .82rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: .3rem;
+    }
+    .prices .amount {
+      display: block;
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      letter-spacing: -.02em;
+      margin: 0 0 .4rem;
+    }
 
     .steps {
       display: grid;
@@ -259,17 +275,18 @@
     }
     .callout p { margin: 0; font-size: 1.2rem; font-weight: 700; line-height: 1.4; }
 
-    .contact-box, .booking-form {
+    .contact-box, .booking-form, .safeguard {
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: var(--radius);
       padding: 1.3rem 1.35rem;
     }
-    .contact-box a.email {
+    .contact-box a.email, .safeguard a.email {
       font-weight: 800;
       font-size: 1.25rem;
       word-break: break-word;
     }
+    .safeguard { border-left: 5px solid var(--navy); }
 
     .form-grid {
       display: grid;
@@ -399,28 +416,28 @@
   "url": "https://simmersion.education/what-is-nexus/",
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "Web browser on a laptop or desktop",
-  "educationalLevel": "Ages 12 and up",
-  "description": "Book a Nexus pilot session. A structured, immersive starship simulation for ages 12 and up. The Director hosts the session, in person or online.",
+  "educationalLevel": "Ages 12 and up as a guide",
+  "description": "Book a Director-led Nexus session. Young people crew a starship together, solve problems, and build teamwork and confidence. About 90 minutes, online or in person in and around Kidlington.",
   "provider": {
     "@type": "EducationalOrganization",
     "@id": "https://simmersion.education/#organization",
     "name": "Simmersion Education",
-    "email": "ed@simmersion.education",
+    "email": "ed@edventures.uk",
     "url": "https://simmersion.education/"
   },
   "offers": [
     {
       "@type": "Offer",
-      "name": "Nexus pilot, per player",
-      "url": "https://simmersion.education/book-a-pilot/",
+      "name": "Nexus session, per player",
+      "url": "https://buy.stripe.com/14A9AVgQm4ax9B77bX67S02",
       "price": "22",
       "priceCurrency": "GBP",
       "description": "£22 per player. Pay by card from this page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment."
     },
     {
       "@type": "Offer",
-      "name": "Nexus pilot, crew of four",
-      "url": "https://simmersion.education/book-a-pilot/",
+      "name": "Nexus session, crew of four",
+      "url": "https://buy.stripe.com/7sY14p0Ro5eB7sZ8g167S03",
       "price": "80",
       "priceCurrency": "GBP",
       "description": "£80 for a crew of four."
@@ -451,75 +468,45 @@
       <section class="hero" aria-labelledby="hero-title" style="border-top:0; padding-top:2.2rem;">
         <div class="narrow">
           <p class="eyebrow">Simmersion Education</p>
-          <h1 id="hero-title">Nexus: crew a starship, solve problems together.</h1>
-          <p class="lead"><strong>A structured, immersive space-frontier simulation</strong> for ages 12 and up. Each player takes a station on the ship, and the crew has to talk, listen and think together.</p>
+          <h1 id="hero-title">Book a Nexus session</h1>
+          <p class="lead"><strong>Young people crew a starship together, solve problems, and build teamwork and confidence.</strong> A Director-led session lasts about 90 minutes. Ages 12+ as a guide.</p>
           <div class="buttons">
-            <a class="button primary" href="#book">Book a session</a>
+            <a class="button primary" href="#book">Send a booking request</a>
+            <a class="button secondary" href="#price">Pay by card</a>
             <a class="button secondary" href="https://nexus.simmersion.education/?solo">Try free Cadet Training</a>
           </div>
         </div>
       </section>
 
-      <section id="what" aria-labelledby="what-title">
+      <section id="glance" aria-labelledby="glance-title">
         <div class="narrow">
-          <h2 id="what-title">What it is</h2>
-          <div class="callout">
-            <p>Problem-solving is the real battle, not fighting people.</p>
-          </div>
-          <p>Nexus is a structured, immersive space-frontier simulation for ages 12 and up. Each player takes a station on the ship, and the crew has to talk, listen and think together. It builds teamwork, communication and confidence, and it sparks curiosity about science and technology through play.</p>
-          <p>Screens are part of it, but the work is between people. The Director hosts the session, a little like a games master at a table, and cadets take part as themselves. It is a simulation, not a role-playing game.</p>
+          <h2 id="glance-title">In 30 seconds</h2>
+          <p>If a friend mentioned Nexus, this is the whole offer: a small crew, a live mission, and a real Director in the session.</p>
         </div>
-        <figure class="shot">
-          <picture>
-            <source type="image/webp" srcset="/images/eng-deck.webp">
-            <img src="/images/eng-deck.jpg" width="1280" height="720" alt="The Engineering deck on Nexus, seen from above, with a glowing circular reactor at the centre and conduits running out to the surrounding machinery." loading="lazy" decoding="async">
-          </picture>
-          <figcaption>The Engineering deck, built around the ship’s reactor — one of the places a session can unfold.</figcaption>
-        </figure>
-      </section>
-
-      <section id="who" aria-labelledby="who-title">
-        <div class="narrow">
-          <h2 id="who-title">Who it’s for</h2>
-          <p>Nexus is for ages 12 and up, including home-education groups, SEN groups and clubs. It is not only for SEN learners, and it also works for adults and teams.</p>
-        </div>
-        <ul class="cards">
+        <ul class="facts">
           <li>
-            <h3>Home-education groups</h3>
-            <p>A shared mission for a family or a small home-education group, with the Director hosting the crew.</p>
+            <strong>About 90 minutes</strong>
+            <p>10 minutes of briefing, 60 minutes of live mission, then 15 minutes of debrief.</p>
           </li>
           <li>
-            <h3>SEN groups</h3>
-            <p>A structured session with a station for each player, including for SEN learners.</p>
+            <strong>A crew of 4–6</strong>
+            <p>Each player takes a station. Nobody runs the ship alone. Younger players by arrangement.</p>
           </li>
           <li>
-            <h3>Clubs</h3>
-            <p>A crew working together on teamwork and confidence, in a hall, a co-op or a club.</p>
-          </li>
-        </ul>
-      </section>
-
-      <section id="format" aria-labelledby="format-title">
-        <div class="narrow">
-          <h2 id="format-title">How a pilot runs</h2>
-          <p>Ed Harnett hosts each session as Director. A session lasts about 90 minutes. A crew is 4. With Ed’s own laptops, a group can be up to about 10.</p>
-        </div>
-        <ul class="cards">
-          <li>
-            <h3>In person</h3>
-            <p>Ed can bring Nexus to you, at home, in a hall, at a co-op or at a club, with laptops ready.</p>
+            <strong>Laptop or desktop</strong>
+            <p>Each player needs a keyboard. Phones and tablets will not do. Chrome or Edge is best. A headset helps online.</p>
           </li>
           <li>
-            <h3>Online</h3>
-            <p>Ed can run it on a video call. Each player needs a laptop or desktop with a keyboard, using Chrome or Edge. A headset helps.</p>
+            <strong>Online or in person</strong>
+            <p>Online on a hosted video call and in the browser, or in person in and around Kidlington, Oxfordshire. Ed can bring laptops by arrangement.</p>
           </li>
         </ul>
       </section>
 
       <section id="session" aria-labelledby="session-title">
         <div class="narrow">
-          <h2 id="session-title">A session</h2>
-          <p>About 90 minutes, in three parts. The Director hosts the session, in the room or on the call.</p>
+          <h2 id="session-title">How a session runs</h2>
+          <p>Ed Harnett hosts each session as Director, in the room or on the call. Cadets take part as themselves. It is a simulation, not a role-playing game.</p>
         </div>
         <ol class="steps">
           <li class="step">
@@ -530,7 +517,7 @@
           </li>
           <li class="step">
             <div>
-              <h3>Mission</h3>
+              <h3>Live mission</h3>
               <p>About 60 minutes. The crew talks, listens and thinks together to solve the problem.</p>
             </div>
           </li>
@@ -541,30 +528,54 @@
             </div>
           </li>
         </ol>
+        <figure class="shot">
+          <picture>
+            <source type="image/webp" srcset="/images/eng-deck.webp">
+            <img src="/images/eng-deck.jpg" width="1280" height="720" alt="The Engineering deck on Nexus, seen from above, with a glowing circular reactor at the centre and conduits running out to the surrounding machinery." loading="lazy" decoding="async">
+          </picture>
+          <figcaption>The Engineering deck, built around the ship’s reactor — one of the places a session can unfold.</figcaption>
+        </figure>
       </section>
 
       <section id="price" aria-labelledby="price-title">
         <div class="narrow">
-          <h2 id="price-title">Pilot price</h2>
-          <div class="contact-box">
-            <p>The pilot price is <strong>£22 per player</strong>, or <strong>£80 for a crew of four</strong>.</p>
-            <p>For a larger group, or if travel is needed, ask for a quote.</p>
-            <p>You can pay by card now, or pay by invoice or bank transfer once a date is agreed. This form does not take a payment.</p>
-            <div class="buttons">
-              <a class="button primary" href="https://buy.stripe.com/14A9AVgQm4ax9B77bX67S02">Pay by card: £22 per player</a>
-              <a class="button primary" href="https://buy.stripe.com/7sY14p0Ro5eB7sZ8g167S03">Pay by card: £80 per crew of four</a>
-            </div>
+          <h2 id="price-title">Price</h2>
+          <p>The pilot price is <strong>£22 per player</strong>, or <strong>£80 for a crew of four</strong>. For a larger group, or if travel is needed, ask for a quote.</p>
+          <p>You can pay by card now, or send a booking request and pay by invoice or bank transfer once a date is agreed. The form does not take a payment.</p>
+        </div>
+        <ul class="prices">
+          <li>
+            <strong>Per player</strong>
+            <span class="amount">£22</span>
+            <p>Pay by card for each player in the crew.</p>
+            <p class="buttons"><a class="button primary" href="https://buy.stripe.com/14A9AVgQm4ax9B77bX67S02">Pay by card: £22 per player</a></p>
+          </li>
+          <li>
+            <strong>Crew of four</strong>
+            <span class="amount">£80</span>
+            <p>Pay by card for a ready crew of four.</p>
+            <p class="buttons"><a class="button primary" href="https://buy.stripe.com/7sY14p0Ro5eB7sZ8g167S03">Pay by card: £80 per crew of four</a></p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="try" aria-labelledby="try-title">
+        <div class="narrow">
+          <h2 id="try-title">Try it first</h2>
+          <p>Free solo Cadet Training is a practice run in the browser. It is a taster, not the crew mission. Nexus is still in playtesting, so booked sessions are pilots, and your feedback helps decide what is built next.</p>
+          <div class="buttons">
+            <a class="button secondary" href="https://nexus.simmersion.education/?solo">Try free solo Cadet Training</a>
           </div>
         </div>
       </section>
 
-      <section id="pilot-note" aria-labelledby="note-title">
+      <section id="safeguarding" aria-labelledby="safe-title">
         <div class="narrow">
-          <h2 id="note-title">An honest note</h2>
-          <p>Nexus is still in playtesting, so this is a pilot. Your feedback is part of the deal, and it helps decide what is built next.</p>
-          <p>You can try it first, on your own, with free solo Cadet Training.</p>
-          <div class="buttons">
-            <a class="button secondary" href="https://nexus.simmersion.education/?solo">Try free solo Cadet Training</a>
+          <h2 id="safe-title">Safeguarding and practical details</h2>
+          <div class="safeguard">
+            <p>Safeguarding and practical details are agreed before any booking. Online, players use first names only. There is no recording without permission.</p>
+            <p>If you want to talk it through first, email Ed. An enquiry does not confirm a booking.</p>
+            <p><a class="email" href="mailto:ed@edventures.uk?subject=Nexus%20session%20enquiry">ed@edventures.uk</a></p>
           </div>
         </div>
       </section>
@@ -576,13 +587,15 @@
         </div>
       </section>
 
+      <!-- After the playtest: a short clip and real parent quotes can be added here. Do not publish placeholders. -->
+
       <section id="book" aria-labelledby="book-title">
         <div class="narrow">
-          <h2 id="book-title">Book a session</h2>
-          <p>Tell Ed a little about your group. He will reply by email to agree a date. Nothing is paid through this form.</p>
+          <h2 id="book-title">Send a booking request</h2>
+          <p>Tell Ed a little about your group. He will reply by email to agree a date. Nothing is paid through this form. You can also email <a href="mailto:ed@edventures.uk?subject=Nexus%20session%20enquiry">ed@edventures.uk</a>.</p>
           <div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
           <noscript>
-            <p class="form-status error">Email <a href="mailto:ed@simmersion.education?subject=Nexus%20pilot%20session%20booking">ed@simmersion.education</a> instead.</p>
+            <p class="form-status error">Email <a href="mailto:ed@edventures.uk?subject=Nexus%20session%20booking">ed@edventures.uk</a> instead.</p>
           </noscript>
           <form id="booking-form" class="booking-form" novalidate>
             <p class="hint" id="form-hint">Required fields are marked with an asterisk.</p>
@@ -606,11 +619,12 @@
               <div class="field">
                 <label for="child-age">Age or ages <span class="req" aria-hidden="true">*</span></label>
                 <input id="child-age" name="childAge" type="text" inputmode="text" autocomplete="off" required maxlength="80" aria-describedby="age-hint">
-                <p class="hint" id="age-hint">For example, 12, or 12 and 14.</p>
+                <p class="hint" id="age-hint">For example, 12, or 12 and 14. Ages 12+ as a guide; younger by arrangement.</p>
               </div>
               <div class="field">
                 <label for="group-size">Group size <span class="req" aria-hidden="true">*</span></label>
-                <input id="group-size" name="groupSize" type="number" inputmode="numeric" min="1" step="1" required>
+                <input id="group-size" name="groupSize" type="number" inputmode="numeric" min="1" step="1" required aria-describedby="size-hint">
+                <p class="hint" id="size-hint">A crew is usually 4–6 players.</p>
               </div>
               <div class="field">
                 <label for="location">Town <span class="optional">(optional)</span></label>
@@ -657,7 +671,7 @@
         <a href="https://nexusmovie.simmersion.education/">Promo film</a>
         <a href="https://edventures.uk/">Edventures</a>
       </nav>
-      <p>Contact: <a href="mailto:ed@simmersion.education">ed@simmersion.education</a></p>
+      <p>Contact: <a href="mailto:ed@edventures.uk">ed@edventures.uk</a></p>
       <p>© Simmersion Education</p>
     </footer>
   </div>
@@ -703,8 +717,8 @@
           'Preferred dates: ' + data.preferredDates,
           'Message: ' + data.message
         ];
-        return 'mailto:ed@simmersion.education?subject=' +
-          encodeURIComponent('Nexus pilot session booking') +
+        return 'mailto:ed@edventures.uk?subject=' +
+          encodeURIComponent('Nexus session booking') +
           '&body=' + encodeURIComponent(lines.join('\n'));
       }
 
@@ -719,7 +733,7 @@
       function showFallback(data) {
         var link = document.createElement('a');
         link.href = mailtoHref(data);
-        link.textContent = 'ed@simmersion.education';
+        link.textContent = 'ed@edventures.uk';
         status.className = 'form-status error';
         status.setAttribute('role', 'alert');
         status.replaceChildren(document.createTextNode('Email '), link, document.createTextNode(' instead.'));

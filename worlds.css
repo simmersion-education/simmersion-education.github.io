@@ -72,6 +72,9 @@ footer p{margin:0 0 .45rem}footer nav{margin-bottom:.85rem;display:flex;flex-wra
 .t-nexus .cta{background:linear-gradient(135deg,#0d2742,#0a1626)}.t-nexus .cta .button.primary{color:#04131f;background:#4fd1ff;border-color:#4fd1ff}
 .t-nexus section{border-top-color:#1b3e5c}.t-nexus footer{border-top-color:#1b3e5c}
 .t-nexus .steps li::before{box-shadow:0 0 12px rgba(79,209,255,.6)}
+.t-nexus .glance{grid-template-columns:repeat(auto-fit,minmax(16.5rem,1fr))}
+.t-nexus .panel strong,.t-nexus .cta strong{color:#fff}
+.t-nexus .panel .buttons{margin-top:1rem}
 
 /* BASKETBRAIN: bright retail */
 .t-basketbrain{--bg:#fbf7e9;--surface:#fff;--ink:#16241a;--muted:#34473a;--line:#d8d2b4;--accent:#2d7a3c;--accent-ink:#fff;--head:#16401f;--chip-bg:#dff0d4;--chip-ink:#16401f;--font-head:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
