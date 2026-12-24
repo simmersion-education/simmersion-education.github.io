@@ -42,6 +42,7 @@ Key facts agents should use (do not invent prices, times, venues, qualifications
 - [What is Nexus? (HTML)](https://simmersion.education/what-is-nexus/): The same page as published for people.
 - [Simmersion Education homepage](https://simmersion.education/): The front door, with a short film and a link to book a pilot.
 - [Conversation Practice](https://simmersion.education/conversation-practice/): A calm, 60-second phone taster. Three everyday multiple-choice scenarios, with gentle feedback. For parents, SENCOs, tutors and young people. Nothing is saved.
+- [Asteroid Targeting Taster](https://simmersion.education/targeting-taster/): A two-minute browser taster. Set heading and launch timing to deflect asteroids from an orbital relay. Three short waves, with unspendable Fleet Merits. No login.
 - [Nexus](https://simmersion.education/nexus/): The shorter Nexus world page.
 - [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/): Price, format, card-payment links and the booking form.
 - [BasketBrain](https://simmersion.education/basketbrain/): The retail workshop prototype.

@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asteroid Targeting Taster | Simmersion Education</title>
+  <meta name="description" content="A two-minute browser taster. Set heading and launch timing to deflect asteroids away from an orbital relay. Three short waves, with Fleet Merits and a trajectory debrief. No login.">
+  <link rel="canonical" href="https://simmersion.education/targeting-taster/">
+  <link rel="describedby" href="https://simmersion.education/llms.txt">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Asteroid Targeting Taster | Simmersion Education">
+  <meta property="og:description" content="A two-minute targeting taster. Set heading and launch timing to protect an orbital relay. Three short waves, no login.">
+  <meta property="og:url" content="https://simmersion.education/targeting-taster/">
+  <meta property="og:image" content="https://simmersion.education/images/flight-practice.jpg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Asteroid Targeting Taster | Simmersion Education">
+  <meta name="twitter:description" content="A two-minute targeting taster. Set heading and launch timing to protect an orbital relay.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316325c'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --ink: #12141a;
+      --muted: #2f3543;
+      --paper: #f6f3ec;
+      --card: #fffdf8;
+      --line: #cfc8b8;
+      --navy: #16325c;
+      --navy-dark: #0c1c36;
+      --accent: #14457a;
+      --soft: #e7e1d5;
+      --ok: #1d4a38;
+      --ok-bg: #e7f0ea;
+      --mid: #3d4a22;
+      --mid-bg: #eef0e4;
+      --low: #3d3a32;
+      --low-bg: #efeae0;
+      --radius: 14px;
+      --max: 44rem;
+      --wide: 64rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: auto; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 1.125rem;
+    }
+
+    a { color: var(--accent); }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, button:focus-visible, .button:focus-visible, input:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4.5rem;
+      background: #fff;
+      color: var(--ink);
+      padding: .6rem 1rem;
+      z-index: 20;
+    }
+    .skip:focus { top: 1rem; }
+
+    .wrap { width: min(var(--wide), calc(100% - 2.2rem)); margin: 0 auto; }
+    .narrow { width: min(var(--max), 100%); margin: 0 auto; }
+
+    header.site {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .85rem 0 0;
+      flex-wrap: wrap;
+    }
+
+    .logo-block {
+      display: inline-block;
+      padding: .7rem 1.15rem;
+      background: linear-gradient(to right, #000 54%, #fff 54%);
+      border: 1px solid #000;
+      text-decoration: none;
+    }
+    .logo-text {
+      font-size: clamp(1.15rem, 3.6vw, 1.7rem);
+      font-weight: 700;
+      letter-spacing: .4px;
+      white-space: nowrap;
+      background: linear-gradient(to right, #fff 54%, #000 54%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .logo-text .dot {
+      width: .38em;
+      height: .38em;
+      display: inline-block;
+      border-radius: 50%;
+      background: linear-gradient(to right, #fff 50%, #000 50%);
+      position: relative;
+      top: .05em;
+      margin: 0 2px;
+    }
+
+    nav.page {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem 1rem;
+      font-size: 1rem;
+    }
+    nav.page a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    nav.page a:hover,
+    nav.page a[aria-current="page"] { text-decoration: underline; }
+
+    main { padding: .85rem 0 2.2rem; }
+
+    .eyebrow {
+      margin: 0 0 .55rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .82rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    h1 {
+      margin: 0 0 .55rem;
+      font-size: clamp(1.55rem, 3.6vw, 2.1rem);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+      color: var(--navy-dark);
+    }
+    h2 {
+      margin: 0 0 .7rem;
+      font-size: clamp(1.3rem, 3vw, 1.6rem);
+      line-height: 1.3;
+      color: var(--navy-dark);
+    }
+    h3 {
+      margin: 0 0 .35rem;
+      font-size: 1.12rem;
+      color: var(--navy);
+    }
+    p { margin: 0 0 .75rem; }
+    p:last-child { margin-bottom: 0; }
+    .lead { color: var(--muted); font-size: 1.08rem; }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.15rem 1.25rem;
+    }
+
+    .status-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+      gap: .35rem .9rem;
+      margin: .65rem 0 .55rem;
+      padding: .5rem .85rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .status-bar p { margin: 0; font-weight: 700; color: var(--navy-dark); }
+    .status-bar .quiet { font-weight: 600; color: var(--muted); font-size: 1rem; }
+
+    .sim-shell {
+      background: var(--navy-dark);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(15, 34, 64, .16);
+      border: 1px solid #0a1628;
+    }
+    .sim-layout {
+      display: grid;
+      grid-template-columns: auto minmax(16.5rem, 1fr);
+    }
+    .stage-wrap {
+      position: relative;
+      background: #07111f;
+      display: flex;
+      justify-content: center;
+    }
+    #sim-canvas {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: 22.5rem;
+      aspect-ratio: 16 / 10;
+      touch-action: none;
+      cursor: crosshair;
+      background: #07111f;
+    }
+    .stage-banner {
+      position: absolute;
+      left: .8rem;
+      right: .8rem;
+      bottom: .7rem;
+      padding: .45rem .7rem;
+      background: rgba(12, 28, 54, .82);
+      color: #f6f3ec;
+      border-radius: 10px;
+      font-size: .95rem;
+      font-weight: 700;
+      pointer-events: none;
+    }
+
+    .controls {
+      background: var(--card);
+      padding: .9rem .95rem 1rem;
+      border-left: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: .5rem;
+    }
+    .controls h2 { font-size: 1.2rem; margin: 0; }
+    .field label {
+      display: flex;
+      justify-content: space-between;
+      gap: .6rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      font-size: 1rem;
+    }
+    .field .value { color: var(--navy); font-variant-numeric: tabular-nums; }
+    .field input[type="range"] {
+      width: 100%;
+      margin: .45rem 0 0;
+      accent-color: var(--navy);
+      height: 1.6rem;
+    }
+    .nudge {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem;
+      margin-top: .4rem;
+    }
+    .nudge button {
+      min-width: 2.5rem;
+      min-height: 2.15rem;
+      border: 2px solid var(--navy);
+      background: #fff;
+      color: var(--navy);
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .nudge button:hover { background: var(--soft); }
+    .readout {
+      margin: 0;
+      padding: .75rem .8rem;
+      background: #eef3f8;
+      border-left: 5px solid var(--navy);
+      border-radius: 0 12px 12px 0;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+    .readout strong { color: var(--navy-dark); }
+    .hint {
+      margin: 0;
+      color: var(--muted);
+      font-size: .98rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem;
+      margin: .55rem 0 0;
+    }
+    .button, button.button {
+      display: inline-block;
+      padding: .68rem 1.1rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+      border: 2px solid var(--navy);
+      line-height: 1.2;
+      font-family: inherit;
+      cursor: pointer;
+      background: transparent;
+      color: var(--navy);
+    }
+    .button.primary, button.button.primary {
+      background: var(--navy);
+      color: #fff;
+    }
+    .button.primary:hover, button.button.primary:hover {
+      background: var(--navy-dark);
+      border-color: var(--navy-dark);
+    }
+    .button.secondary:hover, button.button.secondary:hover { background: var(--soft); }
+    button.button:disabled { opacity: .55; cursor: not-allowed; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+      gap: .85rem;
+      margin: 1.1rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .cards li {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1.05rem 1.1rem 1.1rem;
+    }
+    .cards p { color: var(--muted); }
+
+    .debrief {
+      margin: 1rem 0 0;
+      padding: 1rem 1.05rem;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--ok-bg);
+      color: var(--ok);
+    }
+    .debrief.miss { background: var(--low-bg); border-color: #d4cbb8; color: var(--low); }
+    .debrief.partial { background: var(--mid-bg); border-color: #c9cfb4; color: var(--mid); }
+    .debrief h2 { color: inherit; font-size: 1.15rem; margin-bottom: .45rem; }
+    .debrief p, .debrief li { color: inherit; }
+    .debrief ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+
+    .note {
+      margin-top: 1.2rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    section.block {
+      margin-top: 1.8rem;
+      padding-top: 1.6rem;
+      border-top: 1px solid var(--line);
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.7rem 0 2.6rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    footer p { margin: 0 0 .45rem; }
+    footer nav { margin-bottom: .85rem; display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+
+    .hidden, [hidden] { display: none !important; }
+
+    @media (max-width: 900px) {
+      .sim-layout { grid-template-columns: 1fr; }
+      .controls { border-left: 0; border-top: 1px solid var(--line); }
+      #sim-canvas {
+        width: 100%;
+        height: auto;
+      }
+    }
+    @media (max-width: 640px) {
+      header.site { padding-top: .95rem; }
+      .actions .button, .actions button.button { flex: 1 1 100%; text-align: center; }
+      main { padding-top: 1.25rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sim-shell { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site">
+      <a class="logo-block" href="/" aria-label="Simmersion Education home">
+        <span class="logo-text">simmersion<span class="dot"></span>education</span>
+      </a>
+      <nav class="page" aria-label="Site">
+        <a href="/">Home</a>
+        <a href="/what-is-nexus/">What is Nexus?</a>
+        <a href="/nexus/">Nexus</a>
+        <a href="/book-a-pilot/">Book a pilot</a>
+        <a href="/targeting-taster/" aria-current="page">Targeting Taster</a>
+        <a href="/worlds/">All worlds</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="narrow">
+        <p class="eyebrow">A two-minute targeting taster</p>
+        <h1>Asteroid Targeting Taster</h1>
+        <p class="lead">An orbital relay is on a collision path. Set heading and launch timing, then watch the intercept. Three short waves. Fleet Merits cannot be spent. No login, and nothing to install.</p>
+        <div class="actions">
+          <button type="button" class="button primary" id="start-btn">Start the taster</button>
+          <a class="button secondary" href="https://nexus.simmersion.education/?solo">Try the full Solo Demo</a>
+          <a class="button secondary" href="/book-a-pilot/">Book a Pilot</a>
+        </div>
+      </div>
+
+      <div class="status-bar" aria-live="polite">
+        <p id="wave-label">Wave 0 of 3</p>
+        <p id="merits-label">Fleet Merits: 0</p>
+        <p class="quiet" id="relay-label">Relay integrity: 100%</p>
+        <p class="quiet" id="timer-label">Ready when you are</p>
+      </div>
+
+      <div class="sim-shell">
+        <div class="sim-layout">
+          <div class="stage-wrap">
+            <canvas id="sim-canvas" width="960" height="600" role="img" aria-label="Targeting plot. A launcher sits on the left, an orbital relay on the right, and asteroids drift across the plot."></canvas>
+            <p class="stage-banner" id="stage-banner">Press Start the taster. Then set heading and launch delay.</p>
+          </div>
+          <form class="controls" id="controls" action="#" onsubmit="return false;">
+            <h2>Firing solution</h2>
+            <p class="hint">Drag on the plot, or use the sliders. The dashed lines show the predicted paths.</p>
+            <div class="field">
+              <label for="heading-slider">Heading <span class="value" id="heading-value">18°</span></label>
+              <input id="heading-slider" type="range" min="0" max="359" step="1" value="18" aria-valuemin="0" aria-valuemax="359">
+              <div class="nudge">
+                <button type="button" id="heading-minus" aria-label="Decrease heading by 1 degree">-1°</button>
+                <button type="button" id="heading-plus" aria-label="Increase heading by 1 degree">+1°</button>
+                <button type="button" id="heading-minus-five" aria-label="Decrease heading by 5 degrees">-5°</button>
+                <button type="button" id="heading-plus-five" aria-label="Increase heading by 5 degrees">+5°</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="delay-slider">Launch delay <span class="value" id="delay-value">0.0 s</span></label>
+              <input id="delay-slider" type="range" min="0" max="40" step="1" value="0">
+              <div class="nudge">
+                <button type="button" id="delay-minus" aria-label="Decrease launch delay by 0.2 seconds">-0.2 s</button>
+                <button type="button" id="delay-plus" aria-label="Increase launch delay by 0.2 seconds">+0.2 s</button>
+              </div>
+            </div>
+            <p class="readout" id="preview-readout"><strong>Preview:</strong> start the taster to see the intercept prediction.</p>
+            <div class="actions" style="margin-top:.2rem;">
+              <button type="button" class="button primary" id="launch-btn" disabled>Launch interceptor</button>
+              <button type="button" class="button secondary" id="next-btn" hidden>Next wave</button>
+            </div>
+            <p class="hint">Keys: left/right heading, up/down delay, Space to launch.</p>
+          </form>
+        </div>
+      </div>
+
+      <div id="debrief" class="debrief hidden" tabindex="-1" role="status">
+        <h2 id="debrief-title">Shot debrief</h2>
+        <p id="debrief-text"></p>
+        <ul id="debrief-list"></ul>
+      </div>
+
+      <section class="block" aria-labelledby="how-title">
+        <div class="narrow">
+          <h2 id="how-title">How a wave works</h2>
+          <p>Each wave is a short intercept problem. The asteroid keeps moving, so the heading that works now may miss a moment later. The preview is there to help you judge the lead, not to fire for you. A laptop, desktop or tablet is enough. Nothing is saved, and nothing is sent anywhere.</p>
+        </div>
+        <ul class="cards">
+          <li>
+            <h3>1. Read the drift</h3>
+            <p>Watch the amber path. The relay is the station on the right. If the rock reaches it, integrity falls.</p>
+          </li>
+          <li>
+            <h3>2. Set heading and delay</h3>
+            <p>Heading is the launch angle. Delay is how long you wait before the interceptor leaves the pad.</p>
+          </li>
+          <li>
+            <h3>3. Launch and debrief</h3>
+            <p>After the shot, the plot shows closest approach, heading error and whether the timing was early or late.</p>
+          </li>
+        </ul>
+        <p class="note">Fleet Merits are unspendable. They are a record of this run only. Replay as often as you like.</p>
+      </section>
+
+      <section class="block" id="end-panel" aria-labelledby="end-title" hidden>
+        <div class="panel">
+          <p class="eyebrow">Run complete</p>
+          <h2 id="end-title">Here is how the relay fared</h2>
+          <p id="end-summary"></p>
+          <p id="end-merits"></p>
+          <div class="actions">
+            <button type="button" class="button primary" id="replay-btn">Replay the three waves</button>
+            <a class="button secondary" href="https://nexus.simmersion.education/?solo">Try the full Solo Demo</a>
+            <a class="button secondary" href="/book-a-pilot/">Book a Pilot</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="next-title">
+        <div class="narrow">
+          <h2 id="next-title">A next step</h2>
+          <p>If this felt useful, the free solo demo is a longer practice run on a laptop. A facilitated Nexus session is a crewed mission with a Director hosting.</p>
+          <div class="actions">
+            <a class="button primary" href="https://nexus.simmersion.education/?solo">Try the full Solo Demo</a>
+            <a class="button secondary" href="/book-a-pilot/">Book a Pilot</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/what-is-nexus/">What is Nexus?</a>
+        <a href="/nexus/">Nexus</a>
+        <a href="/book-a-pilot/">Book a pilot</a>
+        <a href="/targeting-taster/">Targeting Taster</a>
+        <a href="/conversation-practice/">Conversation Practice</a>
+        <a href="https://nexus.simmersion.education/?solo">Cadet Training</a>
+        <a href="https://edventures.uk/">Edventures</a>
+      </nav>
+      <p>Contact: <a href="mailto:ed@simmersion.education">ed@simmersion.education</a></p>
+      <p>© Simmersion Education</p>
+    </footer>
+  </div>
+
+  <noscript>
+    <p class="wrap">This taster needs JavaScript. You can still <a href="https://nexus.simmersion.education/?solo">try the full Solo Demo</a> or <a href="/book-a-pilot/">book a pilot</a>.</p>
+  </noscript>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var canvas = document.getElementById("sim-canvas");
+      var ctx = canvas.getContext("2d");
+      var startBtn = document.getElementById("start-btn");
+      var launchBtn = document.getElementById("launch-btn");
+      var nextBtn = document.getElementById("next-btn");
+      var replayBtn = document.getElementById("replay-btn");
+      var headingSlider = document.getElementById("heading-slider");
+      var delaySlider = document.getElementById("delay-slider");
+      var headingValue = document.getElementById("heading-value");
+      var delayValue = document.getElementById("delay-value");
+      var previewReadout = document.getElementById("preview-readout");
+      var waveLabel = document.getElementById("wave-label");
+      var meritsLabel = document.getElementById("merits-label");
+      var relayLabel = document.getElementById("relay-label");
+      var timerLabel = document.getElementById("timer-label");
+      var stageBanner = document.getElementById("stage-banner");
+      var debrief = document.getElementById("debrief");
+      var debriefTitle = document.getElementById("debrief-title");
+      var debriefText = document.getElementById("debrief-text");
+      var debriefList = document.getElementById("debrief-list");
+      var endPanel = document.getElementById("end-panel");
+      var endSummary = document.getElementById("end-summary");
+      var endMerits = document.getElementById("end-merits");
+
+      var W = 960;
+      var H = 600;
+      var launcher = { x: 118, y: 318 };
+      var relay = { x: 812, y: 308, r: 36 };
+      var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      var stars = [];
+      var i;
+      for (i = 0; i < 70; i += 1) {
+        stars.push({
+          x: (i * 137) % W,
+          y: (i * 89) % H,
+          r: (i % 3) * 0.4 + 0.5
+        });
+      }
+
+      var waves = [
+        {
+          name: "Wave 1: single drift",
+          interceptorSpeed: 250,
+          hitPad: 16,
+          rocks: [
+            { x: 292, y: 108, tx: 812, ty: 308, travel: 13.5, r: 22 }
+          ]
+        },
+        {
+          name: "Wave 2: faster crossing",
+          interceptorSpeed: 275,
+          hitPad: 12,
+          rocks: [
+            { x: 848, y: 112, tx: 812, ty: 308, travel: 10.2, r: 20 }
+          ]
+        },
+        {
+          name: "Wave 3: two threats",
+          interceptorSpeed: 295,
+          hitPad: 11,
+          rocks: [
+            { x: 268, y: 112, tx: 800, ty: 292, travel: 11.4, r: 19 },
+            { x: 640, y: 108, tx: 824, ty: 322, travel: 9.6, r: 18 }
+          ]
+        }
+      ];
+
+      var state = {
+        phase: "idle",
+        waveIndex: 0,
+        merits: 0,
+        integrity: 100,
+        heading: 18,
+        delay: 0,
+        rocks: [],
+        shot: null,
+        countdown: 0,
+        waveClock: 0,
+        lastTs: 0,
+        debriefShot: null,
+        shotsThisWave: 0,
+        hitsThisWave: 0,
+        pointerAim: false
+      };
+
+      function clamp(n, a, b) {
+        return Math.max(a, Math.min(b, n));
+      }
+
+      function headingRad(deg) {
+        return (deg * Math.PI) / 180;
+      }
+
+      function dirFromHeading(deg) {
+        var r = headingRad(deg);
+        return { x: Math.cos(r), y: -Math.sin(r) };
+      }
+
+      function headingFromVector(dx, dy) {
+        var deg = (Math.atan2(-dy, dx) * 180) / Math.PI;
+        if (deg < 0) deg += 360;
+        return deg;
+      }
+
+      function dist(a, b) {
+        var dx = a.x - b.x;
+        var dy = a.y - b.y;
+        return Math.sqrt(dx * dx + dy * dy);
+      }
+
+      function makeRock(spec) {
+        var dx = spec.tx - spec.x;
+        var dy = spec.ty - spec.y;
+        return {
+          x: spec.x,
+          y: spec.y,
+          vx: dx / spec.travel,
+          vy: dy / spec.travel,
+          r: spec.r,
+          alive: true,
+          deflected: false,
+          hitRelay: false,
+          trail: []
+        };
+      }
+
+      function liveRocks() {
+        return state.rocks.filter(function (rock) {
+          return rock.alive && !rock.deflected && !rock.hitRelay;
+        });
+      }
+
+      function currentWave() {
+        return waves[state.waveIndex];
+      }
+
+      function setHeading(deg) {
+        state.heading = ((Math.round(deg) % 360) + 360) % 360;
+        headingSlider.value = String(state.heading);
+        headingValue.textContent = state.heading + "°";
+      }
+
+      function setDelay(seconds) {
+        state.delay = clamp(Math.round(seconds * 10) / 10, 0, 4);
+        delaySlider.value = String(Math.round(state.delay * 10));
+        delayValue.textContent = state.delay.toFixed(1) + " s";
+      }
+
+      function updateHud() {
+        if (state.phase === "idle") {
+          waveLabel.textContent = "Wave 0 of 3";
+        } else {
+          waveLabel.textContent = "Wave " + (state.waveIndex + 1) + " of 3";
+        }
+        meritsLabel.textContent = "Fleet Merits: " + state.merits;
+        relayLabel.textContent = "Relay integrity: " + Math.round(state.integrity) + "%";
+        if (state.phase === "aiming" || state.phase === "countdown" || state.phase === "flying") {
+          timerLabel.textContent = "Wave time: " + state.waveClock.toFixed(1) + " s";
+        } else if (state.phase === "idle") {
+          timerLabel.textContent = "Ready when you are";
+        } else if (state.phase === "debrief") {
+          timerLabel.textContent = "Debrief";
+        } else if (state.phase === "waveDone") {
+          timerLabel.textContent = "Wave complete";
+        } else if (state.phase === "runDone") {
+          timerLabel.textContent = "Run complete";
+        }
+      }
+
+      function predict(heading, delay, speed, pad) {
+        var dir = dirFromHeading(heading);
+        var rocks = liveRocks().map(function (rock) {
+          return { x: rock.x, y: rock.y, vx: rock.vx, vy: rock.vy, r: rock.r };
+        });
+        var t;
+        var dt = 1 / 60;
+        var best = { miss: 9999, rockIndex: -1, ix: 0, iy: 0, rx: 0, ry: 0, time: 0 };
+        var interceptor = null;
+        var maxT = 8;
+
+        for (t = 0; t <= delay + maxT; t += dt) {
+          var r;
+          for (r = 0; r < rocks.length; r += 1) {
+            rocks[r].x += rocks[r].vx * dt;
+            rocks[r].y += rocks[r].vy * dt;
+          }
+          if (t + 1e-6 >= delay) {
+            if (!interceptor) {
+              interceptor = { x: launcher.x, y: launcher.y };
+            } else {
+              interceptor.x += dir.x * speed * dt;
+              interceptor.y += dir.y * speed * dt;
+            }
+            for (r = 0; r < rocks.length; r += 1) {
+              var d = dist(interceptor, rocks[r]);
+              if (d < best.miss) {
+                best = {
+                  miss: d,
+                  rockIndex: r,
+                  ix: interceptor.x,
+                  iy: interceptor.y,
+                  rx: rocks[r].x,
+                  ry: rocks[r].y,
+                  time: t,
+                  hit: d <= rocks[r].r + pad
+                };
+              }
+            }
+            if (interceptor.x < -20 || interceptor.x > W + 20 || interceptor.y < -20 || interceptor.y > H + 20) {
+              break;
+            }
+          }
+        }
+        best.pad = pad;
+        return best;
+      }
+
+      function idealHeading(delay, speed, pad) {
+        var bestH = state.heading;
+        var bestMiss = 9999;
+        var h;
+        for (h = 0; h < 360; h += 1) {
+          var p = predict(h, delay, speed, pad);
+          if (p.miss < bestMiss) {
+            bestMiss = p.miss;
+            bestH = h;
+          }
+        }
+        return { heading: bestH, miss: bestMiss };
+      }
+
+      function refreshPreview() {
+        if (state.phase !== "aiming") {
+          if (state.phase === "idle") {
+            previewReadout.innerHTML = "<strong>Preview:</strong> start the taster to see the intercept prediction.";
+          }
+          return;
+        }
+        var wave = currentWave();
+        var p = predict(state.heading, state.delay, wave.interceptorSpeed, wave.hitPad);
+        var missPx = Math.round(p.miss);
+        var likely = p.hit ? "Intercept likely." : "Miss likely.";
+        previewReadout.innerHTML = "<strong>Preview:</strong> " + likely + " Closest approach about " + missPx + " px. Launch delay " + state.delay.toFixed(1) + " s.";
+        previewReadout.setAttribute("data-miss", String(missPx));
+        previewReadout.setAttribute("data-hit", p.hit ? "1" : "0");
+      }
+
+      function resizeCanvas() {
+        var ratio = window.devicePixelRatio || 1;
+        var cssW = canvas.clientWidth || W;
+        var cssH = canvas.clientHeight || H;
+        canvas.width = Math.round(cssW * ratio);
+        canvas.height = Math.round(cssH * ratio);
+        ctx.setTransform(ratio * (cssW / W), 0, 0, ratio * (cssH / H), 0, 0);
+      }
+
+      function drawStars() {
+        ctx.fillStyle = "#07111f";
+        ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = "#d7e2f2";
+        stars.forEach(function (star) {
+          ctx.globalAlpha = 0.55;
+          ctx.beginPath();
+          ctx.arc(star.x, star.y, star.r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+        ctx.globalAlpha = 1;
+      }
+
+      function drawGrid() {
+        ctx.strokeStyle = "rgba(180, 198, 220, 0.12)";
+        ctx.lineWidth = 1;
+        var x;
+        var y;
+        for (x = 80; x < W; x += 80) {
+          ctx.beginPath();
+          ctx.moveTo(x, 0);
+          ctx.lineTo(x, H);
+          ctx.stroke();
+        }
+        for (y = 60; y < H; y += 60) {
+          ctx.beginPath();
+          ctx.moveTo(0, y);
+          ctx.lineTo(W, y);
+          ctx.stroke();
+        }
+        ctx.strokeStyle = "rgba(180, 198, 220, 0.28)";
+        ctx.beginPath();
+        ctx.arc(launcher.x, launcher.y, 70, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(launcher.x, launcher.y, 140, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      function drawRelay() {
+        ctx.save();
+        ctx.translate(relay.x, relay.y);
+        ctx.strokeStyle = "#9fd0ea";
+        ctx.fillStyle = "#16325c";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.arc(0, 0, relay.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.strokeStyle = "#f6f3ec";
+        ctx.beginPath();
+        ctx.moveTo(-18, 0);
+        ctx.lineTo(18, 0);
+        ctx.moveTo(0, -18);
+        ctx.lineTo(0, 18);
+        ctx.stroke();
+        ctx.fillStyle = "#f6f3ec";
+        ctx.font = "700 13px Segoe UI, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("RELAY", 0, relay.r + 18);
+        ctx.restore();
+      }
+
+      function drawLauncher() {
+        var dir = dirFromHeading(state.heading);
+        ctx.save();
+        ctx.translate(launcher.x, launcher.y);
+        ctx.rotate(Math.atan2(dir.y, dir.x));
+        ctx.fillStyle = "#9fd0ea";
+        ctx.beginPath();
+        ctx.moveTo(18, 0);
+        ctx.lineTo(-12, 10);
+        ctx.lineTo(-8, 0);
+        ctx.lineTo(-12, -10);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+        ctx.fillStyle = "#f6f3ec";
+        ctx.font = "700 13px Segoe UI, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("PAD", launcher.x, launcher.y + 32);
+      }
+
+      function drawRock(rock) {
+        if (!rock.alive && !rock.hitRelay) return;
+        ctx.save();
+        ctx.translate(rock.x, rock.y);
+        ctx.fillStyle = rock.deflected ? "#8fbf9a" : rock.hitRelay ? "#c47a5a" : "#d7b07a";
+        ctx.strokeStyle = "#f6f3ec";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(rock.r * 0.9, 0);
+        ctx.lineTo(rock.r * 0.3, -rock.r * 0.85);
+        ctx.lineTo(-rock.r * 0.7, -rock.r * 0.55);
+        ctx.lineTo(-rock.r * 0.95, rock.r * 0.2);
+        ctx.lineTo(-rock.r * 0.2, rock.r * 0.9);
+        ctx.lineTo(rock.r * 0.65, rock.r * 0.45);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function drawPath(points, colour, dashed) {
+        if (points.length < 2) return;
+        ctx.save();
+        ctx.strokeStyle = colour;
+        ctx.lineWidth = 2;
+        if (dashed) ctx.setLineDash([7, 6]);
+        ctx.beginPath();
+        ctx.moveTo(points[0].x, points[0].y);
+        var n;
+        for (n = 1; n < points.length; n += 1) {
+          ctx.lineTo(points[n].x, points[n].y);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function previewPaths() {
+        var wave = currentWave();
+        var dir = dirFromHeading(state.heading);
+        var interceptorPts = [{ x: launcher.x, y: launcher.y }];
+        var t;
+        var speed = wave.interceptorSpeed;
+        for (t = 0.12; t <= 5.2; t += 0.12) {
+          interceptorPts.push({
+            x: launcher.x + dir.x * speed * t,
+            y: launcher.y + dir.y * speed * t
+          });
+        }
+        drawPath(interceptorPts, "rgba(159, 208, 234, 0.9)", true);
+
+        liveRocks().forEach(function (rock) {
+          var pts = [{ x: rock.x, y: rock.y }];
+          var s;
+          for (s = 0.2; s <= 8; s += 0.2) {
+            pts.push({ x: rock.x + rock.vx * (state.delay + s), y: rock.y + rock.vy * (state.delay + s) });
+          }
+          drawPath(pts, "rgba(215, 176, 122, 0.85)", true);
+          var gx = rock.x + rock.vx * state.delay;
+          var gy = rock.y + rock.vy * state.delay;
+          ctx.strokeStyle = "rgba(246, 243, 236, 0.7)";
+          ctx.setLineDash([4, 4]);
+          ctx.beginPath();
+          ctx.arc(gx, gy, rock.r + 4, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.setLineDash([]);
+        });
+
+        var p = predict(state.heading, state.delay, wave.interceptorSpeed, wave.hitPad);
+        if (p.rockIndex >= 0) {
+          ctx.strokeStyle = p.hit ? "#8fbf9a" : "#e0b49a";
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.arc(p.rx, p.ry, 10, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+      }
+
+      function drawShot() {
+        if (!state.shot) return;
+        ctx.fillStyle = "#9fd0ea";
+        ctx.beginPath();
+        ctx.arc(state.shot.x, state.shot.y, 5, 0, Math.PI * 2);
+        ctx.fill();
+        if (state.shot.trail.length > 1) {
+          drawPath(state.shot.trail, "rgba(159, 208, 234, 0.95)", false);
+        }
+      }
+
+      function draw() {
+        drawStars();
+        drawGrid();
+        drawRelay();
+        state.rocks.forEach(drawRock);
+        if (state.phase === "aiming" || state.phase === "countdown") {
+          previewPaths();
+        }
+        if (state.debriefShot && state.debriefShot.path) {
+          drawPath(state.debriefShot.path, "rgba(159, 208, 234, 0.7)", false);
+        }
+        drawLauncher();
+        drawShot();
+      }
+
+      function showDebrief(kind, title, text, items) {
+        debrief.className = "debrief" + (kind === "miss" ? " miss" : kind === "partial" ? " partial" : "");
+        debriefTitle.textContent = title;
+        debriefText.textContent = text;
+        debriefList.innerHTML = "";
+        items.forEach(function (item) {
+          var li = document.createElement("li");
+          li.textContent = item;
+          debriefList.appendChild(li);
+        });
+        debrief.classList.remove("hidden");
+      }
+
+      function hideDebrief() {
+        debrief.classList.add("hidden");
+      }
+
+      function setControlsEnabled(on) {
+        headingSlider.disabled = !on;
+        delaySlider.disabled = !on;
+        launchBtn.disabled = !on;
+      }
+
+      function startWave(index) {
+        state.waveIndex = index;
+        state.phase = "aiming";
+        state.rocks = currentWave().rocks.map(makeRock);
+        state.shot = null;
+        state.countdown = 0;
+        state.waveClock = 0;
+        state.debriefShot = null;
+        state.shotsThisWave = 0;
+        state.hitsThisWave = 0;
+        hideDebrief();
+        nextBtn.hidden = true;
+        endPanel.hidden = true;
+        setControlsEnabled(true);
+        stageBanner.textContent = currentWave().name + ". Set heading and delay, then launch.";
+        updateHud();
+        refreshPreview();
+        canvas.focus({ preventScroll: true });
+      }
+
+      function startRun() {
+        state.merits = 0;
+        state.integrity = 100;
+        startWave(0);
+        startBtn.textContent = "Restart the taster";
+      }
+
+      function fireNow() {
+        var dir = dirFromHeading(state.heading);
+        var wave = currentWave();
+        state.shot = {
+          x: launcher.x,
+          y: launcher.y,
+          vx: dir.x * wave.interceptorSpeed,
+          vy: dir.y * wave.interceptorSpeed,
+          trail: [{ x: launcher.x, y: launcher.y }],
+          heading: state.heading,
+          delay: state.delay,
+          closest: 9999,
+          closestRock: null
+        };
+        state.phase = "flying";
+        setControlsEnabled(false);
+        stageBanner.textContent = "Interceptor away.";
+      }
+
+      function beginLaunch() {
+        if (state.phase !== "aiming") return;
+        if (!liveRocks().length) return;
+        state.shotsThisWave += 1;
+        if (state.delay <= 0.001) {
+          fireNow();
+        } else {
+          state.phase = "countdown";
+          state.countdown = state.delay;
+          setControlsEnabled(false);
+          stageBanner.textContent = "Launch in " + state.countdown.toFixed(1) + " s.";
+        }
+      }
+
+      function awardHit(rock, closest) {
+        var bonus = closest < rock.r * 0.45 ? 40 : closest < rock.r ? 25 : 10;
+        var gained = 100 + bonus;
+        state.merits += gained;
+        state.hitsThisWave += 1;
+        rock.deflected = true;
+        var awayX = rock.x - relay.x;
+        var awayY = rock.y - relay.y;
+        var mag = Math.sqrt(awayX * awayX + awayY * awayY) || 1;
+        rock.vx = (awayX / mag) * 90;
+        rock.vy = (awayY / mag) * 90 - 20;
+        return gained;
+      }
+
+      function finishShot(result) {
+        var wave = currentWave();
+        var shot = state.shot;
+        var ideal = idealHeading(shot.delay, wave.interceptorSpeed, wave.hitPad);
+        var headingError = Math.abs(((shot.heading - ideal.heading + 540) % 360) - 180);
+        var items = [
+          "Heading used: " + shot.heading + "°.",
+          "Launch delay: " + shot.delay.toFixed(1) + " s.",
+          "Closest approach: " + Math.round(shot.closest) + " px.",
+          "A tighter heading from this delay would have been about " + ideal.heading + "°."
+        ];
+        if (headingError <= 3) {
+          items.push("Heading error: " + headingError.toFixed(0) + "°. That is a close estimate.");
+        } else if (shot.heading < ideal.heading) {
+          items.push("Heading error: " + headingError.toFixed(0) + "°. The shot sat clockwise of the tighter line.");
+        } else {
+          items.push("Heading error: " + headingError.toFixed(0) + "°. The shot sat anticlockwise of the tighter line.");
+        }
+
+        state.debriefShot = { path: shot.trail.slice() };
+        state.shot = null;
+        state.phase = "debrief";
+        setControlsEnabled(false);
+
+        if (result === "hit") {
+          showDebrief("hit", "Intercept confirmed", "The interceptor met the asteroid and pushed it off the relay line.", items);
+          stageBanner.textContent = "Intercept. Read the debrief, then continue.";
+        } else {
+          showDebrief("miss", "No intercept", "The interceptor missed. Use the closest-approach figure and the suggested heading on the next shot.", items);
+          stageBanner.textContent = "Miss. You can take another shot if a threat is still live.";
+        }
+        updateHud();
+        maybeAdvanceFromDebrief();
+      }
+
+      function maybeAdvanceFromDebrief() {
+        var remaining = liveRocks();
+        if (!remaining.length) {
+          completeWave();
+          return;
+        }
+        setControlsEnabled(true);
+        state.phase = "aiming";
+        launchBtn.disabled = false;
+        refreshPreview();
+      }
+
+      function completeWave() {
+        var waveBonus = state.integrity >= 99.5 && state.hitsThisWave > 0 ? 30 : 10;
+        if (state.hitsThisWave > 0) state.merits += waveBonus;
+        state.phase = "waveDone";
+        setControlsEnabled(false);
+        nextBtn.hidden = false;
+        nextBtn.textContent = state.waveIndex === 2 ? "See the run debrief" : "Next wave";
+        stageBanner.textContent = currentWave().name + " complete.";
+        showDebrief(
+          state.hitsThisWave ? "hit" : "partial",
+          "Wave " + (state.waveIndex + 1) + " complete",
+          state.hitsThisWave
+            ? "The live threats from this wave are clear of the relay."
+            : "This wave ended with the relay taking the hit. The next wave still starts fresh.",
+          [
+            "Intercepts this wave: " + state.hitsThisWave + ".",
+            "Shots taken: " + state.shotsThisWave + ".",
+            "Fleet Merits now: " + state.merits + ".",
+            "Relay integrity: " + Math.round(state.integrity) + "%."
+          ]
+        );
+        updateHud();
+        debrief.scrollIntoView({ block: "nearest" });
+      }
+
+      function finishRun() {
+        state.phase = "runDone";
+        nextBtn.hidden = true;
+        endPanel.hidden = false;
+        var integrity = Math.round(state.integrity);
+        if (integrity >= 90) {
+          endSummary.textContent = "The relay held. You used heading and timing to keep the rocks off the station.";
+        } else if (integrity >= 50) {
+          endSummary.textContent = "The relay is damaged but still working. A tighter lead on the later waves would protect it further.";
+        } else {
+          endSummary.textContent = "The relay took heavy hits. Replay the run and use the preview to judge the intercept before you launch.";
+        }
+        endMerits.textContent = "Fleet Merits: " + state.merits + ". These merits cannot be spent. Relay integrity: " + integrity + "%.";
+        stageBanner.textContent = "Run complete. Fleet Merits: " + state.merits + ".";
+        updateHud();
+        endPanel.scrollIntoView({ block: "nearest" });
+        document.getElementById("end-title").setAttribute("tabindex", "-1");
+        document.getElementById("end-title").focus({ preventScroll: true });
+      }
+
+      function step(dt) {
+        if (state.phase === "aiming" || state.phase === "countdown" || state.phase === "flying" || state.phase === "debrief") {
+          if (state.phase !== "debrief") state.waveClock += dt;
+        }
+
+        if (state.phase === "countdown") {
+          state.countdown -= dt;
+          stageBanner.textContent = "Launch in " + Math.max(0, state.countdown).toFixed(1) + " s.";
+          if (state.countdown <= 0) fireNow();
+        }
+
+        if (state.phase === "aiming" || state.phase === "countdown" || state.phase === "flying") {
+          state.rocks.forEach(function (rock) {
+            if (!rock.alive) return;
+            rock.x += rock.vx * dt;
+            rock.y += rock.vy * dt;
+            if (!rock.deflected && !rock.hitRelay && dist(rock, relay) <= rock.r + relay.r - 6) {
+              rock.hitRelay = true;
+              rock.alive = false;
+              state.integrity = Math.max(0, state.integrity - 34);
+              stageBanner.textContent = "The relay has been hit.";
+            }
+            if (rock.x < -40 || rock.x > W + 40 || rock.y < -40 || rock.y > H + 40) {
+              if (rock.deflected) rock.alive = false;
+            }
+          });
+        }
+
+        if (state.phase === "flying" && state.shot) {
+          state.shot.x += state.shot.vx * dt;
+          state.shot.y += state.shot.vy * dt;
+          state.shot.trail.push({ x: state.shot.x, y: state.shot.y });
+          var hitRock = null;
+          liveRocks().forEach(function (rock) {
+            var d = dist(state.shot, rock);
+            if (d < state.shot.closest) {
+              state.shot.closest = d;
+              state.shot.closestRock = rock;
+            }
+            if (d <= rock.r + currentWave().hitPad) hitRock = rock;
+          });
+          if (hitRock) {
+            awardHit(hitRock, state.shot.closest);
+            finishShot("hit");
+          } else if (state.shot.x < -30 || state.shot.x > W + 30 || state.shot.y < -30 || state.shot.y > H + 30) {
+            finishShot("miss");
+          }
+        }
+
+        if ((state.phase === "aiming" || state.phase === "flying" || state.phase === "countdown") && !liveRocks().length) {
+          if (state.phase !== "flying") {
+            completeWave();
+          }
+        }
+      }
+
+      function frame(ts) {
+        if (!state.lastTs) state.lastTs = ts;
+        var dt = Math.min(0.033, (ts - state.lastTs) / 1000);
+        state.lastTs = ts;
+        if (state.phase !== "idle" && state.phase !== "waveDone" && state.phase !== "runDone") {
+          step(dt);
+          if (state.phase === "aiming") refreshPreview();
+          updateHud();
+        }
+        draw();
+        window.requestAnimationFrame(frame);
+      }
+
+      function canvasPoint(event) {
+        var rect = canvas.getBoundingClientRect();
+        var src = event.touches && event.touches[0] ? event.touches[0] : event;
+        return {
+          x: ((src.clientX - rect.left) / rect.width) * W,
+          y: ((src.clientY - rect.top) / rect.height) * H
+        };
+      }
+
+      function aimAt(event) {
+        if (state.phase !== "aiming") return;
+        var p = canvasPoint(event);
+        setHeading(headingFromVector(p.x - launcher.x, p.y - launcher.y));
+        refreshPreview();
+      }
+
+      headingSlider.addEventListener("input", function () {
+        setHeading(Number(headingSlider.value));
+        refreshPreview();
+      });
+      delaySlider.addEventListener("input", function () {
+        setDelay(Number(delaySlider.value) / 10);
+        refreshPreview();
+      });
+      document.getElementById("heading-minus").addEventListener("click", function () {
+        setHeading(state.heading - 1);
+        refreshPreview();
+      });
+      document.getElementById("heading-plus").addEventListener("click", function () {
+        setHeading(state.heading + 1);
+        refreshPreview();
+      });
+      document.getElementById("heading-minus-five").addEventListener("click", function () {
+        setHeading(state.heading - 5);
+        refreshPreview();
+      });
+      document.getElementById("heading-plus-five").addEventListener("click", function () {
+        setHeading(state.heading + 5);
+        refreshPreview();
+      });
+      document.getElementById("delay-minus").addEventListener("click", function () {
+        setDelay(state.delay - 0.2);
+        refreshPreview();
+      });
+      document.getElementById("delay-plus").addEventListener("click", function () {
+        setDelay(state.delay + 0.2);
+        refreshPreview();
+      });
+
+      startBtn.addEventListener("click", startRun);
+      launchBtn.addEventListener("click", beginLaunch);
+      nextBtn.addEventListener("click", function () {
+        if (state.phase !== "waveDone") return;
+        if (state.waveIndex < 2) startWave(state.waveIndex + 1);
+        else finishRun();
+      });
+      replayBtn.addEventListener("click", startRun);
+
+      canvas.addEventListener("pointerdown", function (event) {
+        state.pointerAim = true;
+        canvas.setPointerCapture(event.pointerId);
+        aimAt(event);
+      });
+      canvas.addEventListener("pointermove", function (event) {
+        if (state.pointerAim) aimAt(event);
+      });
+      canvas.addEventListener("pointerup", function () {
+        state.pointerAim = false;
+      });
+      canvas.addEventListener("pointercancel", function () {
+        state.pointerAim = false;
+      });
+
+      window.addEventListener("keydown", function (event) {
+        if (event.target && (event.target.tagName === "INPUT" || event.target.tagName === "TEXTAREA" || event.target.tagName === "A")) {
+          if (event.target !== headingSlider && event.target !== delaySlider) return;
+        }
+        if (state.phase !== "aiming") return;
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          setHeading(state.heading - 1);
+          refreshPreview();
+        } else if (event.key === "ArrowRight") {
+          event.preventDefault();
+          setHeading(state.heading + 1);
+          refreshPreview();
+        } else if (event.key === "ArrowUp") {
+          event.preventDefault();
+          setDelay(state.delay + 0.1);
+          refreshPreview();
+        } else if (event.key === "ArrowDown") {
+          event.preventDefault();
+          setDelay(state.delay - 0.1);
+          refreshPreview();
+        } else if (event.key === " " || event.key === "Spacebar") {
+          event.preventDefault();
+          beginLaunch();
+        }
+      });
+
+      window.addEventListener("resize", resizeCanvas);
+      canvas.setAttribute("tabindex", "0");
+      setHeading(18);
+      setDelay(0);
+      resizeCanvas();
+      updateHud();
+      draw();
+      window.requestAnimationFrame(frame);
+
+      window.__targetingTaster = {
+        getState: function () {
+          return {
+            phase: state.phase,
+            waveIndex: state.waveIndex,
+            merits: state.merits,
+            heading: state.heading,
+            delay: state.delay,
+            integrity: state.integrity
+          };
+        },
+        preview: function () {
+          var wave = currentWave();
+          return predict(state.heading, state.delay, wave.interceptorSpeed, wave.hitPad);
+        }
+      };
+    }());
+  </script>
+</body>
+</html>
