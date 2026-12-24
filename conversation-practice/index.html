@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conversation Practice | Simmersion Education</title>
+  <meta name="description" content="A calm, 60-second conversation practice taster. Three everyday scenarios, multiple-choice replies, and gentle feedback. For parents, SENCOs, tutors and young people.">
+  <link rel="canonical" href="https://simmersion.education/conversation-practice/">
+  <link rel="describedby" href="https://simmersion.education/llms.txt">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Conversation Practice | Simmersion Education">
+  <meta property="og:description" content="A calm, 60-second conversation practice taster. Three everyday scenarios, with gentle feedback on how each reply may land.">
+  <meta property="og:url" content="https://simmersion.education/conversation-practice/">
+  <meta property="og:image" content="https://simmersion.education/images/eng-deck.jpg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Conversation Practice | Simmersion Education">
+  <meta name="twitter:description" content="A calm, 60-second conversation practice taster for parents, SENCOs, tutors and young people.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316325c'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --ink: #12141a;
+      --muted: #2f3543;
+      --paper: #f6f3ec;
+      --card: #fffdf8;
+      --line: #cfc8b8;
+      --navy: #16325c;
+      --navy-dark: #0c1c36;
+      --accent: #14457a;
+      --soft: #e7e1d5;
+      --ok: #1d4a38;
+      --ok-bg: #e7f0ea;
+      --mid: #3d4a22;
+      --mid-bg: #eef0e4;
+      --low: #3d3a32;
+      --low-bg: #efeae0;
+      --radius: 14px;
+      --max: 40rem;
+      --wide: 64rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: auto; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 1.125rem;
+    }
+
+    a { color: var(--accent); }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, button:focus-visible, .button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4.5rem;
+      background: #fff;
+      color: var(--ink);
+      padding: .6rem 1rem;
+      z-index: 20;
+    }
+    .skip:focus { top: 1rem; }
+
+    .wrap { width: min(var(--wide), calc(100% - 2.2rem)); margin: 0 auto; }
+    .narrow { width: min(var(--max), 100%); margin: 0 auto; }
+
+    header.site {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 0 0;
+      flex-wrap: wrap;
+    }
+
+    .logo-block {
+      display: inline-block;
+      padding: .7rem 1.15rem;
+      background: linear-gradient(to right, #000 54%, #fff 54%);
+      border: 1px solid #000;
+      text-decoration: none;
+    }
+    .logo-text {
+      font-size: clamp(1.15rem, 3.6vw, 1.7rem);
+      font-weight: 700;
+      letter-spacing: .4px;
+      white-space: nowrap;
+      background: linear-gradient(to right, #fff 54%, #000 54%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .logo-text .dot {
+      width: .38em;
+      height: .38em;
+      display: inline-block;
+      border-radius: 50%;
+      background: linear-gradient(to right, #fff 50%, #000 50%);
+      position: relative;
+      top: .05em;
+      margin: 0 2px;
+    }
+
+    nav.page {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem 1rem;
+      font-size: 1rem;
+    }
+    nav.page a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    nav.page a:hover,
+    nav.page a[aria-current="page"] { text-decoration: underline; }
+
+    main { padding: 1.6rem 0 2.4rem; }
+
+    .eyebrow {
+      margin: 0 0 .55rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .82rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    h1 {
+      margin: 0 0 .85rem;
+      font-size: clamp(1.7rem, 4.2vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+      color: var(--navy-dark);
+    }
+    h2 {
+      margin: 0 0 .7rem;
+      font-size: clamp(1.3rem, 3vw, 1.6rem);
+      line-height: 1.3;
+      color: var(--navy-dark);
+    }
+    h3 {
+      margin: 0 0 .35rem;
+      font-size: 1.12rem;
+      color: var(--navy);
+    }
+    p { margin: 0 0 1rem; }
+    p:last-child { margin-bottom: 0; }
+    .lead { color: var(--muted); font-size: 1.12rem; }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.15rem 1.25rem;
+    }
+
+    .status-bar {
+      display: grid;
+      gap: .45rem;
+      margin: 0 0 1rem;
+      padding: .85rem 1rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .status-bar p { margin: 0; font-weight: 700; color: var(--navy-dark); }
+    .status-bar .quiet { font-weight: 600; color: var(--muted); font-size: 1rem; }
+
+    .scenario-list {
+      display: grid;
+      gap: .85rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .scenario-list button {
+      width: 100%;
+      text-align: left;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1.05rem 1.1rem 1.1rem;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+    .scenario-list button:hover { border-color: var(--navy); }
+    .scenario-list .kicker {
+      display: block;
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: .3rem;
+    }
+    .scenario-list strong {
+      display: block;
+      color: var(--navy-dark);
+      font-size: 1.15rem;
+      margin-bottom: .3rem;
+    }
+    .scenario-list span.blurb { color: var(--muted); display: block; }
+
+    .cue {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .speech {
+      margin: 0 0 1.15rem;
+      padding: 1rem 1.05rem;
+      background: #eef3f8;
+      border-left: 5px solid var(--navy);
+      border-radius: 0 12px 12px 0;
+    }
+    .speech .who {
+      display: block;
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: .3rem;
+    }
+    .speech p { margin: 0; font-size: 1.15rem; color: var(--ink); }
+
+    .choices {
+      display: grid;
+      gap: .7rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .choices button {
+      width: 100%;
+      text-align: left;
+      background: #fff;
+      border: 2px solid var(--navy);
+      border-radius: 12px;
+      padding: .95rem 1rem;
+      color: var(--ink);
+      font: inherit;
+      line-height: 1.45;
+      cursor: pointer;
+      min-height: 3.2rem;
+    }
+    .choices button:hover { background: var(--soft); }
+    .choices button[aria-pressed="true"] {
+      background: #e8eef6;
+      border-color: var(--navy-dark);
+    }
+    .choices button:disabled {
+      cursor: default;
+      opacity: 1;
+    }
+
+    .feedback {
+      margin: 1.1rem 0 0;
+      padding: 1rem 1.05rem;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+    }
+    .feedback.score-3 { background: var(--ok-bg); border-color: #b7cfc3; color: var(--ok); }
+    .feedback.score-2 { background: var(--mid-bg); border-color: #c9cfb4; color: var(--mid); }
+    .feedback.score-1 { background: var(--low-bg); border-color: #d4cbb8; color: var(--low); }
+    .feedback h2 { color: inherit; font-size: 1.15rem; margin-bottom: .45rem; }
+    .feedback p { margin: 0; color: inherit; }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem;
+      margin: 1.15rem 0 0;
+    }
+    .button, button.button {
+      display: inline-block;
+      padding: .85rem 1.25rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+      border: 2px solid var(--navy);
+      line-height: 1.2;
+      font-family: inherit;
+      cursor: pointer;
+      background: transparent;
+      color: var(--navy);
+    }
+    .button.primary, button.button.primary {
+      background: var(--navy);
+      color: #fff;
+    }
+    .button.primary:hover, button.button.primary:hover {
+      background: var(--navy-dark);
+      border-color: var(--navy-dark);
+    }
+    .button.secondary:hover, button.button.secondary:hover { background: var(--soft); }
+
+    .worked {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: .65rem;
+    }
+    .worked li {
+      background: var(--ok-bg);
+      border: 1px solid #b7cfc3;
+      border-radius: 12px;
+      padding: .85rem 1rem;
+      color: var(--ok);
+    }
+
+    .note {
+      margin-top: 1.2rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.7rem 0 2.6rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    footer p { margin: 0 0 .45rem; }
+    footer nav { margin-bottom: .85rem; display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 640px) {
+      header.site { padding-top: .95rem; }
+      .actions .button, .actions button.button { flex: 1 1 100%; text-align: center; }
+      main { padding-top: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site">
+      <a class="logo-block" href="/" aria-label="Simmersion Education home">
+        <span class="logo-text">simmersion<span class="dot"></span>education</span>
+      </a>
+      <nav class="page" aria-label="Site">
+        <a href="/">Home</a>
+        <a href="/what-is-nexus/">What is Nexus?</a>
+        <a href="/nexus/">Nexus</a>
+        <a href="/book-a-pilot/">Book a pilot</a>
+        <a href="/conversation-practice/" aria-current="page">Conversation Practice</a>
+        <a href="/worlds/">All worlds</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="narrow">
+        <section id="home-screen" aria-labelledby="home-title">
+          <p class="eyebrow">A calm phone taster</p>
+          <h1 id="home-title">Conversation Practice</h1>
+          <p class="lead">Three short everyday scenarios. You choose a reply, see how it may land, and keep a gentle Clarity and Connection score. There is no timer, and you can try another reply whenever you want.</p>
+          <p>This is for parents, SENCOs, tutors and young people. Each scenario takes about a minute. Nothing is saved, and nothing is sent anywhere.</p>
+          <ul class="scenario-list" id="scenario-list"></ul>
+          <p class="note">You can stop at any point and come back to the list. A parent or tutor can sit alongside, or leave the young person to try it alone.</p>
+        </section>
+
+        <section id="play-screen" class="hidden" aria-labelledby="play-title">
+          <div class="status-bar" aria-live="polite">
+            <p id="progress-label">Step 1 of 4</p>
+            <p class="quiet" id="score-label">Clarity and Connection: 0 of 12</p>
+          </div>
+          <div class="panel">
+            <p class="eyebrow" id="scenario-kicker">Scenario 1</p>
+            <h1 id="play-title">Joining a club conversation</h1>
+            <p class="cue" id="cue-text"></p>
+            <div class="speech">
+              <span class="who" id="speaker-label">Maya says</span>
+              <p id="speech-text"></p>
+            </div>
+            <h2 id="choices-heading">Choose a reply</h2>
+            <ul class="choices" id="choice-list"></ul>
+            <div id="feedback" class="feedback hidden" tabindex="-1" role="status">
+              <h2 id="feedback-title">How that may land</h2>
+              <p id="feedback-text"></p>
+            </div>
+            <div class="actions" id="turn-actions" hidden>
+              <button type="button" class="button secondary" id="retry-btn">Try another reply</button>
+              <button type="button" class="button primary" id="next-btn">Next turn</button>
+            </div>
+          </div>
+          <p class="actions">
+            <button type="button" class="button secondary" id="leave-btn">Back to scenarios</button>
+          </p>
+        </section>
+
+        <section id="end-screen" class="hidden" aria-labelledby="end-title">
+          <p class="eyebrow">Scenario complete</p>
+          <h1 id="end-title">Here is how that went</h1>
+          <div class="status-bar">
+            <p id="end-score">Clarity and Connection: 0 of 12</p>
+            <p class="quiet" id="end-scenario-name"></p>
+          </div>
+          <div class="panel">
+            <h2>What worked well</h2>
+            <p id="end-summary"></p>
+            <ul class="worked" id="worked-list"></ul>
+            <div class="actions">
+              <button type="button" class="button primary" id="replay-btn">Replay this scenario</button>
+              <button type="button" class="button secondary" id="another-btn">Pick another scenario</button>
+            </div>
+          </div>
+          <div class="panel" style="margin-top:1rem;">
+            <h2>A gentle next step</h2>
+            <p>If this felt useful, you can try the free Nexus solo demo on a laptop, or book a facilitated pilot session.</p>
+            <div class="actions">
+              <a class="button primary" href="https://nexus.simmersion.education/?solo">Try the free Nexus solo demo</a>
+              <a class="button secondary" href="https://simmersion.education/book-a-pilot/">Book a pilot</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/what-is-nexus/">What is Nexus?</a>
+        <a href="/nexus/">Nexus</a>
+        <a href="/book-a-pilot/">Book a pilot</a>
+        <a href="/conversation-practice/">Conversation Practice</a>
+        <a href="https://nexus.simmersion.education/?solo">Cadet Training</a>
+        <a href="https://edventures.uk/">Edventures</a>
+      </nav>
+      <p>Contact: <a href="mailto:ed@simmersion.education">ed@simmersion.education</a></p>
+      <p>© Simmersion Education</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var scenarios = [
+        {
+          id: "join",
+          kicker: "Scenario 1",
+          title: "Joining a club conversation",
+          blurb: "A group chat is already going. Join in, then change the subject without dropping the thread.",
+          turns: [
+            {
+              cue: "You open the club group chat. Three people are already talking about last night's film.",
+              speaker: "Maya",
+              says: "That ending made no sense. Did anyone else stay up for it?",
+              choices: [
+                {
+                  text: "I stayed up for it too. The ending lost me as well. What did you make of the middle?",
+                  score: 3,
+                  feedback: "Maya can hear that you watched the same film and that you are interested in her view. Joining the topic first makes it easier to belong in the chat."
+                },
+                {
+                  text: "I watched it.",
+                  score: 2,
+                  feedback: "Maya knows you saw the film, which is a start. The reply is short, so she may not be sure whether you want to keep talking."
+                },
+                {
+                  text: "Anyway, has anyone done the homework?",
+                  score: 1,
+                  feedback: "Maya may feel the film topic was brushed aside before you had joined it. A sudden change can make the chat feel harder to follow."
+                }
+              ]
+            },
+            {
+              cue: "Maya answers you. The chat is still on the film, and you would like to mention Saturday's trip.",
+              speaker: "Maya",
+              says: "The middle was better. The train scene was the only bit that felt real.",
+              choices: [
+                {
+                  text: "The train scene worked for me too. Speaking of trains, are we still meeting at the station on Saturday?",
+                  score: 3,
+                  feedback: "Maya hears that you picked up her point, then used a link to move the chat on. That kind of bridge helps people follow a change of subject."
+                },
+                {
+                  text: "Saturday trip. Station?",
+                  score: 2,
+                  feedback: "The question is clear enough to plan from, but it arrives with no link to what Maya just said. She may need a moment to catch up."
+                },
+                {
+                  text: "Films are done. Saturday now.",
+                  score: 1,
+                  feedback: "Maya may feel shut down. The new topic is useful, but the wording can sound as if her comment did not matter."
+                }
+              ]
+            },
+            {
+              cue: "Someone else jumps back to the film. You can still steer without shutting them down.",
+              speaker: "Leo",
+              says: "Wait, I have not finished. The villain was obvious from the first scene.",
+              choices: [
+                {
+                  text: "Fair point, Leo. We can come back to the villain later. I still need to know the Saturday meeting time, if anyone has it.",
+                  score: 3,
+                  feedback: "Leo feels heard, and the chat still has a clear next step. You changed the subject without making his comment disappear."
+                },
+                {
+                  text: "OK. Saturday time?",
+                  score: 2,
+                  feedback: "The question keeps the plan moving. Leo may still feel his point was only half noticed, because the reply does not mention what he said."
+                },
+                {
+                  text: "Stop talking about the film.",
+                  score: 1,
+                  feedback: "Leo may feel told off. The group can lose the thread when a change of subject sounds like a telling-off."
+                }
+              ]
+            },
+            {
+              cue: "The chat has moved to Saturday. Keep the new subject going so people can actually plan.",
+              speaker: "Priya",
+              says: "I think it is 10 at the station. I can bring the spare tickets.",
+              choices: [
+                {
+                  text: "Thanks, Priya. 10 at the station works for me. Shall we confirm who still needs a ticket?",
+                  score: 3,
+                  feedback: "Priya can see that her offer landed, and the group now has a practical next question. That keeps the new subject useful."
+                },
+                {
+                  text: "OK.",
+                  score: 2,
+                  feedback: "Priya knows you saw the message. The chat may stall, though, because nobody yet knows who still needs a ticket."
+                },
+                {
+                  text: "Cool. What film is on this weekend?",
+                  score: 1,
+                  feedback: "Priya may feel her offer was dropped. Jumping away again can make the group unsure which subject you are on."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: "opinion",
+          kicker: "Scenario 2",
+          title: "Sharing an opinion calmly",
+          blurb: "A friend disagrees with you. Keep your view, stay respectful, and leave the door open.",
+          turns: [
+            {
+              cue: "You and Sam are walking home. You mention a game you have been enjoying.",
+              speaker: "Sam",
+              says: "That game is rubbish. I cannot believe people still play it.",
+              choices: [
+                {
+                  text: "I can see why it is not for everyone. I still enjoy it, mainly because of the puzzles. What put you off?",
+                  score: 3,
+                  feedback: "Sam hears that you can hold your own view without attacking theirs. Asking what put them off keeps the conversation two-way."
+                },
+                {
+                  text: "I like it.",
+                  score: 2,
+                  feedback: "Sam knows where you stand. The reply is short, so they may not hear why the game matters to you, or feel invited to explain."
+                },
+                {
+                  text: "You are wrong. It is the best game.",
+                  score: 1,
+                  feedback: "Sam may feel dismissed. A sharp reply can turn a difference of taste into a contest, which makes it harder to stay calm."
+                }
+              ]
+            },
+            {
+              cue: "Sam explains. You can acknowledge their view and still share yours.",
+              speaker: "Sam",
+              says: "The controls are clunky and the story drags. I gave up after an hour.",
+              choices: [
+                {
+                  text: "Clunky controls would put me off too. I stuck with it because the puzzles clicked for me after a while. Did any part work for you at all?",
+                  score: 3,
+                  feedback: "Sam can hear that you took their reasons seriously. You still share your own view, and you leave room for them to add more."
+                },
+                {
+                  text: "The puzzles are good though.",
+                  score: 2,
+                  feedback: "Your view is clear. Sam may still feel their reasons about the controls and story were skipped over."
+                },
+                {
+                  text: "If you gave up after an hour, you did not really try.",
+                  score: 1,
+                  feedback: "Sam may feel judged for stopping. That can make them less willing to keep talking, even if you still like the game."
+                }
+              ]
+            },
+            {
+              cue: "Sam sounds more definite. Stay calm. You do not have to win.",
+              speaker: "Sam",
+              says: "Look, it is just a bad game. People only play it because it is popular.",
+              choices: [
+                {
+                  text: "Popularity is not why I play it. We can like different things. I am happy to talk about a game you do enjoy.",
+                  score: 3,
+                  feedback: "Sam hears a calm correction, not a fight. Offering another topic shows you still want the conversation, even with a disagreement."
+                },
+                {
+                  text: "I do not only play it because it is popular.",
+                  score: 2,
+                  feedback: "You have answered the point, which is fair. Sam may still feel the talk is stuck on who is right."
+                },
+                {
+                  text: "Whatever. You have no taste.",
+                  score: 1,
+                  feedback: "Sam may feel insulted. The original disagreement is still there, and now the tone is harder to repair."
+                }
+              ]
+            },
+            {
+              cue: "The conversation can still end well. Leave Sam feeling heard.",
+              speaker: "Sam",
+              says: "Fine. I just do not get the fuss.",
+              choices: [
+                {
+                  text: "That is fair. You do not have to get the fuss. Thanks for saying what you thought. What are you playing at the moment?",
+                  score: 3,
+                  feedback: "Sam can step back without losing face. Thanking them and asking about their own game keeps the connection after the disagreement."
+                },
+                {
+                  text: "OK.",
+                  score: 2,
+                  feedback: "The talk can stop without a row. Sam may still be unsure whether things feel settled between you."
+                },
+                {
+                  text: "You will get it one day.",
+                  score: 1,
+                  feedback: "Sam may hear that as a put-down. Ending on a score-settling line can leave the disagreement hanging."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: "clarify",
+          kicker: "Scenario 3",
+          title: "Asking for something to be made clear",
+          blurb: "A tutor or teammate has explained something quickly. Ask for the missing piece in a clear, calm way.",
+          turns: [
+            {
+              cue: "Your tutor has just run through the steps for tomorrow's task. The second step went past quickly.",
+              speaker: "Tutor",
+              says: "So you label the axes, plot the points, then draw the line of best fit. Any questions?",
+              choices: [
+                {
+                  text: "Could you go through the second step again, please? I want to be sure how I plot the points.",
+                  score: 3,
+                  feedback: "Your tutor can hear exactly which step needs another look. A specific ask is easier to help with than a general 'I am lost'."
+                },
+                {
+                  text: "I did not get it.",
+                  score: 2,
+                  feedback: "Your tutor knows something was missed. They may still need to guess which step to repeat."
+                },
+                {
+                  text: "No, I am fine.",
+                  score: 1,
+                  feedback: "Your tutor will assume the steps are clear. If the second step is still fuzzy, the gap stays hidden until later."
+                }
+              ]
+            },
+            {
+              cue: "The tutor starts again, still quite fast.",
+              speaker: "Tutor",
+              says: "Plot the points: x along, y up, mark each pair, then join with a light pencil line.",
+              choices: [
+                {
+                  text: "Thank you. Just to check: each pair is one mark, and I should not join them until every point is on the grid. Is that right?",
+                  score: 3,
+                  feedback: "Your tutor can confirm the exact picture in your head. Checking back shows you listened, and it catches a mix-up before you start."
+                },
+                {
+                  text: "Can you say that slower?",
+                  score: 2,
+                  feedback: "Asking for a slower pace is reasonable. Your tutor may still not know which part of the step needs checking."
+                },
+                {
+                  text: "Yes, got it.",
+                  score: 1,
+                  feedback: "Your tutor will move on. If you are still unsure, you may have to stop later and unpick the step on your own."
+                }
+              ]
+            },
+            {
+              cue: "You are now working with a teammate. One instruction on the sheet is unclear.",
+              speaker: "Teammate",
+              says: "We just do the next bit like it says. It is obvious.",
+              choices: [
+                {
+                  text: "I want to get this right with you. Which bit of the sheet are you using for the next step?",
+                  score: 3,
+                  feedback: "Your teammate hears that you are on the same side, not challenging them. Asking which line they mean turns a vague 'obvious' into something you can both see."
+                },
+                {
+                  text: "Which bit?",
+                  score: 2,
+                  feedback: "The question is honest. Your teammate may still feel rushed, because the reply does not show that you want to work it out together."
+                },
+                {
+                  text: "If it is obvious, you do it.",
+                  score: 1,
+                  feedback: "Your teammate may feel left with the work, or told off. The unclear instruction is still unclear."
+                }
+              ]
+            },
+            {
+              cue: "Your teammate points at the sheet. Confirm the plan before you both start.",
+              speaker: "Teammate",
+              says: "This line here. Measure, then write the result in the table.",
+              choices: [
+                {
+                  text: "Thanks. So I measure first, then you write it in the table. Shall we do one row together before we split the rest?",
+                  score: 3,
+                  feedback: "Your teammate can hear the plan in plain words. Doing one row together checks that you both mean the same thing."
+                },
+                {
+                  text: "OK, measure then table.",
+                  score: 2,
+                  feedback: "You have repeated the steps, which helps. It is still a little unclear who measures and who writes."
+                },
+                {
+                  text: "You write. I will watch.",
+                  score: 1,
+                  feedback: "Your teammate may feel the task has been handed back to them. Watching can leave you unsure of the step you needed to learn."
+                }
+              ]
+            }
+          ]
+        }
+      ];
+
+      var homeScreen = document.getElementById("home-screen");
+      var playScreen = document.getElementById("play-screen");
+      var endScreen = document.getElementById("end-screen");
+      var scenarioList = document.getElementById("scenario-list");
+      var progressLabel = document.getElementById("progress-label");
+      var scoreLabel = document.getElementById("score-label");
+      var scenarioKicker = document.getElementById("scenario-kicker");
+      var playTitle = document.getElementById("play-title");
+      var cueText = document.getElementById("cue-text");
+      var speakerLabel = document.getElementById("speaker-label");
+      var speechText = document.getElementById("speech-text");
+      var choiceList = document.getElementById("choice-list");
+      var feedback = document.getElementById("feedback");
+      var feedbackTitle = document.getElementById("feedback-title");
+      var feedbackText = document.getElementById("feedback-text");
+      var turnActions = document.getElementById("turn-actions");
+      var nextBtn = document.getElementById("next-btn");
+      var retryBtn = document.getElementById("retry-btn");
+      var leaveBtn = document.getElementById("leave-btn");
+      var endScore = document.getElementById("end-score");
+      var endScenarioName = document.getElementById("end-scenario-name");
+      var endSummary = document.getElementById("end-summary");
+      var workedList = document.getElementById("worked-list");
+      var replayBtn = document.getElementById("replay-btn");
+      var anotherBtn = document.getElementById("another-btn");
+
+      var state = {
+        scenarioIndex: 0,
+        turnIndex: 0,
+        turnScores: [null, null, null, null],
+        chosen: [null, null, null, null],
+        answered: false
+      };
+
+      function currentScenario() {
+        return scenarios[state.scenarioIndex];
+      }
+
+      function currentTurn() {
+        return currentScenario().turns[state.turnIndex];
+      }
+
+      function totalScore() {
+        var sum = 0;
+        for (var i = 0; i < state.turnScores.length; i += 1) {
+          if (typeof state.turnScores[i] === "number") sum += state.turnScores[i];
+        }
+        return sum;
+      }
+
+      function show(screen) {
+        homeScreen.classList.toggle("hidden", screen !== "home");
+        playScreen.classList.toggle("hidden", screen !== "play");
+        endScreen.classList.toggle("hidden", screen !== "end");
+      }
+
+      function updateScoreLabels() {
+        var text = "Clarity and Connection: " + totalScore() + " of 12";
+        scoreLabel.textContent = text;
+        endScore.textContent = text;
+      }
+
+      function renderHome(moveFocus) {
+        scenarioList.innerHTML = "";
+        scenarios.forEach(function (scenario, index) {
+          var item = document.createElement("li");
+          var button = document.createElement("button");
+          button.type = "button";
+          button.setAttribute("data-scenario", String(index));
+          button.innerHTML = "<span class=\"kicker\">" + scenario.kicker + "</span><strong></strong><span class=\"blurb\"></span>";
+          button.querySelector("strong").textContent = scenario.title;
+          button.querySelector(".blurb").textContent = scenario.blurb;
+          button.addEventListener("click", function () {
+            startScenario(index);
+          });
+          item.appendChild(button);
+          scenarioList.appendChild(item);
+        });
+        show("home");
+        if (moveFocus) {
+          document.getElementById("home-title").focus({ preventScroll: true });
+        }
+      }
+
+      function startScenario(index) {
+        state.scenarioIndex = index;
+        state.turnIndex = 0;
+        state.turnScores = [null, null, null, null];
+        state.chosen = [null, null, null, null];
+        state.answered = false;
+        renderTurn();
+      }
+
+      function renderTurn() {
+        var scenario = currentScenario();
+        var turn = currentTurn();
+        scenarioKicker.textContent = scenario.kicker;
+        playTitle.textContent = scenario.title;
+        cueText.textContent = turn.cue;
+        speakerLabel.textContent = turn.speaker + " says";
+        speechText.textContent = turn.says;
+        progressLabel.textContent = "Step " + (state.turnIndex + 1) + " of 4";
+        updateScoreLabels();
+        choiceList.innerHTML = "";
+        turn.choices.forEach(function (choice, index) {
+          var item = document.createElement("li");
+          var button = document.createElement("button");
+          button.type = "button";
+          button.setAttribute("data-choice", String(index));
+          button.textContent = choice.text;
+          button.addEventListener("click", function () {
+            choose(index);
+          });
+          item.appendChild(button);
+          choiceList.appendChild(item);
+        });
+        feedback.className = "feedback hidden";
+        feedbackText.textContent = "";
+        turnActions.hidden = true;
+        state.answered = false;
+        nextBtn.textContent = state.turnIndex === 3 ? "See how that went" : "Next turn";
+        show("play");
+        playTitle.setAttribute("tabindex", "-1");
+        playTitle.focus({ preventScroll: true });
+      }
+
+      function choose(index) {
+        var turn = currentTurn();
+        var choice = turn.choices[index];
+        state.answered = true;
+        state.turnScores[state.turnIndex] = choice.score;
+        state.chosen[state.turnIndex] = index;
+        updateScoreLabels();
+
+        var buttons = choiceList.querySelectorAll("button");
+        for (var i = 0; i < buttons.length; i += 1) {
+          buttons[i].disabled = true;
+          buttons[i].setAttribute("aria-pressed", i === index ? "true" : "false");
+        }
+
+        feedback.className = "feedback score-" + choice.score;
+        if (choice.score === 3) {
+          feedbackTitle.textContent = "How that may land: this keeps the thread going";
+        } else if (choice.score === 2) {
+          feedbackTitle.textContent = "How that may land: this is partly clear";
+        } else {
+          feedbackTitle.textContent = "How that may land: this may leave them unsure";
+        }
+        feedbackText.textContent = choice.feedback;
+        turnActions.hidden = false;
+        feedback.focus({ preventScroll: true });
+      }
+
+      function retryTurn() {
+        state.answered = false;
+        state.turnScores[state.turnIndex] = null;
+        state.chosen[state.turnIndex] = null;
+        updateScoreLabels();
+        renderTurn();
+      }
+
+      function nextTurn() {
+        if (!state.answered) return;
+        if (state.turnIndex < 3) {
+          state.turnIndex += 1;
+          renderTurn();
+        } else {
+          renderEnd();
+        }
+      }
+
+      function renderEnd() {
+        var scenario = currentScenario();
+        updateScoreLabels();
+        endScenarioName.textContent = scenario.title;
+        workedList.innerHTML = "";
+        var strongTurns = [];
+        scenario.turns.forEach(function (turn, index) {
+          if (state.turnScores[index] === 3) {
+            strongTurns.push(index);
+            var item = document.createElement("li");
+            item.textContent = "Turn " + (index + 1) + ": " + turn.choices[state.chosen[index]].text;
+            workedList.appendChild(item);
+          }
+        });
+        if (strongTurns.length === 4) {
+          endSummary.textContent = "You kept the other person in mind on every turn. The replies below are the ones that held the thread most clearly.";
+        } else if (strongTurns.length > 0) {
+          endSummary.textContent = "These replies kept the conversation clear and connected. You can replay any turn later if you want to try a different wording.";
+        } else {
+          endSummary.textContent = "You finished all four turns, which is the useful part. Replay the scenario if you want to hear how a different reply lands.";
+          var note = document.createElement("li");
+          note.textContent = "You stayed with the scenario from start to finish.";
+          workedList.appendChild(note);
+        }
+        show("end");
+        document.getElementById("end-title").setAttribute("tabindex", "-1");
+        document.getElementById("end-title").focus({ preventScroll: true });
+      }
+
+      retryBtn.addEventListener("click", retryTurn);
+      nextBtn.addEventListener("click", nextTurn);
+      leaveBtn.addEventListener("click", function () { renderHome(true); });
+      replayBtn.addEventListener("click", function () {
+        startScenario(state.scenarioIndex);
+      });
+      anotherBtn.addEventListener("click", function () { renderHome(true); });
+
+      document.getElementById("home-title").setAttribute("tabindex", "-1");
+      renderHome(false);
+    }());
+  </script>
+</body>
+</html>
