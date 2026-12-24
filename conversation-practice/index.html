@@ -17,6 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Conversation Practice | Simmersion Education">
   <meta name="twitter:description" content="A calm, 60-second conversation practice taster for parents, SENCOs, tutors and young people.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316325c'/%3E%3C/svg%3E">
   <style>
     :root {
       --ink: #12141a;
@@ -800,7 +801,7 @@
         endScore.textContent = text;
       }
 
-      function renderHome() {
+      function renderHome(moveFocus) {
         scenarioList.innerHTML = "";
         scenarios.forEach(function (scenario, index) {
           var item = document.createElement("li");
@@ -817,7 +818,9 @@
           scenarioList.appendChild(item);
         });
         show("home");
-        document.getElementById("home-title").focus({ preventScroll: true });
+        if (moveFocus) {
+          document.getElementById("home-title").focus({ preventScroll: true });
+        }
       }
 
       function startScenario(index) {
@@ -938,14 +941,14 @@
 
       retryBtn.addEventListener("click", retryTurn);
       nextBtn.addEventListener("click", nextTurn);
-      leaveBtn.addEventListener("click", renderHome);
+      leaveBtn.addEventListener("click", function () { renderHome(true); });
       replayBtn.addEventListener("click", function () {
         startScenario(state.scenarioIndex);
       });
-      anotherBtn.addEventListener("click", renderHome);
+      anotherBtn.addEventListener("click", function () { renderHome(true); });
 
       document.getElementById("home-title").setAttribute("tabindex", "-1");
-      renderHome();
+      renderHome(false);
     }());
   </script>
 </body>
