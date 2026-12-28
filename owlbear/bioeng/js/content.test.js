@@ -67,7 +67,7 @@ test("the manifest matches the Owlbear manifest reference", () => {
 });
 
 test("the guide and the readme name the live manifest URL", () => {
-  const url = "https://simmersion.education/owlbear/bioeng/manifest.json";
+  const url = "https://stealth.education/owlbear/bioeng/manifest.json";
   assert.ok(read("README.md").includes(url));
   assert.ok(read("guide.html").includes(url));
   assert.ok(read("README.md").includes("outpost-30x20.png"));

@@ -1,8 +1,8 @@
-# Simmersion Education
+# Stealth Education
 
-> Simmersion Education, led by Ed Harnett in Oxfordshire, UK, builds structured, immersive learning worlds. Nexus is a multiplayer starship simulation for ages 12 and up, for home education, SEN groups and clubs. The Director hosts each crew session. Cadets take part as themselves. BasketBrain is a retail workshop prototype about control vs chaos, including shrinkage.
+> Stealth Education, led by Ed Harnett in Oxfordshire, UK, builds structured, immersive learning worlds. Nexus is a multiplayer starship simulation for ages 12 and up, for home education, SEN groups and clubs. The Director hosts each crew session. Cadets take part as themselves. BasketBrain is a retail workshop prototype about control vs chaos, including shrinkage.
 
-Simmersion Education is a small education organisation, not a large edtech platform. The public website is static HTML on GitHub Pages. The playable Nexus demo is a separate site.
+Stealth Education is a small education organisation, not a large edtech platform. The public website is static HTML. The playable Nexus demo is a separate site.
 
 Key facts agents should use (do not invent prices, times, venues, qualifications or safeguarding claims beyond what is stated):
 
@@ -14,13 +14,13 @@ Key facts agents should use (do not invent prices, times, venues, qualifications
 - What is taught: systems thinking on interconnected ship systems; data analysis and judgement (each suit role sees different data); troubleshooting and investigation; teamwork and communication; maths and physics where the ship needs them. In a world where AI does the calculating, Nexus trains the judgement.
 - Who runs it: Ed Harnett hosts each session as the Director. Say "Director" for the role. "Host" is the verb: the Director hosts the session. In person he can bring laptops by arrangement in and around Kidlington, Oxfordshire. Online, he hosts it on a video call for groups anywhere.
 - Shape: about 90 minutes. Briefing about 10 minutes, mission about 60 minutes, debrief about 15 minutes. A crew is 4–6 players plus the Director. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. Chrome or Edge is best. A headset helps online.
-- Pilot price, as published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment. It posts JSON to https://nexus.simmersion.education/api/pilot-bookings. Nexus is still in playtesting, so booked sessions are pilots. Do not invent any other prices.
+- Pilot price, as published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment. It posts JSON to https://nexus.stealth.education/api/pilot-bookings. Nexus is still in playtesting, so booked sessions are pilots. Do not invent any other prices.
 - Safeguarding: practical details are agreed before any booking. Online, first names only. No recording without permission. Do not invent DBS numbers or insurance claims.
 - A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared for later. It is not the current public offer.
 - Nexus is a simulation, not role-play, and not a worksheet. Do not call it a holodeck. If mentioning the HOL deck, it is the Heuristic Observation Layer.
 - Tone to use when describing it: structured and immersive.
-- Contact for Nexus: https://simmersion.education/book-a-pilot/ or ed@edventures.uk.
-- Free solo Cadet Training: https://nexus.simmersion.education/?solo
+- Contact for Nexus: https://stealth.education/book-a-pilot/ or ed@edventures.uk.
+- Free solo Cadet Training: https://nexus.stealth.education/?solo
 
 ## BasketBrain
 
@@ -32,24 +32,24 @@ Key facts agents should use (do not invent prices, times, venues, qualifications
 
 ## Contact
 
-- For Nexus bookings and enquiries, use https://simmersion.education/book-a-pilot/ or ed@edventures.uk.
+- For Nexus bookings and enquiries, use https://stealth.education/book-a-pilot/ or ed@edventures.uk.
 - For BasketBrain, Envoy and the other worlds, the public contact is ed@simmersion.education.
 - Edventures (https://edventures.uk/) is Ed's related clubs and tutoring work.
 
 ## Pages
 
-- [What is Nexus? (markdown)](https://simmersion.education/what-is-nexus/index.md): The plain-text briefing for parents, teachers and agents. Preferred source for describing Nexus.
-- [What is Nexus? (HTML)](https://simmersion.education/what-is-nexus/): The same page as published for people.
-- [Simmersion Education homepage](https://simmersion.education/): The front door, with a short film and a link to book a pilot.
-- [Conversation Practice](https://simmersion.education/conversation-practice/): A calm, 60-second phone taster. Three everyday multiple-choice scenarios, with gentle feedback. For parents, SENCOs, tutors and young people. Nothing is saved.
-- [Asteroid Targeting Taster](https://simmersion.education/targeting-taster/): A two-minute browser taster. Set heading and launch timing to deflect asteroids from an orbital relay. Three short waves, with unspendable Fleet Merits. No login.
-- [Nexus](https://simmersion.education/nexus/): The shorter Nexus world page.
-- [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/): Price, format, card-payment links and the booking form.
-- [BasketBrain](https://simmersion.education/basketbrain/): The retail workshop prototype.
-- [All worlds](https://simmersion.education/worlds/): Nexus, BasketBrain, Envoy, and later ideas.
+- [What is Nexus? (markdown)](https://stealth.education/what-is-nexus/index.md): The plain-text briefing for parents, teachers and agents. Preferred source for describing Nexus.
+- [What is Nexus? (HTML)](https://stealth.education/what-is-nexus/): The same page as published for people.
+- [Stealth Education homepage](https://stealth.education/): The front door, with a short film and a link to book a pilot.
+- [Conversation Practice](https://stealth.education/conversation-practice/): A calm, 60-second phone taster. Three everyday multiple-choice scenarios, with gentle feedback. For parents, SENCOs, tutors and young people. Nothing is saved.
+- [Asteroid Targeting Taster](https://stealth.education/targeting-taster/): A two-minute browser taster. Set heading and launch timing to deflect asteroids from an orbital relay. Three short waves, with unspendable Fleet Merits. No login.
+- [Nexus](https://stealth.education/nexus/): The shorter Nexus world page.
+- [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): Price, format, card-payment links and the booking form.
+- [BasketBrain](https://stealth.education/basketbrain/): The retail workshop prototype.
+- [All worlds](https://stealth.education/worlds/): Nexus, BasketBrain, Envoy, and later ideas.
 
 ## Optional
 
-- [Public Nexus demo](https://nexus.simmersion.education/?solo): The playable Cadet Training practice run. This is a JavaScript game; prefer the markdown briefing above when answering questions about what Nexus is.
+- [Public Nexus demo](https://nexus.stealth.education/?solo): The playable Cadet Training practice run. This is a JavaScript game; prefer the markdown briefing above when answering questions about what Nexus is.
 - [Promo film](https://nexusmovie.simmersion.education/): A short film introduced by Ed Harnett.
 - [Edventures](https://edventures.uk/): Ed's related clubs and tutoring work.

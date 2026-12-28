@@ -8,9 +8,9 @@ Ages 12 and up, including SEN learners. The read-aloud lines are short on purpos
 
 Live manifest, once this is published on `main`:
 
-`https://simmersion.education/owlbear/bioeng/manifest.json`
+`https://stealth.education/owlbear/bioeng/manifest.json`
 
-The domain comes from the site `CNAME` (`simmersion.education`). Until the file is on that address, Owlbear cannot load it.
+The domain comes from the site `CNAME` (currently `simmersion.education`, moving to `stealth.education`). Until the file is on that address, Owlbear cannot load it.
 
 ## What you need
 
@@ -23,7 +23,7 @@ The domain comes from the site `CNAME` (`simmersion.education`). Until the file 
 1. Sign in at [owlbear.rodeo](https://www.owlbear.rodeo/).
 2. Open your profile and click **Add Extension**. Paste this manifest URL:
 
-   `https://simmersion.education/owlbear/bioeng/manifest.json`
+   `https://stealth.education/owlbear/bioeng/manifest.json`
 
 3. Create a room yourself, so Owlbear gives you the GM seat. In this mission that seat is the Director. Owlbear's own label stays GM. In the create-room dialog, enable **Nexus Outpost Director**.
 4. Open the room. The **Director** action is at the top left. Click it to open the popover.
@@ -73,7 +73,7 @@ Do not open the file with a `file://` address. The page loads `mission.json` wit
 
 ## If it does not load
 
-- The manifest URL has to be the live `https://simmersion.education` address, and the extension has to be enabled on the room.
+- The manifest URL has to be the live `https://stealth.education` address, and the extension has to be enabled on the room.
 - Owlbear embeds the popover in a frame. This site does not set a frame-blocking header. A host that sends `X-Frame-Options: DENY` or `SAMEORIGIN` would show a blank popover.
 - Owlbear's hosting notes say it makes "safe" requests and a CORS header is often unnecessary. GitHub Pages cannot add `Access-Control-Allow-Origin`. Other extensions run from GitHub Pages the same way. If Owlbear reports a CORS error, the files would need a host that can send `Access-Control-Allow-Origin: https://www.owlbear.rodeo`.
 - Paths in the manifest start with `/owlbear/bioeng/`. Owlbear resolves a leading slash from the host, not from the manifest's folder. A bare `/index.html` would open the public homepage.

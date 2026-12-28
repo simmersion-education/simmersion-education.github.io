@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "description": "Brief, prompts, fail-forward dice and shared trackers for a Nexus outpost.",
-  "author": "Simmersion Education",
+  "author": "Stealth Education",
   "icon": "/owlbear/bioeng/icon.svg",
-  "homepage_url": "https://simmersion.education/owlbear/bioeng/guide.html",
+  "homepage_url": "https://stealth.education/owlbear/bioeng/guide.html",
   "action": {
     "title": "Director",
     "icon": "/owlbear/bioeng/icon.svg",

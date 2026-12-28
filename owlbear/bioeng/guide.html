@@ -51,8 +51,8 @@
     <p>A Nexus crew lands at a research outpost where a bioengineering programme has slipped its tanks. The crew works out what happened, contains it, recovers what they can, and gets out. You run it as the Director. The extension does the notes, the dice and the shared trackers.</p>
     <p>Ages 12 and up, including SEN learners. The read-aloud lines are short on purpose. Creatures are strange and dangerous, not gruesome. A low roll changes the situation. It does not end the session.</p>
     <p>Live manifest, once this is published:</p>
-    <a class="url" href="https://simmersion.education/owlbear/bioeng/manifest.json">https://simmersion.education/owlbear/bioeng/manifest.json</a>
-    <p>The domain comes from the site CNAME, <code>simmersion.education</code>. Until the file is on that address, Owlbear cannot load it.</p>
+    <a class="url" href="https://stealth.education/owlbear/bioeng/manifest.json">https://stealth.education/owlbear/bioeng/manifest.json</a>
+    <p>The domain comes from the site CNAME, currently <code>simmersion.education</code> and moving to <code>stealth.education</code>. Until the file is on that address, Owlbear cannot load it.</p>
 
     <h2>What you need</h2>
     <ul>
@@ -112,7 +112,7 @@
 
     <h2>If it does not load</h2>
     <ul>
-      <li>The manifest URL has to be the live <code>https://simmersion.education</code> address, and the extension has to be enabled on the room.</li>
+      <li>The manifest URL has to be the live <code>https://stealth.education</code> address, and the extension has to be enabled on the room.</li>
       <li>Owlbear embeds the popover in a frame. This site does not set a frame-blocking header. A host that sends <code>X-Frame-Options: DENY</code> or <code>SAMEORIGIN</code> would show a blank popover.</li>
       <li>Owlbear's hosting notes say it makes safe requests and a CORS header is often unnecessary. GitHub Pages cannot add <code>Access-Control-Allow-Origin</code>. If Owlbear reports a CORS error, the files would need a host that can send <code>Access-Control-Allow-Origin: https://www.owlbear.rodeo</code>.</li>
       <li>Paths in the manifest start with <code>/owlbear/bioeng/</code>. Owlbear resolves a leading slash from the host, not from the manifest's folder. A bare <code>/index.html</code> would open the public homepage.</li>

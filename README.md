@@ -1,2 +1,2 @@
 # simmersion-education.github.io
-This hosts the simmersion.education website.
+This hosts the stealth.education website.

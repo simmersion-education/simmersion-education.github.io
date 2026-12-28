@@ -8,13 +8,13 @@ Nexus is a facilitated starship simulation in which crews aged 12 and up work to
 
 Cadets take part as themselves, working together as the crew of a simulated starship, not as made-up characters. It is a mission with a clear shape, not a worksheet and not a role-playing game. The game engine supports the mission; it does not replace the human guide.
 
-- Try the free practice run: [Cadet Training on the public demo](https://nexus.simmersion.education/?solo)
-- Book a pilot session: [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/) (£22 per player, or £80 for a crew of four)
+- Try the free practice run: [Cadet Training on the public demo](https://nexus.stealth.education/?solo)
+- Book a pilot session: [Book a Nexus pilot session](https://stealth.education/book-a-pilot/) (£22 per player, or £80 for a crew of four)
 - Email: [ed@simmersion.education](mailto:ed@simmersion.education)
 
 ## What Nexus is
 
-Nexus is the first learning world from Simmersion Education, and the one you can try now. Crews move between the ship's decks, take on roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.
+Nexus is the first learning world from Stealth Education, and the one you can try now. Crews move between the ship's decks, take on roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.
 
 Learning sits in the work of the ship, not as an exercise bolted on afterwards. To steer, repair and decide, cadets use real ideas from maths and physics, and they have to explain their thinking to one another. Shipmind, the ship's supportive AI, can help, but the crew still has to do the work.
 
@@ -26,23 +26,23 @@ Nexus is currently in demo and playtesting. You can try the public demo in a bro
 
 Cadets take specialised crew suits. Hab crew move around the ship, and Autrons, including hostile Xautrons, are part of the mission world. These stills are from the Nexus game and its official art.
 
-![A mid-game view of the Hab deck: a cadet in the Command Suit stands at the transmuter while crew members gather in the lounge.](https://simmersion.education/images/crew-hab-lounge.jpg)
+![A mid-game view of the Hab deck: a cadet in the Command Suit stands at the transmuter while crew members gather in the lounge.](https://stealth.education/images/crew-hab-lounge.jpg)
 
 Mid-game on the Hab deck: a cadet in the Command Suit, with crew in the lounge.
 
-![A mid-game view of the Autron training deck: a cadet in a suit faces a Mosquito xautron, with Autrons nearby.](https://simmersion.education/images/cadet-autron-training.jpg)
+![A mid-game view of the Autron training deck: a cadet in a suit faces a Mosquito xautron, with Autrons nearby.](https://stealth.education/images/cadet-autron-training.jpg)
 
 Mid-game on the Autron training deck: a cadet in a suit, with Autrons and a Mosquito xautron.
 
-![The Engineering Suit, one of the crew roles cadets take on in Nexus.](https://simmersion.education/images/suit-engineering-hero.jpg)
+![The Engineering Suit, one of the crew roles cadets take on in Nexus.](https://stealth.education/images/suit-engineering-hero.jpg)
 
 The Engineering Suit, one of the crew roles.
 
-![An Operations Autron, a shipboard support unit used in Nexus missions.](https://simmersion.education/images/autron-ops-monitor.jpg)
+![An Operations Autron, a shipboard support unit used in Nexus missions.](https://stealth.education/images/autron-ops-monitor.jpg)
 
 An Operations Autron, a shipboard support unit.
 
-![A Mozimum carrier with Mosquito xautrons, hostile units crews may have to deal with in Nexus.](https://simmersion.education/images/xautron-mozimum.jpg)
+![A Mozimum carrier with Mosquito xautrons, hostile units crews may have to deal with in Nexus.](https://stealth.education/images/xautron-mozimum.jpg)
 
 A Mozimum carrier and Mosquito xautrons.
 
@@ -101,25 +101,25 @@ The shape is simple and predictable: a brief, a problem to work through, and a s
 
 ### Cadet Training, the practice run
 
-Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The facilitated crew mission is the real session. The public demo is free to try in a browser at https://nexus.simmersion.education/?solo.
+Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The facilitated crew mission is the real session. The public demo is free to try in a browser at https://nexus.stealth.education/?solo.
 
 ## Price, times and place
 
 A pilot session is £22 per player, or £80 for a crew of four, and lasts about 90 minutes. A typical crew is four players, and with Ed's own laptops a group can be up to about 10. Larger groups and travel are quoted separately. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
 
-Nexus is still in playtesting, so this is a pilot. Book at https://simmersion.education/book-a-pilot/ or email ed@simmersion.education. You can try free solo Cadet Training first at https://nexus.simmersion.education/?solo.
+Nexus is still in playtesting, so this is a pilot. Book at https://stealth.education/book-a-pilot/ or email ed@simmersion.education. You can try free solo Cadet Training first at https://nexus.stealth.education/?solo.
 
-## About Simmersion Education
+## About Stealth Education
 
-Simmersion Education builds immersive learning worlds: structured places to explore, decide and learn through action, rather than lessons or worksheets. Nexus is the first, and the one you can try now. Others are on the way.
+Stealth Education builds immersive learning worlds: structured places to explore, decide and learn through action, rather than lessons or worksheets. Nexus is the first, and the one you can try now. Others are on the way.
 
-Ed Harnett leads Simmersion Education, and is based in Oxfordshire. He has taught music, science and computer science at secondary school, and tutors a diverse range of students. He holds a Masters in Meteorology and a PGCE. He hosts Nexus sessions himself as Director. Clubs and tutoring with [Edventures](https://edventures.uk/) continue alongside this work.
+Ed Harnett leads Stealth Education, and is based in Oxfordshire. He has taught music, science and computer science at secondary school, and tutors a diverse range of students. He holds a Masters in Meteorology and a PGCE. He hosts Nexus sessions himself as Director. Clubs and tutoring with [Edventures](https://edventures.uk/) continue alongside this work.
 
 ## Questions people often ask
 
 ### What is Nexus?
 
-Nexus is a facilitated multiplayer starship crew simulation from Simmersion Education. Cadets take part as themselves, in a crew aboard a simulated starship, not as made-up characters. A real person, the Director, hosts every crew session. The game engine supports the mission; it does not replace the human guide.
+Nexus is a facilitated multiplayer starship crew simulation from Stealth Education. Cadets take part as themselves, in a crew aboard a simulated starship, not as made-up characters. A real person, the Director, hosts every crew session. The game engine supports the mission; it does not replace the human guide.
 
 ### Is this just another video game, or more screen time?
 
@@ -151,7 +151,7 @@ The Director hosts every session, either in person in Oxfordshire or online for 
 
 ### What is Cadet Training?
 
-Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The public demo is free to try in a browser at https://nexus.simmersion.education/?solo.
+Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The public demo is free to try in a browser at https://nexus.stealth.education/?solo.
 
 ### Do you have a version for schools or GCSE?
 
@@ -159,11 +159,11 @@ Schools, small SEN groups, alternative provision and tutors can already enquire 
 
 ### How much does it cost, and how do I book?
 
-A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://simmersion.education/book-a-pilot/. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email ed@simmersion.education.
+A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://stealth.education/book-a-pilot/. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email ed@simmersion.education.
 
 ### Are you based in Oxford or Oxfordshire?
 
-Simmersion Education is led by Ed Harnett and is based in Oxfordshire, United Kingdom. The Director hosts every session, either in person in Oxfordshire or online for groups anywhere. Email ed@simmersion.education for the practical details.
+Stealth Education is led by Ed Harnett and is based in Oxfordshire, United Kingdom. The Director hosts every session, either in person in Oxfordshire or online for groups anywhere. Email ed@simmersion.education for the practical details.
 
 ### How is data looked after?
 
@@ -175,10 +175,10 @@ A cyber-security mission, including a ransomware scenario already used in club s
 
 ## Links
 
-- [Book a Nexus pilot session](https://simmersion.education/book-a-pilot/)
-- [Simmersion Education homepage](https://simmersion.education/)
-- [Nexus](https://simmersion.education/nexus/)
-- [Public Nexus demo (Cadet Training)](https://nexus.simmersion.education/?solo)
+- [Book a Nexus pilot session](https://stealth.education/book-a-pilot/)
+- [Stealth Education homepage](https://stealth.education/)
+- [Nexus](https://stealth.education/nexus/)
+- [Public Nexus demo (Cadet Training)](https://nexus.stealth.education/?solo)
 - [Short promo film](https://nexusmovie.simmersion.education/)
 - [Edventures](https://edventures.uk/)
 - Email: [ed@simmersion.education](mailto:ed@simmersion.education)

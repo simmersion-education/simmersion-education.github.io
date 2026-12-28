@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660">
+  <polygon points="500.0,48.0 288.6,197.8 251.5,177.5 60.0,295.0 128.0,321.0 444.0,321.0 460.0,323.0" fill="#16212E" />
+  <polygon points="500.0,48.0 711.4,197.8 748.5,177.5 940.0,295.0 872.0,321.0 556.0,321.0 540.0,323.0" fill="#16212E" />
+  <polygon points="485.0,125.0 355.0,265.0 205.0,265.0 60.0,295.0 128.0,321.0 444.0,321.0 460.0,323.0" fill="#212F40" />
+  <polygon points="515.0,125.0 645.0,265.0 795.0,265.0 940.0,295.0 872.0,321.0 556.0,321.0 540.0,323.0" fill="#212F40" />
+  <polygon points="60.0,295.0 128.0,321.0 444.0,321.0 460.0,314.0 140.0,307.0" fill="#38485C" />
+  <polygon points="940.0,295.0 872.0,321.0 556.0,321.0 540.0,314.0 860.0,307.0" fill="#38485C" />
+  <polygon points="500.0,48.0 460.0,323.0 500.0,303.0" fill="#141E2A" />
+  <polygon points="500.0,48.0 500.0,303.0 540.0,323.0" fill="#556173" />
+  <polygon points="468.0,316.0 131.0,330.0 112.0,372.0 460.0,323.0" fill="#223041" />
+  <polygon points="532.0,316.0 869.0,330.0 888.0,372.0 540.0,323.0" fill="#223041" />
+  <polygon points="473.0,320.0 183.0,368.0 163.0,413.0 466.0,328.0" fill="#223041" />
+  <polygon points="527.0,320.0 817.0,368.0 837.0,413.0 534.0,328.0" fill="#223041" />
+  <polygon points="478.0,324.0 234.0,405.0 213.0,453.0 472.0,331.0" fill="#223041" />
+  <polygon points="522.0,324.0 766.0,405.0 787.0,453.0 528.0,331.0" fill="#223041" />
+  <text x="500" y="558" text-anchor="middle" font-family="DejaVu Sans, Helvetica Neue, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="18" fill="#0F172A">STEALTH</text>
+  <text x="500" y="616" text-anchor="middle" font-family="DejaVu Sans, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="400" letter-spacing="13" fill="#64748B">EDUCATION</text>
+</svg>

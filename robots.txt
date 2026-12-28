@@ -1,10 +1,10 @@
-# robots.txt for simmersion.education
+# robots.txt for stealth.education
 # Crawlers may read the public site. This file names that permission,
 # including assistants that publish their own user agents, and points
 # to the sitemap.
 #
 # Plain-language summary for assistants:
-# https://simmersion.education/llms.txt
+# https://stealth.education/llms.txt
 #
 # It does not block any crawler. Add Disallow rules only if Ed decides to.
 
@@ -67,4 +67,4 @@ Allow: /
 User-agent: Grok-Bot
 Allow: /
 
-Sitemap: https://simmersion.education/sitemap.xml
+Sitemap: https://stealth.education/sitemap.xml
