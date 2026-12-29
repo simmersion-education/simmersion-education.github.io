@@ -319,6 +319,18 @@
       border-radius: 10px;
     }
     textarea { min-height: 8rem; resize: vertical; }
+    select {
+      display: block;
+      width: 100%;
+      margin-top: .35rem;
+      padding: .7rem .8rem;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid #b7b0a0;
+      border-radius: 10px;
+    }
+    #interest-what { min-height: 6rem; }
     fieldset {
       border: 0;
       margin: 0;
@@ -474,6 +486,7 @@
           <div class="buttons">
             <a class="button primary" href="#book">Send a booking request</a>
             <a class="button secondary" href="#price">Pay by card</a>
+            <a class="button secondary" href="#register-interest">Register interest</a>
             <a class="button secondary" href="https://nexus.stealth.education/?solo">Try free Cadet Training</a>
           </div>
         </div>
@@ -659,6 +672,62 @@
           <p class="privacy">Your details are used only to arrange sessions, and are never shared.</p>
         </div>
       </section>
+
+      <section id="register-interest" aria-labelledby="interest-title">
+        <div class="narrow">
+          <h2 id="interest-title">Register interest</h2>
+          <p>Not ready to book yet? Leave your details and Ed will let you know about upcoming Nexus pilots, new dates and news for parents, home-ed groups, schools, SEN settings and clubs.</p>
+          <div id="interest-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+          <noscript>
+            <p class="form-status error">This form needs JavaScript. Please email <a href="mailto:hello@stealth.education?subject=Register%20interest%20in%20Nexus">hello@stealth.education</a> instead.</p>
+          </noscript>
+          <form id="interest-form" class="booking-form" novalidate>
+            <p class="hint" id="interest-hint">Required fields are marked with an asterisk.</p>
+            <div class="hp" aria-hidden="true">
+              <label for="interest-website">Website</label>
+              <input id="interest-website" name="website" type="text" tabindex="-1" autocomplete="off" value="">
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="interest-name">Your name <span class="req" aria-hidden="true">*</span></label>
+                <input id="interest-name" name="name" type="text" autocomplete="name" required maxlength="200" aria-describedby="interest-hint">
+              </div>
+              <div class="field">
+                <label for="interest-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="interest-email" name="email" type="email" autocomplete="email" required maxlength="254" spellcheck="false">
+              </div>
+              <div class="field">
+                <label for="interest-role">I am a… <span class="optional">(optional)</span></label>
+                <select id="interest-role" name="role">
+                  <option value="">Please choose</option>
+                  <option>Parent</option>
+                  <option>Home-ed group</option>
+                  <option>School</option>
+                  <option>SEN setting</option>
+                  <option>Club</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="interest-organisation">Organisation <span class="optional">(optional)</span></label>
+                <input id="interest-organisation" name="organisation" type="text" autocomplete="organization" maxlength="200">
+              </div>
+              <div class="field full">
+                <label for="interest-what">What interests you? <span class="optional">(optional)</span></label>
+                <textarea id="interest-what" name="interest" maxlength="2000"></textarea>
+              </div>
+              <div class="consent full">
+                <input id="interest-consent" name="consent" type="checkbox" value="yes" required>
+                <label for="interest-consent">Stealth Education may email me about Nexus and pilots <span class="req" aria-hidden="true">*</span></label>
+              </div>
+              <div class="full buttons">
+                <button type="submit" class="button primary" id="submit-interest">Register interest</button>
+              </div>
+            </div>
+          </form>
+          <p class="privacy">We use your details only to contact you about Nexus and pilots. We never share them, and you can ask us to remove them at any time by emailing <a href="mailto:hello@stealth.education">hello@stealth.education</a>.</p>
+        </div>
+      </section>
     </main>
 
     <footer>
@@ -784,6 +853,92 @@
           showSuccess();
         }).catch(function () {
           showFallback(data);
+        }).finally(function () {
+          window.clearTimeout(timer);
+        });
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var form = document.getElementById('interest-form');
+      if (!form) return;
+      var status = document.getElementById('interest-status');
+      var submitBtn = document.getElementById('submit-interest');
+      var endpoint = '/api/interest';
+
+      function field(name) {
+        var value = new FormData(form).get(name);
+        return value == null ? '' : String(value).trim();
+      }
+
+      function showError(message) {
+        var link = document.createElement('a');
+        link.href = 'mailto:hello@stealth.education?subject=' + encodeURIComponent('Register interest in Nexus');
+        link.textContent = 'hello@stealth.education';
+        status.className = 'form-status error';
+        status.setAttribute('role', 'alert');
+        status.replaceChildren(document.createTextNode(message + ' You can also email '), link, document.createTextNode('.'));
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Register interest';
+        form.setAttribute('aria-busy', 'false');
+        status.focus();
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        var data = {
+          name: field('name'),
+          email: field('email'),
+          role: field('role'),
+          organisation: field('organisation'),
+          interest: field('interest'),
+          consent: form.elements.consent.checked === true,
+          website: field('website'),
+          source_page: location.pathname
+        };
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+        form.setAttribute('aria-busy', 'true');
+        status.className = 'form-status';
+        status.textContent = '';
+
+        var controller = new AbortController();
+        var timer = window.setTimeout(function () { controller.abort(); }, 20000);
+
+        fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data),
+          credentials: 'omit',
+          signal: controller.signal
+        }).then(function (response) {
+          return response.json().catch(function () { return {}; }).then(function (body) {
+            if (response.ok && body && body.ok) {
+              status.className = 'form-status ok';
+              status.setAttribute('role', 'status');
+              status.textContent = 'Thank you for registering your interest. Ed will be in touch by email about Nexus and upcoming pilots.';
+              form.hidden = true;
+              status.focus();
+              return;
+            }
+            if (response.status === 429) {
+              showError('Too many submissions from your connection just now. Please try again later.');
+              return;
+            }
+            if (response.status === 400 && body && body.errors) {
+              var first = Object.keys(body.errors).map(function (k) { return body.errors[k]; })[0];
+              showError(first || 'Please check the form and try again.');
+              return;
+            }
+            showError('Sorry, something went wrong and your details were not saved.');
+          });
+        }).catch(function () {
+          showError('Sorry, something went wrong and your details were not saved.');
         }).finally(function () {
           window.clearTimeout(timer);
         });
