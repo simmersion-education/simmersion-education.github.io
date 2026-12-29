@@ -158,6 +158,27 @@
       aspect-ratio: 16 / 9;
       background: #000;
     }
+    .hero.stealth-intro { padding-bottom: 1.2rem; }
+    .nexus-intro { padding-top: 2rem; }
+    .nexus-intro .world-name {
+      margin: 0 0 .4rem;
+      font-size: clamp(2rem, 4.6vw, 2.9rem);
+      line-height: 1.15;
+      letter-spacing: -.02em;
+    }
+    .nexus-intro .nexus-strapline { color: var(--navy); font-weight: 600; }
+    .nexus-intro .video-frame {
+      margin-top: 1.6rem;
+      border: 3px solid var(--navy);
+      box-shadow: 0 20px 48px rgba(15, 34, 64, .22);
+    }
+    .nexus-intro .video-caption {
+      text-align: center;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--navy-dark);
+    }
+
     .video-caption, figcaption {
       margin: .7rem 0 0;
       font-size: 1rem;
@@ -589,12 +610,21 @@
     </header>
 
     <main id="main">
-      <section class="hero" aria-labelledby="hero-title" style="border-top:0; padding-top:2.2rem;">
+      <section class="hero stealth-intro" aria-labelledby="hero-title" style="border-top:0; padding-top:2.2rem;">
         <div class="narrow">
           <p class="eyebrow">Stealth Education<sup class="tm">™</sup></p>
-          <h1 id="hero-title">Crews aged 12 and up learn maths, physics, teamwork and confidence aboard a starship.</h1>
-          <p class="lead"><strong>Nexus is a facilitated starship simulation.</strong> Cadets take part as themselves, working together as the crew.</p>
-          <p class="lead">It is our first learning world. The Director hosts the mission, a game engine supports it, and the learning sits in the work of the crew.</p>
+          <h1 id="hero-title">Learning in disguise</h1>
+          <p class="lead">Stealth Education offers human-led, immersive learning worlds for young people aged 12 and up. They are made for home-education groups, SEN settings, schools and clubs, in Oxfordshire and online.</p>
+        </div>
+      </section>
+
+      <section id="nexus-intro" class="nexus-intro" aria-labelledby="nexus-intro-title">
+        <div class="narrow">
+          <h2 id="nexus-intro-title" class="world-name">Nexus</h2>
+          <p class="lead nexus-strapline">Nexus is our first, and most developed, learning world.</p>
+          <p>Crews aged 12 and up learn maths, physics, teamwork and confidence aboard a starship.</p>
+          <p><strong>Nexus is a facilitated starship simulation.</strong> Cadets take part as themselves, working together as the crew.</p>
+          <p>The Director hosts the mission, a game engine supports it, and the crew learn as they explore and deal with challenges.</p>
         </div>
         <div class="video-frame">
           <video controls playsinline preload="metadata" poster="/media/nexus-promo-stealth-v2-poster.jpg" title="Nexus promo film">
@@ -602,7 +632,7 @@
             Your browser cannot play this video. <a href="/promo/">Watch the promo on its own page</a>.
           </video>
         </div>
-        <p class="video-caption">A short look at Nexus, introduced by Ed Harnett. The film plays only if you press play.</p>
+        <p class="video-caption">A brief introduction to Nexus</p>
         <div class="buttons">
           <a class="button primary" href="/book-a-pilot/">Book a Nexus pilot session</a>
           <a class="button secondary" href="https://nexus.stealth.education/?solo">Try the free solo demo</a>
@@ -613,8 +643,8 @@
 
       <section id="nexus" aria-labelledby="nexus-title">
         <div class="narrow">
-          <h2 id="nexus-title">What Nexus is</h2>
-          <p>Nexus is a browser-based starship simulation for ages 12 and up. Cadets take part as themselves, in a crew aboard a simulated starship, not playing a made-up character. They move between the ship’s decks, take on crew roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.</p>
+          <h2 id="nexus-title">What is Nexus?</h2>
+          <p>Nexus is a browser-based starship simulation for ages 12 and up. While cadets take part as crew on a simulated starship, they keep their real names and are not required to act as someone else. They also solve real technical problems, communicate, and learn a range of skills. They move between the ship’s decks, take on crew roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.</p>
           <p>A real person, the Director, hosts every session. They help the crew take part, work through the challenge, and talk about what they found. The game engine supports the mission. It does not replace the person in the room.</p>
           <p>The learning is in the work, not stuck on afterwards as a worksheet. To steer, aim, repair and decide, cadets use real ideas from maths and physics, and they have to explain their thinking to one another. Shipmind, the ship’s supportive AI, is there to help, but the crew still has to do the work.</p>
           <p>If you’ve played tabletop RPGs, you’ll recognise some of the elements. Nexus is not role-play: it is a simulation.</p>
@@ -625,7 +655,7 @@
           </div>
           <article class="world" style="margin-top:1.2rem; max-width:36rem;">
             <p class="status">Plain-language page</p>
-            <h3><a href="/what-is-nexus/">What is Nexus?</a></h3>
+            <h3><a href="/what-is-nexus/">Read more about Nexus</a></h3>
             <p>Nexus trains decision making in a technical world. A fuller page for people and AI assistants: who it is for, how a session works, and how to try a free taster or book a pilot.</p>
           </article>
         </div>
