@@ -10,7 +10,7 @@ Live manifest, once this is published on `main`:
 
 `https://stealth.education/owlbear/bioeng/manifest.json`
 
-The domain comes from the site `CNAME` (currently `simmersion.education`, moving to `stealth.education`). Until the file is on that address, Owlbear cannot load it.
+The extension is served from `stealth.education`.
 
 ## What you need
 

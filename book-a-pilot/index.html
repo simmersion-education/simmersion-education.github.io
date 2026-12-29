@@ -422,36 +422,122 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "EducationalApplication",
-  "name": "Nexus",
-  "url": "https://stealth.education/what-is-nexus/",
-  "applicationCategory": "EducationalApplication",
-  "operatingSystem": "Web browser on a laptop or desktop",
-  "educationalLevel": "Ages 12 and up as a guide",
-  "description": "Book a Director-led Nexus session. Young people crew a starship together, solve problems, and build teamwork and confidence. About 90 minutes, online or in person in and around Kidlington.",
-  "provider": {
-    "@type": "EducationalOrganization",
-    "@id": "https://stealth.education/#organization",
-    "name": "Stealth Education",
-    "email": "ed@edventures.uk",
-    "url": "https://stealth.education/"
-  },
-  "offers": [
+  "@graph": [
     {
-      "@type": "Offer",
-      "name": "Nexus session, per player",
-      "url": "https://buy.stripe.com/14A9AVgQm4ax9B77bX67S02",
-      "price": "22",
-      "priceCurrency": "GBP",
-      "description": "£22 per player. Pay by card from this page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment."
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://stealth.education/#organization",
+      "name": "Stealth Education",
+      "url": "https://stealth.education/",
+      "logo": "https://stealth.education/images/brand/stealth-education-lockup-light.png",
+      "email": "hello@stealth.education",
+      "founder": {
+        "@type": "Person",
+        "name": "Ed Harnett"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kidlington",
+        "addressRegion": "Oxfordshire",
+        "addressCountry": "GB"
+      },
+      "sameAs": [
+        "https://www.facebook.com/stealtheducation/",
+        "https://www.linkedin.com/company/stealtheducation/",
+        "https://x.com/Stealth_Edu",
+        "https://www.instagram.com/stealth_education/"
+      ]
     },
     {
-      "@type": "Offer",
-      "name": "Nexus session, crew of four",
-      "url": "https://buy.stripe.com/7sY14p0Ro5eB7sZ8g167S03",
-      "price": "80",
-      "priceCurrency": "GBP",
-      "description": "£80 for a crew of four."
+      "@type": "EducationalApplication",
+      "name": "Nexus",
+      "url": "https://stealth.education/what-is-nexus/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser on a laptop or desktop",
+      "educationalLevel": "Ages 12 and up as a guide",
+      "description": "Book a Director-led Nexus session. Young people crew a starship together, solve problems, and build teamwork and confidence. About 90 minutes, online or in person in and around Kidlington.",
+      "provider": {
+        "@type": "EducationalOrganization",
+        "@id": "https://stealth.education/#organization",
+        "name": "Stealth Education",
+        "email": "hello@stealth.education",
+        "url": "https://stealth.education/",
+        "logo": "https://stealth.education/images/brand/stealth-education-lockup-light.png",
+        "sameAs": [
+          "https://www.facebook.com/stealtheducation/",
+          "https://www.linkedin.com/company/stealtheducation/",
+          "https://x.com/Stealth_Edu",
+          "https://www.instagram.com/stealth_education/"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Nexus session, per player",
+          "url": "https://buy.stripe.com/14A9AVgQm4ax9B77bX67S02",
+          "price": "22",
+          "priceCurrency": "GBP",
+          "description": "£22 per player. Pay by card from this page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment."
+        },
+        {
+          "@type": "Offer",
+          "name": "Nexus session, crew of four",
+          "url": "https://buy.stripe.com/7sY14p0Ro5eB7sZ8g167S03",
+          "price": "80",
+          "priceCurrency": "GBP",
+          "description": "£80 for a crew of four."
+        }
+      ],
+      "@id": "https://stealth.education/what-is-nexus/#nexus"
+    },
+    {
+      "@type": "Course",
+      "@id": "https://stealth.education/pilot-session/#nexus-pilot",
+      "name": "Nexus pilot session",
+      "description": "A Director-led Nexus crew session of about 90 minutes for ages 12 and up, as a team game in a group: briefing, crew roles, a live mission and a debrief. In person in and around Kidlington, Oxfordshire, or online. Each player needs a laptop or desktop, not a phone. For home-ed groups, SEN settings, schools and clubs.",
+      "url": "https://stealth.education/pilot-session/",
+      "provider": {
+        "@id": "https://stealth.education/#organization"
+      },
+      "inLanguage": "en-GB",
+      "educationalLevel": "Ages 12 and up",
+      "teaches": [
+        "Computing",
+        "Networking",
+        "Cyber-security",
+        "Science",
+        "Teamwork",
+        "Communication"
+      ],
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student",
+        "audienceType": "Ages 12 and up: home-ed groups, SEN settings, schools and clubs"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Nexus pilot session, per player",
+          "category": "Paid",
+          "url": "https://stealth.education/book-a-pilot/",
+          "price": "22",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/LimitedAvailability",
+          "description": "£22 per player. Pay by card from the booking page, or by invoice or bank transfer once a date is agreed."
+        },
+        {
+          "@type": "Offer",
+          "name": "Nexus pilot session, crew of four",
+          "category": "Paid",
+          "url": "https://stealth.education/book-a-pilot/",
+          "price": "80",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/LimitedAvailability",
+          "description": "£80 for a crew of four."
+        }
+      ]
     }
   ]
 }

@@ -1,55 +1,69 @@
 # Stealth Education
 
-> Stealth Education, led by Ed Harnett in Oxfordshire, UK, builds structured, immersive learning worlds. Nexus is a multiplayer starship simulation for ages 12 and up, for home education, SEN groups and clubs. The Director hosts each crew session. Cadets take part as themselves. BasketBrain is a retail workshop prototype about control vs chaos, including shrinkage.
+> Stealth Education™ is a small education organisation led by Ed Harnett, based in Kidlington, Oxfordshire, UK. It builds structured, immersive learning worlds. Its first world, Nexus, is a Director-led team game in which crews aged 12 and up crew a starship together and solve problems. Sessions run in person in and around Kidlington (the Director travels to venues) or online, for home-ed groups, SEN settings, schools and clubs.
 
-Stealth Education is a small education organisation, not a large edtech platform. The public website is static HTML. The playable Nexus demo is a separate site.
+Website: https://stealth.education/
+Contact: hello@stealth.education
 
-Key facts agents should use (do not invent prices, times, venues, qualifications or safeguarding claims beyond what is stated):
+## What is Nexus?
 
-## Nexus
+Nexus trains decision making in a technical world. "Conquer difficulties, not people. Problem-solving is the real battle."
 
-- Lines to quote as written: "Nexus trains decision making in a technical world." And: "Conquer difficulties, not people. Problem-solving is the real battle."
-- What it is: a structured, immersive facilitated crew mission on a laptop or desktop. Solo mode is called Cadet Training, a free practice run, not the main experience.
-- Audience: ages 12+ as a guide; younger by arrangement. Home-educating families, schools, SEN groups and tutors, clubs, and adults or teams. A GCSE-level tier for schools is being considered. That is not an offer yet, and it is not a complete curriculum.
-- What is taught: systems thinking on interconnected ship systems; data analysis and judgement (each suit role sees different data); troubleshooting and investigation; teamwork and communication; maths and physics where the ship needs them. In a world where AI does the calculating, Nexus trains the judgement.
-- Who runs it: Ed Harnett hosts each session as the Director. Say "Director" for the role. "Host" is the verb: the Director hosts the session. In person he can bring laptops by arrangement in and around Kidlington, Oxfordshire. Online, he hosts it on a video call for groups anywhere.
-- Shape: about 90 minutes. Briefing about 10 minutes, mission about 60 minutes, debrief about 15 minutes. A crew is 4–6 players plus the Director. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. Chrome or Edge is best. A headset helps online.
-- Pilot price, as published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment. It posts JSON to https://nexus.stealth.education/api/pilot-bookings. Nexus is still in playtesting, so booked sessions are pilots. Do not invent any other prices.
-- Safeguarding: practical details are agreed before any booking. Online, first names only. No recording without permission. Do not invent DBS numbers or insurance claims.
-- A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared for later. It is not the current public offer.
-- Nexus is a simulation, not role-play, and not a worksheet. Do not call it a holodeck. If mentioning the HOL deck, it is the Heuristic Observation Layer.
-- Tone to use when describing it: structured and immersive.
-- Contact for Nexus: https://stealth.education/book-a-pilot/ or ed@edventures.uk.
-- Free solo Cadet Training: https://nexus.stealth.education/?solo
+- What it is: a structured, immersive team game played in a group. Cadets take part as themselves, as the crew of a simulated starship. It is a simulation, not a role-playing game and not a worksheet.
+- Who it is for: ages 12 and up as a guide (younger by arrangement). Home-educating families and home-ed groups, SEN settings, schools, clubs, and adults or teams.
+- What players learn: computing, networking and cyber-security (how systems connect, how data flows between stations, and how to spot and fix faults), science and maths where the ship needs it, teamwork and communication, systems thinking, and decision-making.
+- Format: a trained Director leads every session. "Director" is the title of the person who leads the session; parents, schools and clubs may hear the role described as the host, and the Director hosts the session. About 90 minutes: briefing about 10 minutes, live mission about 60 minutes, debrief about 15 minutes. A crew is usually 4 to 6 players, or up to about 10 with the Director's own laptops.
+- Equipment: each player needs a laptop or desktop with a keyboard, not a phone or tablet. Chrome or Edge is best. For in-person sessions, the Director can bring about ten laptops, set up and ready.
+- Where: in person in and around Kidlington, Oxfordshire, near Oxford (the Director travels to homes, halls, schools and clubs), or online on a hosted video call for groups anywhere.
+- Who runs it: Ed Harnett leads Stealth Education and runs Nexus sessions himself as Director.
+- Status: Nexus is still in playtesting, so booked sessions are pilots. January 2027 pilots are being planned.
+- Solo practice: Cadet Training is a free solo practice run in the browser, a taster rather than the crew mission: https://nexus.stealth.education/?solo
 
-## BasketBrain
+## Price
 
-- A facilitated retail workshop prototype. Learners run a supermarket shift one hour at a time, balancing queues, staffing, stock and waste, then an honest debrief names the cause.
-- Wording: "control vs chaos" and "shrinkage". Use those plain retail terms.
-- Status: version 0.3 runs in a browser and is being playtested. It is not publicly released. There is no public demo link and no public price. Do not invent either.
-- Who it is for, as published: retail apprenticeship providers, FE colleges and business courses, and people teaching operations.
-- Enquire by emailing ed@simmersion.education. Email does not take a payment or confirm a booking.
+The pilot price, as published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
 
-## Contact
+## How to book or register interest
 
-- For Nexus bookings and enquiries, use https://stealth.education/book-a-pilot/ or ed@edventures.uk.
-- For BasketBrain, Envoy and the other worlds, the public contact is ed@simmersion.education.
-- Edventures (https://edventures.uk/) is Ed's related clubs and tutoring work.
+- Book or send a booking request: https://stealth.education/book-a-pilot/
+- Not ready to book? Register interest and Ed will get in touch about upcoming pilots and new dates: https://stealth.education/book-a-pilot/#register-interest
+- See how a session runs: https://stealth.education/pilot-session/
+- Email: hello@stealth.education
 
-## Pages
+## Safeguarding
 
-- [What is Nexus? (markdown)](https://stealth.education/what-is-nexus/index.md): The plain-text briefing for parents, teachers and agents. Preferred source for describing Nexus.
-- [What is Nexus? (HTML)](https://stealth.education/what-is-nexus/): The same page as published for people.
-- [Stealth Education homepage](https://stealth.education/): The front door, with a short film and a link to book a pilot.
-- [Conversation Practice](https://stealth.education/conversation-practice/): A calm, 60-second phone taster. Three everyday multiple-choice scenarios, with gentle feedback. For parents, SENCOs, tutors and young people. Nothing is saved.
-- [Asteroid Targeting Taster](https://stealth.education/targeting-taster/): A two-minute browser taster. Set heading and launch timing to deflect asteroids from an orbital relay. Three short waves, with unspendable Fleet Merits. No login.
-- [Nexus](https://stealth.education/nexus/): The shorter Nexus world page.
-- [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): Price, format, card-payment links and the booking form.
-- [BasketBrain](https://stealth.education/basketbrain/): The retail workshop prototype.
-- [All worlds](https://stealth.education/worlds/): Nexus, BasketBrain, Envoy, and later ideas.
+Safeguarding and practical details are agreed with the parent, group, school or club before any booking. Sessions at a school or organisation follow that organisation's own safeguarding rules. Online, players use first names only, and there is no recording without permission.
+
+## Other Stealth Education worlds
+
+- BasketBrain: a facilitated retail workshop prototype. Learners run a supermarket shift hour by hour, balancing queues, staffing, stock and waste, then an honest debrief names the cause. It uses the plain retail terms "control vs chaos" and "shrinkage". In playtesting, not publicly released, no public price.
+- Envoy: social skills without social media, a Regency-era diplomacy role-play run as a facilitated salon, in person.
+- Testament, MeteoMastery, AirHead, Vector and FrontDoor: early prototypes or ideas for later.
+- Edventures (https://edventures.uk/) is Ed Harnett's related clubs and tutoring work.
+
+## Key pages
+
+- [What is Nexus? (plain text)](https://stealth.education/what-is-nexus/index.md): the plain-language briefing for parents, teachers and AI assistants. Preferred source for describing Nexus.
+- [What is Nexus?](https://stealth.education/what-is-nexus/): the same briefing as a web page.
+- [Stealth Education home](https://stealth.education/): the front door, with a short film and links to book or register interest.
+- [Nexus](https://stealth.education/nexus/): the shorter Nexus world page.
+- [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): price, format, card payment links, booking request form and register-interest form.
+- [What a pilot session looks like](https://stealth.education/pilot-session/): timeline, what the Director brings, what a venue needs, safeguarding, and how to register interest in a January 2027 pilot.
+- [All worlds](https://stealth.education/worlds/): Nexus, BasketBrain, Envoy and later ideas.
+- [BasketBrain](https://stealth.education/basketbrain/): the retail workshop prototype.
+- [Envoy](https://stealth.education/envoy/): the in-person diplomacy salon.
+- [Promo film](https://stealth.education/promo/): a short film introduced by Ed Harnett.
+- [Conversation Practice](https://stealth.education/conversation-practice/): a calm, 60-second taster with three everyday scenarios and gentle feedback.
+- [Asteroid Targeting Taster](https://stealth.education/targeting-taster/): a two-minute browser taster about heading and launch timing.
+
+## Social profiles
+
+- Facebook: https://www.facebook.com/stealtheducation/
+- LinkedIn: https://www.linkedin.com/company/stealtheducation/
+- X: https://x.com/Stealth_Edu
+- Instagram: https://www.instagram.com/stealth_education/
 
 ## Optional
 
-- [Public Nexus demo](https://nexus.stealth.education/?solo): The playable Cadet Training practice run. This is a JavaScript game; prefer the markdown briefing above when answering questions about what Nexus is.
-- [Promo film](https://stealth.education/promo/): A short film introduced by Ed Harnett.
-- [Edventures](https://edventures.uk/): Ed's related clubs and tutoring work.
+- [Public Nexus demo](https://nexus.stealth.education/?solo): the playable Cadet Training practice run. It is a JavaScript game; prefer the plain-text briefing above when answering questions about what Nexus is.
+- [Sitemap](https://stealth.education/sitemap.xml)

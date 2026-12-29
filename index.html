@@ -363,12 +363,15 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "EducationalOrganization"],
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
       "@id": "https://stealth.education/#organization",
       "name": "Stealth Education",
       "url": "https://stealth.education/",
       "logo": "https://stealth.education/images/brand/stealth-education-lockup-light.png",
-      "email": "ed@simmersion.education",
+      "email": "hello@stealth.education",
       "description": "Stealth Education, led by Ed Harnett in Oxfordshire, builds structured, immersive learning worlds. Nexus is a multiplayer starship simulation for ages 12 and up. A Director hosts each session. BasketBrain is a retail workshop prototype about control vs chaos and shrinkage.",
       "founder": {
         "@type": "Person",
@@ -378,25 +381,31 @@
       "address": {
         "@type": "PostalAddress",
         "addressRegion": "Oxfordshire",
-        "addressCountry": "GB"
+        "addressCountry": "GB",
+        "addressLocality": "Kidlington"
       },
       "areaServed": [
         "Oxfordshire, United Kingdom",
         "Online sessions for groups anywhere"
       ],
       "sameAs": [
-        "https://nexus.stealth.education/",
-        "https://edventures.uk/"
+        "https://www.facebook.com/stealtheducation/",
+        "https://www.linkedin.com/company/stealtheducation/",
+        "https://x.com/Stealth_Edu",
+        "https://www.instagram.com/stealth_education/"
       ],
       "contactPoint": {
         "@type": "ContactPoint",
-        "email": "ed@simmersion.education",
+        "email": "hello@stealth.education",
         "contactType": "enquiries",
         "availableLanguage": "en-GB"
       }
     },
     {
-      "@type": ["EducationalApplication", "SoftwareApplication"],
+      "@type": [
+        "EducationalApplication",
+        "SoftwareApplication"
+      ],
       "@id": "https://stealth.education/what-is-nexus/#nexus",
       "name": "Nexus",
       "alternateName": "Nexus starship crew simulation",
@@ -412,7 +421,9 @@
         "educationalRole": "student",
         "audienceType": "Ages 12 and up: home-educating families, schools, SEN groups and tutors, clubs, and adults or teams"
       },
-      "provider": { "@id": "https://stealth.education/#organization" },
+      "provider": {
+        "@id": "https://stealth.education/#organization"
+      },
       "offers": [
         {
           "@type": "Offer",
@@ -432,10 +443,69 @@
           "availability": "https://schema.org/LimitedAvailability",
           "description": "£22 per player, or £80 for a crew of four. Pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment."
         }
+      ],
+      "teaches": [
+        "Computing",
+        "Networking",
+        "Cyber-security",
+        "Science",
+        "Teamwork and communication",
+        "Systems thinking",
+        "Data analysis and judgement"
       ]
     },
     {
-      "@type": ["EducationalApplication", "SoftwareApplication"],
+      "@type": "Course",
+      "@id": "https://stealth.education/pilot-session/#nexus-pilot",
+      "name": "Nexus pilot session",
+      "description": "A Director-led Nexus crew session of about 90 minutes for ages 12 and up, as a team game in a group: briefing, crew roles, a live mission and a debrief. In person in and around Kidlington, Oxfordshire, or online. Each player needs a laptop or desktop, not a phone. For home-ed groups, SEN settings, schools and clubs.",
+      "url": "https://stealth.education/pilot-session/",
+      "provider": {
+        "@id": "https://stealth.education/#organization"
+      },
+      "inLanguage": "en-GB",
+      "educationalLevel": "Ages 12 and up",
+      "teaches": [
+        "Computing",
+        "Networking",
+        "Cyber-security",
+        "Science",
+        "Teamwork",
+        "Communication"
+      ],
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student",
+        "audienceType": "Ages 12 and up: home-ed groups, SEN settings, schools and clubs"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Nexus pilot session, per player",
+          "category": "Paid",
+          "url": "https://stealth.education/book-a-pilot/",
+          "price": "22",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/LimitedAvailability",
+          "description": "£22 per player. Pay by card from the booking page, or by invoice or bank transfer once a date is agreed."
+        },
+        {
+          "@type": "Offer",
+          "name": "Nexus pilot session, crew of four",
+          "category": "Paid",
+          "url": "https://stealth.education/book-a-pilot/",
+          "price": "80",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/LimitedAvailability",
+          "description": "£80 for a crew of four."
+        }
+      ]
+    },
+    {
+      "@type": [
+        "EducationalApplication",
+        "SoftwareApplication"
+      ],
       "@id": "https://stealth.education/basketbrain/#app",
       "name": "BasketBrain",
       "applicationCategory": "EducationalApplication",
@@ -443,7 +513,9 @@
       "description": "BasketBrain is a facilitated retail workshop prototype from Stealth Education. Learners run a supermarket shift hour by hour, then an honest debrief names the cause. It uses plain retail terms: control vs chaos, and shrinkage. It is in playtesting and is not publicly released.",
       "url": "https://stealth.education/basketbrain/",
       "image": "https://stealth.education/images/bb-store-front.jpg",
-      "provider": { "@id": "https://stealth.education/#organization" }
+      "provider": {
+        "@id": "https://stealth.education/#organization"
+      }
     },
     {
       "@type": "FAQPage",
@@ -487,7 +559,7 @@
           "name": "How do I book a pilot, and what does it cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use the booking page at https://stealth.education/book-a-pilot/. A pilot is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email ed@simmersion.education."
+            "text": "Use the booking page at https://stealth.education/book-a-pilot/. A pilot is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email hello@stealth.education."
           }
         }
       ]
@@ -762,7 +834,7 @@
             </details>
             <details>
               <summary>How do I book a pilot, and what does it cost?</summary>
-              <p class="faq-a">Use the <a href="/book-a-pilot/">booking page</a>. A pilot is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email <a href="mailto:ed@simmersion.education?subject=Nexus%20pilot%20session%20booking">ed@simmersion.education</a>.</p>
+              <p class="faq-a">Use the <a href="/book-a-pilot/">booking page</a>. A pilot is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email <a href="mailto:hello@stealth.education?subject=Nexus%20pilot%20session%20booking">hello@stealth.education</a>.</p>
             </details>
           </div>
         </div>
@@ -773,7 +845,7 @@
           <h2 id="contact-title">Get in touch</h2>
           <div class="contact-box">
             <p>To book a Nexus pilot, use the booking form. For anything else about Stealth Education, email Ed:</p>
-            <p><a class="email" href="mailto:ed@simmersion.education">ed@simmersion.education</a></p>
+            <p><a class="email" href="mailto:hello@stealth.education">hello@stealth.education</a></p>
             <p>Ed replies by email. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment.</p>
             <div class="buttons">
               <a class="button primary" href="/book-a-pilot/">Book a Nexus pilot session</a>
@@ -795,7 +867,7 @@
         <a href="https://nexus.stealth.education/?solo">Cadet Training</a>
         <a href="https://edventures.uk/">Edventures</a>
       </nav>
-      <p>Contact: <a href="mailto:ed@simmersion.education">ed@simmersion.education</a></p>
+      <p>Contact: <a href="mailto:hello@stealth.education">hello@stealth.education</a></p>
       <p>© Stealth Education</p>
       <p class="tm-note">Stealth Education<sup class="tm">™</sup> — trade mark application pending (UK00004495570).</p>
     </footer>

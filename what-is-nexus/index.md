@@ -2,7 +2,7 @@
 
 Nexus trains decision making in a technical world.
 
-Nexus is a facilitated starship simulation in which crews aged 12 and up work together on missions using real maths, physics and cyber skills. The Director hosts the session, either in person in Oxfordshire or online for groups anywhere.
+Nexus is a team game in which crews aged 12 and up work together on starship missions, using computing, networking, cyber-security, science, teamwork and communication. A trained Director leads each session, in person in and around Kidlington, Oxfordshire, or online for groups anywhere.
 
 > Conquer difficulties, not people. Problem-solving is the real battle.
 
@@ -10,7 +10,9 @@ Cadets take part as themselves, working together as the crew of a simulated star
 
 - Try the free practice run: [Cadet Training on the public demo](https://nexus.stealth.education/?solo)
 - Book a pilot session: [Book a Nexus pilot session](https://stealth.education/book-a-pilot/) (£22 per player, or £80 for a crew of four)
-- Email: [ed@simmersion.education](mailto:ed@simmersion.education)
+- See what a session involves: [What a pilot session looks like](https://stealth.education/pilot-session/)
+- Not ready to book? [Register interest](https://stealth.education/book-a-pilot/#register-interest)
+- Email: [hello@stealth.education](mailto:hello@stealth.education)
 
 ## What Nexus is
 
@@ -48,10 +50,10 @@ A Mozimum carrier and Mosquito xautrons.
 
 ## Who it is for
 
-Nexus is for **ages 12 and up**. It is used with home-educating families, schools, SEN groups and clubs, and with adults and teams. A family, teacher, club leader or team can try a session, in person in Oxfordshire or online from anywhere, and see whether it fits before you commit to anything more.
+Nexus is for **ages 12 and up** as a guide. It is used with home-educating families and home-ed groups, SEN settings, schools and clubs, and with adults and teams. A family, teacher, club leader or team can try a session, in person in Oxfordshire or online from anywhere, and see whether it fits before you commit to anything more.
 
 - **Families and home-educators.** A shared mission at home, or with a small home-education group, with a trained Director hosting the session. Cadet Training is the practice run a young person can try first.
-- **Schools, SEN groups and tutors.** A session with a clear shape for a class, a small SEN group, alternative provision or tutoring, with a clear role for each learner. The Director can slow, simplify or pause the mission without taking the controls away.
+- **Schools, SEN settings and tutors.** A session with a clear shape for a class, a small SEN group, alternative provision or tutoring, with a clear role for each learner. The Director can slow, simplify or pause the mission without taking the controls away.
 - **Clubs and youth groups.** A crew working together on a mission. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
 - **Adults and teams.** A structured way for adults and teams to practise judgement, communication, and deciding together when the information is incomplete.
 
@@ -66,6 +68,7 @@ The educational focus is not "can you perform the maths?" so much as "can you us
 - **Systems thinking.** The ship's systems are interconnected. A fault in one place has consequences in another. Crews practise seeing those links and thinking about the whole, not only the part in front of them.
 - **Data analysis and judgement.** Each crew role sees different information. The work is to notice what changed, ask good questions, and decide what to do with imperfect information: the thinking that sits above the calculation.
 - **Troubleshooting and investigation.** Crews look at what they can see, weigh options, try a plan and look again. The habit is to investigate and decide, not only to tick off a check.
+- **Computing, networking and cyber-security.** How systems connect, how data flows between stations, and how to spot and fix faults. Each station sees different information, so the crew learns why sharing the right data matters.
 - **Teamwork and communication.** No one runs the ship alone. Cadets have to share what they notice, listen, and reach a decision as a crew.
 - **Maths and physics where the ship needs them.** Players work with real ideas from maths and physics, including flight practice built on thrust, coast and braking, with physics that behaves as it should.
 - **Confidence from doing the work.** The setting is calm and purposeful, including for SEN learners. Confidence grows from meaningful achievement, and from solving challenging problems together.
@@ -90,7 +93,7 @@ A typical facilitated session is a crew of four (Command, Engineering, Security 
 
 ## How a session runs
 
-The Director hosts every session, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. Email ed@simmersion.education for the practical details.
+Nexus is a team game played in a group, either in person in and around Kidlington, Oxfordshire (the Director travels to your venue) or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. For in-person sessions, the Director can bring about ten of his own laptops, set up and ready. See [what a pilot session looks like](https://stealth.education/pilot-session/). Email hello@stealth.education for the practical details.
 
 The shape is simple and predictable: a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director.
 
@@ -107,13 +110,13 @@ Cadet Training is the solo practice run: a short session to learn the ship and c
 
 A pilot session is £22 per player, or £80 for a crew of four, and lasts about 90 minutes. A typical crew is four players, and with Ed's own laptops a group can be up to about 10. Larger groups and travel are quoted separately. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
 
-Nexus is still in playtesting, so this is a pilot. Book at https://stealth.education/book-a-pilot/ or email ed@simmersion.education. You can try free solo Cadet Training first at https://nexus.stealth.education/?solo.
+Nexus is still in playtesting, so this is a pilot. Book at https://stealth.education/book-a-pilot/ or email hello@stealth.education. You can try free solo Cadet Training first at https://nexus.stealth.education/?solo.
 
 ## About Stealth Education
 
 Stealth Education builds immersive learning worlds: structured places to explore, decide and learn through action, rather than lessons or worksheets. Nexus is the first, and the one you can try now. Others are on the way.
 
-Ed Harnett leads Stealth Education, and is based in Oxfordshire. He has taught music, science and computer science at secondary school, and tutors a diverse range of students. He holds a Masters in Meteorology and a PGCE. He hosts Nexus sessions himself as Director. Clubs and tutoring with [Edventures](https://edventures.uk/) continue alongside this work.
+Ed Harnett leads Stealth Education, and is based in Kidlington, Oxfordshire. He has taught music, science and computer science at secondary school, and tutors a diverse range of students. He holds a Masters in Meteorology and a PGCE. He hosts Nexus sessions himself as Director. Clubs and tutoring with [Edventures](https://edventures.uk/) continue alongside this work.
 
 ## Questions people often ask
 
@@ -127,7 +130,7 @@ It does use a screen, on a PC or laptop. It is also a structured, time-bounded s
 
 ### What age is Nexus for?
 
-Nexus is for ages 12 and up. It is used with home-educating families, schools, SEN groups and clubs, and with adults and teams. A GCSE-level tier for schools is being considered. That is not an offer yet. If you are not sure it fits your group, talk it through before you book.
+Nexus is for ages 12 and up as a guide. It is used with home-educating families and home-ed groups, SEN settings, schools and clubs, and with adults and teams. A GCSE-level tier for schools is being considered. That is not an offer yet. If you are not sure it fits your group, talk it through before you book.
 
 ### Is it suitable for home-educated children?
 
@@ -143,11 +146,11 @@ No. Cadets take part as themselves, in a crew aboard a simulated starship. Peopl
 
 ### What do they actually learn?
 
-Crews practise systems thinking on interconnected ship systems; reading data and using judgement; investigating faults; and teamwork and communication. They also use real ideas from maths and physics where the ship needs them, including flight that uses thrust, coast and braking. The lines we use are: Nexus trains decision making in a technical world. Conquer difficulties, not people. Problem-solving is the real battle.
+Crews practise computing, networking and cyber-security (how systems connect, how data flows between stations, and how to spot and fix faults), science and maths where the ship needs it, and teamwork and communication: sharing information, listening and agreeing priorities. They also practise systems thinking, reading data and using judgement, and investigating faults. The lines we use are: Nexus trains decision making in a technical world. Conquer difficulties, not people. Problem-solving is the real battle.
 
 ### How does a session run? Is it online or in person?
 
-The Director hosts every session, either in person in Oxfordshire or online for groups anywhere. A laptop or desktop with a keyboard is needed. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Email ed@simmersion.education for the practical details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
+Nexus is a team game played in a group, either in person in and around Kidlington, Oxfordshire (the Director travels to your venue) or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet; for in-person sessions the Director can bring about ten laptops. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Email hello@stealth.education for the practical details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
 
 ### What is Cadet Training?
 
@@ -159,11 +162,11 @@ Schools, small SEN groups, alternative provision and tutors can already enquire 
 
 ### How much does it cost, and how do I book?
 
-A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://stealth.education/book-a-pilot/. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email ed@simmersion.education.
+A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://stealth.education/book-a-pilot/. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email hello@stealth.education. Not ready to book yet? [Register interest](https://stealth.education/book-a-pilot/#register-interest) and Ed will let you know about upcoming pilots and new dates. To see how a session runs, read [what a pilot session looks like](https://stealth.education/pilot-session/).
 
 ### Are you based in Oxford or Oxfordshire?
 
-Stealth Education is led by Ed Harnett and is based in Oxfordshire, United Kingdom. The Director hosts every session, either in person in Oxfordshire or online for groups anywhere. Email ed@simmersion.education for the practical details.
+Stealth Education is led by Ed Harnett and is based in Kidlington, Oxfordshire, near Oxford, United Kingdom. The Director leads every session, either in person in and around Kidlington and travelling to venues, or online for groups anywhere. Email hello@stealth.education for the practical details.
 
 ### How is data looked after?
 
@@ -176,9 +179,11 @@ A cyber-security mission, including a ransomware scenario already used in club s
 ## Links
 
 - [Book a Nexus pilot session](https://stealth.education/book-a-pilot/)
+- [Register interest](https://stealth.education/book-a-pilot/#register-interest)
+- [What a pilot session looks like](https://stealth.education/pilot-session/)
 - [Stealth Education homepage](https://stealth.education/)
 - [Nexus](https://stealth.education/nexus/)
 - [Public Nexus demo (Cadet Training)](https://nexus.stealth.education/?solo)
 - [Short promo film](https://stealth.education/promo/)
 - [Edventures](https://edventures.uk/)
-- Email: [ed@simmersion.education](mailto:ed@simmersion.education)
+- Email: [hello@stealth.education](mailto:hello@stealth.education)
