@@ -20,7 +20,7 @@ Nexus is the first learning world from Stealth Education, and the one you can tr
 
 Learning is integral to the game, including technical and scientific challenges. The crew can work with AI as an enabler, but not to replace their thinking.
 
-If you have played tabletop RPGs, you will recognise some of the elements. Nexus is not role-play: it is a simulation.
+If you have played tabletop RPGs, you will recognise some of the elements. In Nexus, however, players focus on problem solving and authentic communication, not behaving as a fantasy character: being yourself in a simulated world, rather than role play.
 
 Nexus is currently in demo and playtesting. You can try the public demo in a browser today. Crew sessions are early pilots, and we agree a date with you.
 
