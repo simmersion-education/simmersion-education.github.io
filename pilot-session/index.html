@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What a pilot session looks like | Stealth Education</title>
+  <meta name="description" content="How a typical 90-minute Nexus pilot session runs: briefing, crew roles, mission and debrief. What the Director brings, what a venue needs, safeguarding, and how to register interest in a January 2027 pilot.">
+  <link rel="canonical" href="https://stealth.education/pilot-session/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="What a pilot session looks like | Stealth Education">
+  <meta property="og:description" content="How a typical 90-minute Nexus pilot session runs: briefing, crew roles, mission and debrief.">
+  <meta property="og:url" content="https://stealth.education/pilot-session/">
+  <meta property="og:image" content="https://stealth.education/images/eng-deck.jpg">
+  <meta property="og:locale" content="en_GB">
+  <style>
+    :root {
+      --ink: #12141a;
+      --muted: #2f3543;
+      --paper: #f6f3ec;
+      --card: #fffdf8;
+      --line: #cfc8b8;
+      --navy: #16325c;
+      --navy-dark: #0c1c36;
+      --accent: #14457a;
+      --radius: 14px;
+      --max: 44rem;
+      --wide: 64rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+      font-size: 1.125rem;
+    }
+
+    a { color: var(--accent); }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, button:focus-visible, .button:focus-visible, summary:focus-visible,
+    input:focus-visible, textarea:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4.5rem;
+      background: #fff;
+      color: var(--ink);
+      padding: .6rem 1rem;
+      z-index: 20;
+    }
+    .skip:focus { top: 1rem; }
+
+    .wrap { width: min(var(--wide), calc(100% - 2.2rem)); margin: 0 auto; }
+    .narrow { width: min(var(--max), 100%); margin: 0 auto; }
+
+    header.site {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 0 0;
+      flex-wrap: wrap;
+    }
+
+    .logo-block {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .3rem;
+      padding: 0;
+      background: none;
+      border: 0;
+      text-decoration: none;
+    }
+    .logo-img {
+      display: block;
+      width: auto;
+      height: 92px;
+    }
+    .logo-tagline {
+      font-size: .82rem;
+      font-style: italic;
+      letter-spacing: .04em;
+      color: var(--muted, #2f3543);
+      white-space: nowrap;
+    }
+    @media (max-width: 760px) {
+      .logo-img { height: 74px; }
+    }
+
+    nav.page {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem 1rem;
+      font-size: 1rem;
+    }
+    nav.page a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    nav.page a:hover,
+    nav.page a[aria-current="page"] { text-decoration: underline; }
+
+    .hero { padding: 2.5rem 0 1.6rem; }
+    .eyebrow {
+      margin: 0 0 .6rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .82rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.85rem, 4.4vw, 2.7rem);
+      line-height: 1.18;
+      letter-spacing: -.02em;
+      color: var(--navy-dark);
+      max-width: 22ch;
+    }
+    .hero .lead, .lead {
+      margin: 0 0 1.15rem;
+      font-size: 1.2rem;
+      color: var(--muted);
+      max-width: 42rem;
+    }
+    .hero .lead strong { color: var(--ink); font-weight: 700; }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem;
+      margin: 1.35rem 0 0;
+    }
+    .button {
+      display: inline-block;
+      padding: .85rem 1.3rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+      border: 2px solid var(--navy);
+      line-height: 1.2;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .button.primary {
+      background: var(--navy);
+      color: #fff;
+    }
+    .button.primary:hover { background: var(--navy-dark); border-color: var(--navy-dark); }
+    .button.secondary {
+      background: transparent;
+      color: var(--navy);
+    }
+    .button.secondary:hover { background: #e7e1d5; }
+    button.button:disabled { opacity: .65; cursor: progress; }
+
+    section {
+      padding: 2.6rem 0;
+      border-top: 1px solid var(--line);
+    }
+    h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.55rem, 3vw, 2rem);
+      line-height: 1.25;
+      color: var(--navy-dark);
+    }
+    h3 {
+      margin: 0 0 .4rem;
+      font-size: 1.15rem;
+      color: var(--navy);
+    }
+    p { margin: 0 0 1rem; }
+    p:last-child, ul:last-child, ol:last-child, .buttons:last-child, figure:last-child { margin-bottom: 0; }
+
+    .shot { margin: 1.4rem 0 0; }
+    .shot img, .shot picture img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: #111;
+    }
+    figcaption {
+      margin: .7rem 0 0;
+      font-size: 1rem;
+      color: var(--muted);
+    }
+
+    .cards, .facts, .prices {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: .95rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .cards li, .step, .facts li, .prices li {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1.15rem 1.15rem 1.2rem;
+    }
+    .cards p, .step p, .facts p, .prices p { color: var(--muted); }
+    .facts strong, .prices strong {
+      display: block;
+      font-size: .82rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: .3rem;
+    }
+    .prices .amount {
+      display: block;
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      letter-spacing: -.02em;
+      margin: 0 0 .4rem;
+    }
+
+    .steps {
+      display: grid;
+      gap: .85rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: step;
+    }
+    .step {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: .9rem 1rem;
+      align-items: start;
+    }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.1rem;
+      height: 2.1rem;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.05rem;
+      line-height: 1;
+    }
+    .step h3 { margin-top: .15rem; }
+
+    .callout {
+      margin: 1.2rem 0;
+      padding: 1.1rem 1.2rem;
+      background: var(--navy-dark);
+      color: #fff;
+      border-radius: var(--radius);
+    }
+    .callout p { margin: 0; font-size: 1.2rem; font-weight: 700; line-height: 1.4; }
+
+    .contact-box, .booking-form, .safeguard {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.35rem;
+    }
+    .contact-box a.email, .safeguard a.email {
+      font-weight: 800;
+      font-size: 1.25rem;
+      word-break: break-word;
+    }
+    .safeguard { border-left: 5px solid var(--navy); }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.05rem 1.15rem;
+    }
+    .form-grid .full { grid-column: 1 / -1; }
+    .field label, .booking-form legend {
+      display: block;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--navy-dark);
+      padding: 0;
+    }
+    .optional { font-weight: 600; color: var(--muted); }
+    .req { color: var(--navy); }
+    .hint {
+      margin: .35rem 0 0;
+      font-size: .98rem;
+      color: var(--muted);
+    }
+    .booking-form > .hint { margin: 0 0 1rem; }
+    input[type="text"], input[type="email"], input[type="number"], textarea {
+      display: block;
+      width: 100%;
+      margin-top: .35rem;
+      padding: .7rem .8rem;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid #b7b0a0;
+      border-radius: 10px;
+    }
+    textarea { min-height: 8rem; resize: vertical; }
+    select {
+      display: block;
+      width: 100%;
+      margin-top: .35rem;
+      padding: .7rem .8rem;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid #b7b0a0;
+      border-radius: 10px;
+    }
+    #interest-what { min-height: 6rem; }
+    fieldset {
+      border: 0;
+      margin: 0;
+      padding: 0;
+      min-width: 0;
+    }
+    .radios {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem 1.25rem;
+      margin-top: .45rem;
+    }
+    .radios label {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .radios input, .consent input {
+      width: 1.2rem;
+      height: 1.2rem;
+      margin: 0;
+      accent-color: var(--navy);
+      flex: none;
+    }
+    .consent {
+      display: flex;
+      gap: .75rem;
+      align-items: flex-start;
+    }
+    .consent input { margin-top: .35rem; }
+    .consent label { font-weight: 700; color: var(--ink); }
+    .hp {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .form-status.ok, .form-status.error {
+      margin: 0 0 1rem;
+      padding: 1rem 1.15rem;
+      border-radius: var(--radius);
+      font-weight: 700;
+    }
+    .form-status.ok {
+      background: #e7f2ea;
+      color: #14301c;
+      border: 1px solid #8fbf9a;
+    }
+    .form-status.error {
+      background: #f8ebe3;
+      color: #3d2418;
+      border: 1px solid #e0b49a;
+    }
+    .form-status a { color: inherit; }
+    .privacy {
+      margin-top: 1rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.7rem 0 2.6rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    footer p { margin: 0 0 .45rem; }
+    footer nav { margin-bottom: .85rem; display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+
+    @media (max-width: 640px) {
+      body { font-size: 1.125rem; }
+      .hero { padding-top: 1.7rem; }
+      h1 { max-width: none; }
+      .buttons .button { flex: 1 1 100%; text-align: center; }
+      header.site { padding-top: .95rem; }
+      .step { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-grid .full { grid-column: auto; }
+    }
+      sup.tm{font-size:.62em;line-height:0;letter-spacing:0;vertical-align:super;font-weight:600}footer .tm-note{font-size:.88em}
+  
+    .timeline { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: .85rem; }
+    .timeline li {
+      display: grid; grid-template-columns: 8.5rem 1fr; gap: .4rem 1.1rem; align-items: start;
+      background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.15rem 1.15rem;
+    }
+    .timeline .when { font-weight: 800; color: var(--navy); font-size: .95rem; letter-spacing: .04em; padding-top: .2rem; }
+    .timeline h3 { margin: 0 0 .35rem; }
+    .timeline p { margin: 0; color: var(--muted); }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: .95rem; margin-top: 1.2rem; }
+    .two > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.15rem 1.2rem; }
+    .two ul, .plain-list { margin: .3rem 0 0; padding-left: 1.2rem; color: var(--muted); }
+    .two li, .plain-list li { margin: 0 0 .4rem; }
+    .note { font-size: 1rem; color: var(--muted); }
+    @media (max-width: 640px) {
+      .timeline li { grid-template-columns: 1fr; }
+      .two { grid-template-columns: 1fr; }
+    }
+  </style>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/images/brand/stealth-education-favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/images/brand/apple-touch-icon-180x180.png">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site">
+      <a class="logo-block" href="/" aria-label="Stealth Education home"><img class="logo-img" src="/images/brand/stealth-education-lockup-light.png" width="600" height="385" alt="Stealth Education"><span class="logo-tagline">Learning in disguise.</span></a>
+      <nav class="page" aria-label="Site">
+        <a href="/">Home</a>
+        <a href="/what-is-nexus/">What is Nexus?</a>
+        <a href="/nexus/">Nexus</a>
+        <a href="/book-a-pilot/">Book a pilot</a>
+        <a href="/basketbrain/">BasketBrain</a>
+        <a href="/envoy/">Envoy</a>
+        <a href="/worlds/">All worlds</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title" style="border-top:0; padding-top:2.2rem;">
+        <div class="narrow">
+          <p class="eyebrow">Stealth Education<sup class="tm">™</sup> · January 2027 pilots</p>
+          <h1 id="hero-title">What a pilot session looks like</h1>
+          <p class="lead"><strong>A crew of young people, a starship with problems to solve, and a real Director in the room or on the call.</strong> Here is how a typical Nexus pilot runs, what we bring, what a venue needs, and how to register interest in a January session.</p>
+          <div class="buttons">
+            <a class="button primary" href="/book-a-pilot/#register-interest">Register interest</a>
+            <a class="button secondary" href="/book-a-pilot/">Book a pilot</a>
+            <a class="button secondary" href="https://nexus.stealth.education/?solo">Try free Cadet Training</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="glance" aria-labelledby="glance-title">
+        <div class="narrow">
+          <h2 id="glance-title">The session at a glance</h2>
+          <p>Nexus is a structured, immersive team game. Players crew a starship together under Captain Lydia Solaris, and problem-solving is the real battle. It suits home-educated young people, school clubs, SEN groups and clubs, ages 12+ as a guide (younger by arrangement).</p>
+        </div>
+        <ul class="facts">
+          <li>
+            <strong>About 90 minutes</strong>
+            <p>Briefing, crew roles, a live mission and a debrief.</p>
+          </li>
+          <li>
+            <strong>A crew of 4–6</strong>
+            <p>Each player takes a station. Larger groups can pair up or split across ships, up to about 10 with Ed’s own laptops.</p>
+          </li>
+          <li>
+            <strong>Laptop or desktop</strong>
+            <p>Each player needs a keyboard. Phones and tablets will not do. Chrome or Edge is best. A headset helps online.</p>
+          </li>
+          <li>
+            <strong>Online or in person</strong>
+            <p>Online on a hosted video call, or in person in and around Kidlington, Oxfordshire. Ed can bring about ten laptops to a venue.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="timeline" aria-labelledby="timeline-title">
+        <div class="narrow">
+          <h2 id="timeline-title">A typical 90-minute session</h2>
+          <p>Ed Harnett hosts each session as Director. He sets the scene, keeps the mission moving and can slow things down or pause, without taking the controls away from the crew. Cadets take part as themselves. It is a simulation, not a role-playing game.</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span class="when">First 10 min</span>
+            <div>
+              <h3>Briefing</h3>
+              <p>Welcome aboard. The Director sets the scene: where the ship is, what the crew has been asked to do, and how to use their station. Everyone logs in on a laptop or desktop and finds their feet.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Straight after</span>
+            <div>
+              <h3>Crew roles</h3>
+              <p>Each player takes a station: Command, Engineering, Security or Operations. Each station sees different information, so the crew has to share what it knows. Nobody can run the ship alone. In bigger groups, players pair up on a station.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">About 60 min</span>
+            <div>
+              <h3>Mission</h3>
+              <p>Several problems arrive at once, such as heat building up in Engineering or a fault in the ship’s systems. Stations send data to each other, Command decides what comes first, and the crew talks, listens and thinks together. If something goes wrong, the mission carries on: a setback changes what happens next rather than ending the session, so there is always a way forward to work out.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Last 15 min</span>
+            <div>
+              <h3>Debrief</h3>
+              <p>The Director and the crew look back together: what worked, what was tricky, how the crew communicated, and which station they would like to try next time.</p>
+            </div>
+          </li>
+        </ol>
+        <figure class="shot">
+          <picture>
+            <source type="image/webp" srcset="/images/eng-deck.webp">
+            <img src="/images/eng-deck.jpg" width="1280" height="720" alt="The Engineering deck on Nexus, seen from above, with a glowing circular reactor at the centre and conduits running out to the surrounding machinery." loading="lazy" decoding="async">
+          </picture>
+          <figcaption>The Engineering deck, built around the ship’s reactor, one of the places a session can unfold.</figcaption>
+        </figure>
+      </section>
+
+      <section id="learn" aria-labelledby="learn-title">
+        <div class="narrow">
+          <h2 id="learn-title">What players practise</h2>
+          <ul class="plain-list">
+            <li>Teamwork and communication: sharing information, listening and agreeing priorities.</li>
+            <li>Computing, networking and cyber-security: how systems connect, how data flows between stations, and how to spot and fix faults.</li>
+            <li>Science, and maths where the ship needs it, such as balancing resources.</li>
+            <li>Decision-making under pressure, and bouncing back when a plan goes wrong.</li>
+          </ul>
+          <p class="note" style="margin-top:1rem;">The learning is in disguise: players come for the adventure, and the skills come with it.</p>
+        </div>
+      </section>
+
+      <section id="bring" aria-labelledby="bring-title">
+        <div class="narrow">
+          <h2 id="bring-title">What we bring, and what the venue needs</h2>
+        </div>
+        <div class="two">
+          <div>
+            <h3>What the Director brings</h3>
+            <ul>
+              <li>Ed as Director, to host the session from start to finish.</li>
+              <li>For in-person sessions, about ten of Ed’s own laptops, set up and ready, so players don’t need to bring their own.</li>
+              <li>The session plan, briefing and debrief questions.</li>
+              <li>Online: a hosted video call, with joining details sent beforehand.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>What the venue needs</h3>
+            <ul>
+              <li>A room with tables and chairs for the crew, and power sockets for the laptops.</li>
+              <li>A reliable internet connection (Wi-Fi is fine).</li>
+              <li>Space to set up about 20–30 minutes before the start, and time to pack away afterwards.</li>
+              <li>A familiar adult from the group, school or club in the room, as agreed beforehand.</li>
+              <li>Online: each player needs their own laptop or desktop with a keyboard, and a quiet spot. A headset helps.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="safeguarding" aria-labelledby="safe-title">
+        <div class="narrow">
+          <h2 id="safe-title">Safeguarding</h2>
+          <div class="safeguard">
+            <p>Safeguarding and practical details are agreed with the parent, group, school or club before any booking. For sessions at a school or organisation, the session follows that organisation’s own safeguarding rules, and a member of their staff stays responsible for the young people.</p>
+            <p>Online, players use first names only, and there is no recording without permission. Parents and organisers are welcome to watch.</p>
+            <p>If you have a question about fit, access or safety, ask first. An email is enough, and it does not confirm a booking.</p>
+            <p><a class="email" href="mailto:ed@edventures.uk?subject=Nexus%20pilot%20enquiry">ed@edventures.uk</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="price" aria-labelledby="price-title">
+        <div class="narrow">
+          <h2 id="price-title">Price</h2>
+          <p>The pilot price is <strong>£22 per player</strong>, or <strong>£80 for a crew of four</strong>. For a larger group, or if travel is needed, ask for a quote.</p>
+          <p>You can <a href="/book-a-pilot/#price">pay by card on the Book a pilot page</a>, or send a booking request and pay by invoice or bank transfer once a date is agreed.</p>
+        </div>
+      </section>
+
+      <section id="interest" aria-labelledby="interest-title">
+        <div class="narrow">
+          <h2 id="interest-title">Register interest in a January pilot</h2>
+          <div class="callout">
+            <p>Planning a January session for your family, home-ed group, school, SEN setting or club? Leave your details and Ed will be in touch.</p>
+          </div>
+          <div class="buttons">
+            <a class="button primary" href="/book-a-pilot/#register-interest">Register interest</a>
+            <a class="button secondary" href="/book-a-pilot/#book">Send a booking request</a>
+          </div>
+          <p class="note" style="margin-top:1rem;">Registering interest does not commit you to anything.</p>
+        </div>
+      </section>
+    </main>
+
+    </main>
+
+    <footer>
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/nexus/">Nexus</a>
+        <a href="/what-is-nexus/">What is Nexus?</a>
+        <a href="/pilot-session/">What a pilot session looks like</a>
+        <a href="/basketbrain/">BasketBrain</a>
+        <a href="/worlds/">All worlds</a>
+        <a href="https://nexus.stealth.education/?solo">Cadet Training</a>
+        <a href="/promo/">Promo film</a>
+        <a href="https://edventures.uk/">Edventures</a>
+      </nav>
+      <p>Contact: <a href="mailto:ed@edventures.uk">ed@edventures.uk</a></p>
+      <p>© Stealth Education</p>
+      <p class="tm-note">Stealth Education<sup class="tm">™</sup> — trade mark application pending (UK00004495570).</p>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var form = document.getElementById('booking-form');
+      var status = document.getElementById('form-status');
+      var submitBtn = document.getElementById('submit-booking');
+      var endpoint = 'https://nexus.stealth.education/api/pilot-bookings';
+
+      function field(name) {
+        var value = new FormData(form).get(name);
+        return value == null ? '' : String(value).trim();
+      }
+
+      function payload() {
+        return {
+          parentName: field('parentName'),
+          email: field('email'),
+          childFirstName: field('childFirstName'),
+          childAge: field('childAge'),
+          groupSize: parseInt(field('groupSize'), 10),
+          format: field('format'),
+          location: field('location'),
+          preferredDates: field('preferredDates'),
+          message: field('message'),
+          consent: form.elements.consent.checked === true,
+          website: field('website')
+        };
+      }
+
+      function mailtoHref(data) {
+        var lines = [
+          'Nexus pilot session booking',
+          '',
+          'Parent or organiser: ' + data.parentName,
+          'Email: ' + data.email,
+          'Child’s first name or group: ' + data.childFirstName,
+          'Age(s): ' + data.childAge,
+          'Group size: ' + data.groupSize,
+          'Format: ' + data.format,
+          'Town: ' + data.location,
+          'Preferred dates: ' + data.preferredDates,
+          'Message: ' + data.message
+        ];
+        return 'mailto:ed@edventures.uk?subject=' +
+          encodeURIComponent('Nexus session booking') +
+          '&body=' + encodeURIComponent(lines.join('\n'));
+      }
+
+      function showSuccess() {
+        status.className = 'form-status ok';
+        status.setAttribute('role', 'status');
+        status.textContent = 'Thanks - Ed will be in touch by email.';
+        form.hidden = true;
+        status.focus();
+      }
+
+      function showFallback(data) {
+        var link = document.createElement('a');
+        link.href = mailtoHref(data);
+        link.textContent = 'ed@edventures.uk';
+        status.className = 'form-status error';
+        status.setAttribute('role', 'alert');
+        status.replaceChildren(document.createTextNode('Email '), link, document.createTextNode(' instead.'));
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send booking request';
+        form.setAttribute('aria-busy', 'false');
+        status.focus();
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        var data = payload();
+        if (!Number.isFinite(data.groupSize) || data.groupSize < 1) {
+          form.reportValidity();
+          return;
+        }
+        if (data.website) {
+          showSuccess();
+          return;
+        }
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+        form.setAttribute('aria-busy', 'true');
+        status.className = 'form-status';
+        status.textContent = '';
+
+        var controller = new AbortController();
+        var timer = window.setTimeout(function () { controller.abort(); }, 20000);
+
+        fetch(endpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(data),
+          mode: 'cors',
+          credentials: 'omit',
+          signal: controller.signal
+        }).then(function (response) {
+          if (!response.ok) throw new Error('Request failed');
+          showSuccess();
+        }).catch(function () {
+          showFallback(data);
+        }).finally(function () {
+          window.clearTimeout(timer);
+        });
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var form = document.getElementById('interest-form');
+      if (!form) return;
+      var status = document.getElementById('interest-status');
+      var submitBtn = document.getElementById('submit-interest');
+      var endpoint = '/api/interest';
+
+      function field(name) {
+        var value = new FormData(form).get(name);
+        return value == null ? '' : String(value).trim();
+      }
+
+      function showError(message) {
+        var link = document.createElement('a');
+        link.href = 'mailto:hello@stealth.education?subject=' + encodeURIComponent('Register interest in Nexus');
+        link.textContent = 'hello@stealth.education';
+        status.className = 'form-status error';
+        status.setAttribute('role', 'alert');
+        status.replaceChildren(document.createTextNode(message + ' You can also email '), link, document.createTextNode('.'));
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Register interest';
+        form.setAttribute('aria-busy', 'false');
+        status.focus();
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        var data = {
+          name: field('name'),
+          email: field('email'),
+          role: field('role'),
+          organisation: field('organisation'),
+          interest: field('interest'),
+          consent: form.elements.consent.checked === true,
+          website: field('website'),
+          source_page: location.pathname
+        };
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+        form.setAttribute('aria-busy', 'true');
+        status.className = 'form-status';
+        status.textContent = '';
+
+        var controller = new AbortController();
+        var timer = window.setTimeout(function () { controller.abort(); }, 20000);
+
+        fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data),
+          credentials: 'omit',
+          signal: controller.signal
+        }).then(function (response) {
+          return response.json().catch(function () { return {}; }).then(function (body) {
+            if (response.ok && body && body.ok) {
+              status.className = 'form-status ok';
+              status.setAttribute('role', 'status');
+              status.textContent = 'Thank you for registering your interest. Ed will be in touch by email about Nexus and upcoming pilots.';
+              form.hidden = true;
+              status.focus();
+              return;
+            }
+            if (response.status === 429) {
+              showError('Too many submissions from your connection just now. Please try again later.');
+              return;
+            }
+            if (response.status === 400 && body && body.errors) {
+              var first = Object.keys(body.errors).map(function (k) { return body.errors[k]; })[0];
+              showError(first || 'Please check the form and try again.');
+              return;
+            }
+            showError('Sorry, something went wrong and your details were not saved.');
+          });
+        }).catch(function () {
+          showError('Sorry, something went wrong and your details were not saved.');
+        }).finally(function () {
+          window.clearTimeout(timer);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
