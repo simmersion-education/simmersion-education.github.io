@@ -10,7 +10,7 @@ Cadets take part as themselves, working together as the crew of a simulated star
 
 - Try the free practice run: [Cadet Training on the public demo](https://nexus.stealth.education/?solo)
 - Book a pilot session: [Book a Nexus pilot session](https://stealth.education/book-a-pilot/) (£22 per player, or £80 for a crew of four)
-- See what a session involves: [What a pilot session looks like](https://stealth.education/pilot-session/)
+- See what a session involves: [how a pilot session runs](https://stealth.education/book-a-pilot/#session), on the booking page
 - Not ready to book? [Register interest](https://stealth.education/book-a-pilot/#register-interest)
 - Email: [hello@stealth.education](mailto:hello@stealth.education)
 
@@ -93,7 +93,7 @@ A typical facilitated session is a crew of four (Command, Engineering, Security 
 
 ## How a session runs
 
-Nexus is a team game played in a group, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. For in-person sessions, the Director can bring about ten of his own laptops, set up and ready. See [what a pilot session looks like](https://stealth.education/pilot-session/). Email hello@stealth.education for the practical details.
+Nexus is a team game played in a group, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. For in-person sessions, the Director can bring about ten of his own laptops, set up and ready. For the full timeline, what the Director brings and what a venue needs, see [Book a pilot](https://stealth.education/book-a-pilot/#session). Email hello@stealth.education for the practical details.
 
 The shape is simple and predictable: a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director.
 
@@ -105,6 +105,8 @@ The shape is simple and predictable: a brief, a problem to work through, and a s
 ### Cadet Training, the practice run
 
 Cadet Training is the solo practice run: a short session to learn the ship and consoles before joining a crew. It is a taster, not the main experience. The facilitated crew mission is the real session. The public demo is free to try in a browser at https://nexus.stealth.education/?solo.
+
+Earlier prototypes, kept for reference: [GeoEngineering Forecast Room (solo)](https://stealth.education/nexus/geoeng/solo/forecast/) and [Observation Deck (prototype)](https://stealth.education/nexus/geoeng/solo/forecast/forecast.html).
 
 ## Price, times and place
 
@@ -162,7 +164,7 @@ Schools, small SEN groups, alternative provision and tutors can already enquire 
 
 ### How much does it cost, and how do I book?
 
-A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://stealth.education/book-a-pilot/. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email hello@stealth.education. Not ready to book yet? [Register interest](https://stealth.education/book-a-pilot/#register-interest) and Ed will let you know about upcoming pilots and new dates. To see how a session runs, read [what a pilot session looks like](https://stealth.education/pilot-session/).
+A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://stealth.education/book-a-pilot/. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email hello@stealth.education. Not ready to book yet? [Register interest](https://stealth.education/book-a-pilot/#register-interest) and Ed will let you know about upcoming pilots and new dates. To see how a session runs, read [what a pilot session looks like](https://stealth.education/book-a-pilot/#session) on the booking page.
 
 ### Are you based in Oxford or Oxfordshire?
 
@@ -180,9 +182,7 @@ A cyber-security mission, including a ransomware scenario already used in club s
 
 - [Book a Nexus pilot session](https://stealth.education/book-a-pilot/)
 - [Register interest](https://stealth.education/book-a-pilot/#register-interest)
-- [What a pilot session looks like](https://stealth.education/pilot-session/)
 - [Stealth Education homepage](https://stealth.education/)
-- [Nexus](https://stealth.education/nexus/)
 - [Public Nexus demo (Cadet Training)](https://nexus.stealth.education/?solo)
 - [Short promo film](https://stealth.education/promo/)
 - [Edventures](https://edventures.uk/)

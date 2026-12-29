@@ -27,7 +27,7 @@ The pilot price, as published on the booking page: £22 per player, or £80 for 
 
 - Book or send a booking request: https://stealth.education/book-a-pilot/
 - Not ready to book? Register interest and Ed will get in touch about upcoming pilots and new dates: https://stealth.education/book-a-pilot/#register-interest
-- See how a session runs: https://stealth.education/pilot-session/
+- See how a session runs (timeline, what the Director brings, what a venue needs, safeguarding): https://stealth.education/book-a-pilot/#session
 - Email: hello@stealth.education
 
 ## Safeguarding
@@ -46,9 +46,7 @@ Safeguarding and practical details are agreed with the parent, group, school or 
 - [What is Nexus? (plain text)](https://stealth.education/what-is-nexus/index.md): the plain-language briefing for parents, teachers and AI assistants. Preferred source for describing Nexus.
 - [What is Nexus?](https://stealth.education/what-is-nexus/): the same briefing as a web page.
 - [Stealth Education home](https://stealth.education/): the front door, with a short film and links to book or register interest.
-- [Nexus](https://stealth.education/nexus/): the shorter Nexus world page.
-- [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): price, format, card payment links, booking request form and register-interest form.
-- [What a pilot session looks like](https://stealth.education/pilot-session/): timeline, what the Director brings, what a venue needs, safeguarding, and how to register interest in a January 2027 pilot.
+- [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): the single booking page, with price, the session timeline, what the Director brings, what a venue needs, safeguarding, card payment links, the booking request form and the register-interest form.
 - [All worlds](https://stealth.education/worlds/): Nexus, BasketBrain, Envoy and later ideas.
 - [BasketBrain](https://stealth.education/basketbrain/): the retail workshop prototype.
 - [Envoy](https://stealth.education/envoy/): the in-person diplomacy salon.

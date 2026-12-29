@@ -418,6 +418,22 @@
       .form-grid .full { grid-column: auto; }
     }
       sup.tm{font-size:.62em;line-height:0;letter-spacing:0;vertical-align:super;font-weight:600}footer .tm-note{font-size:.88em}
+    .timeline { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: .85rem; }
+    .timeline li {
+      display: grid; grid-template-columns: 8.5rem 1fr; gap: .4rem 1.1rem; align-items: start;
+      background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.15rem 1.15rem;
+    }
+    .timeline .when { font-weight: 800; color: var(--navy); font-size: .95rem; letter-spacing: .04em; padding-top: .2rem; }
+    .timeline h3 { margin: 0 0 .35rem; }
+    .timeline p { margin: 0; color: var(--muted); }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: .95rem; margin-top: 1.2rem; }
+    .two > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.15rem 1.2rem; }
+    .two ul { margin: .3rem 0 0; padding-left: 1.2rem; color: var(--muted); }
+    .two li { margin: 0 0 .4rem; }
+    @media (max-width: 640px) {
+      .timeline li { grid-template-columns: 1fr; }
+      .two { grid-template-columns: 1fr; }
+    }
   </style>
   <script type="application/ld+json">
 {
@@ -494,10 +510,10 @@
     },
     {
       "@type": "Course",
-      "@id": "https://stealth.education/pilot-session/#nexus-pilot",
+      "@id": "https://stealth.education/book-a-pilot/#nexus-pilot",
       "name": "Nexus pilot session",
       "description": "A Director-led Nexus crew session of about 90 minutes for ages 12 and up, as a team game in a group: briefing, crew roles, a live mission and a debrief. In person in Oxford, or at your venue anywhere in Oxfordshire (travel and providing laptops may add a small cost), or online. Each player needs a laptop or desktop, not a phone. For home-ed groups, SEN settings, schools and clubs.",
-      "url": "https://stealth.education/pilot-session/",
+      "url": "https://stealth.education/book-a-pilot/",
       "provider": {
         "@id": "https://stealth.education/#organization"
       },
@@ -555,7 +571,6 @@
       <nav class="page" aria-label="Site">
         <a href="/">Home</a>
         <a href="/what-is-nexus/">What is Nexus?</a>
-        <a href="/nexus/">Nexus</a>
         <a href="/book-a-pilot/" aria-current="page">Book a pilot</a>
         <a href="/basketbrain/">BasketBrain</a>
         <a href="/envoy/">Envoy</a>
@@ -590,7 +605,7 @@
           </li>
           <li>
             <strong>A crew of 4–6</strong>
-            <p>Each player takes a station. Nobody runs the ship alone. Younger players by arrangement.</p>
+            <p>Each player takes a station. Nobody runs the ship alone. Larger groups can pair up or split across ships, up to about 10 with Ed’s own laptops. Younger players by arrangement.</p>
           </li>
           <li>
             <strong>Laptop or desktop</strong>
@@ -606,29 +621,38 @@
       <section id="session" aria-labelledby="session-title">
         <div class="narrow">
           <h2 id="session-title">How a session runs</h2>
-          <p>Ed Harnett hosts each session as Director, in the room or on the call. Cadets take part as themselves. It is a simulation, not a role-playing game.</p>
+          <p>Ed Harnett hosts each session as Director. He sets the scene, keeps the mission moving and can slow things down or pause, without taking the controls away from the crew. Cadets take part as themselves. It is a simulation, not a role-playing game.</p>
         </div>
-        <ol class="steps">
-          <li class="step">
+        <ol class="timeline">
+          <li>
+            <span class="when">First 10 min</span>
             <div>
               <h3>Briefing</h3>
-              <p>About 10 minutes. The Director sets the scene and the crew takes stations.</p>
+              <p>Welcome aboard. The Director sets the scene: where the ship is, what the crew has been asked to do, and how to use their station. Everyone logs in on a laptop or desktop and finds their feet.</p>
             </div>
           </li>
-          <li class="step">
+          <li>
+            <span class="when">Straight after</span>
             <div>
-              <h3>Live mission</h3>
-              <p>About 60 minutes. The crew talks, listens and thinks together to solve the problem.</p>
+              <h3>Crew roles</h3>
+              <p>Each player takes a station: Command, Engineering, Security or Operations. Each station sees different information, so the crew has to share what it knows. Nobody can run the ship alone. In bigger groups, players pair up on a station.</p>
             </div>
           </li>
-          <li class="step">
+          <li>
+            <span class="when">About 60 min</span>
+            <div>
+              <h3>Mission</h3>
+              <p>Several problems arrive at once, such as heat building up in Engineering or a fault in the ship’s systems. Stations send data to each other, Command decides what comes first, and the crew talks, listens and thinks together. If something goes wrong, the mission carries on: a setback changes what happens next rather than ending the session, so there is always a way forward to work out.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Last 15 min</span>
             <div>
               <h3>Debrief</h3>
-              <p>About 15 minutes. The Director and the crew look back at what happened and what they would do next time.</p>
+              <p>The Director and the crew look back together: what worked, what was tricky, how the crew communicated, and which station they would like to try next time.</p>
             </div>
           </li>
         </ol>
-        <p style="margin-top:1.2rem;">Want more detail? See <a href="/pilot-session/">what a pilot session looks like</a>: the full timeline, what the Director brings, what a venue needs, and safeguarding.</p>
         <figure class="shot">
           <picture>
             <source type="image/webp" srcset="/images/eng-deck.webp">
@@ -636,6 +660,33 @@
           </picture>
           <figcaption>The Engineering deck, built around the ship’s reactor, one of the places a session can unfold.</figcaption>
         </figure>
+      </section>
+
+      <section id="bring" aria-labelledby="bring-title">
+        <div class="narrow">
+          <h2 id="bring-title">What we bring, and what the venue needs</h2>
+        </div>
+        <div class="two">
+          <div>
+            <h3>What the Director brings</h3>
+            <ul>
+              <li>Ed as Director, to host the session from start to finish.</li>
+              <li>For in-person sessions, about ten of Ed’s own laptops, set up and ready, so players don’t need to bring their own.</li>
+              <li>The session plan, briefing and debrief questions.</li>
+              <li>Online: a hosted video call, with joining details sent beforehand.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>What the venue needs</h3>
+            <ul>
+              <li>A room with tables and chairs for the crew, and power sockets for the laptops.</li>
+              <li>A reliable internet connection (Wi-Fi is fine).</li>
+              <li>Space to set up about 20–30 minutes before the start, and time to pack away afterwards.</li>
+              <li>A familiar adult from the group, school or club in the room, as agreed beforehand.</li>
+              <li>Online: each player needs their own laptop or desktop with a keyboard, and a quiet spot. A headset helps.</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <section id="price" aria-labelledby="price-title">
@@ -674,8 +725,9 @@
         <div class="narrow">
           <h2 id="safe-title">Safeguarding and practical details</h2>
           <div class="safeguard">
-            <p>Safeguarding and practical details are agreed before any booking. Online, players use first names only. There is no recording without permission.</p>
-            <p>If you want to talk it through first, email Ed. An enquiry does not confirm a booking.</p>
+            <p>Safeguarding and practical details are agreed with the parent, group, school or club before any booking. For sessions at a school or organisation, the session follows that organisation’s own safeguarding rules, and a member of their staff stays responsible for the young people.</p>
+            <p>Online, players use first names only, and there is no recording without permission. Parents and organisers are welcome to watch.</p>
+            <p>If you have a question about fit, access or safety, ask first. An email is enough, and it does not confirm a booking.</p>
             <p><a class="email" href="mailto:ed@edventures.uk?subject=Nexus%20session%20enquiry">ed@edventures.uk</a></p>
           </div>
         </div>
@@ -763,7 +815,7 @@
       <section id="register-interest" aria-labelledby="interest-title">
         <div class="narrow">
           <h2 id="interest-title">Register interest</h2>
-          <p>Not ready to book yet? Leave your details and Ed will let you know about upcoming Nexus pilots, new dates and news for parents, home-ed groups, schools, SEN settings and clubs.</p>
+          <p>Not ready to book yet? Leave your details and Ed will let you know about upcoming Nexus pilots, including January sessions, new dates and news for parents, home-ed groups, schools, SEN settings and clubs. Registering interest does not commit you to anything.</p>
           <div id="interest-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
           <noscript>
             <p class="form-status error">This form needs JavaScript. Please email <a href="mailto:hello@stealth.education?subject=Register%20interest%20in%20Nexus">hello@stealth.education</a> instead.</p>
@@ -820,9 +872,7 @@
     <footer>
       <nav aria-label="Footer">
         <a href="/">Home</a>
-        <a href="/nexus/">Nexus</a>
         <a href="/what-is-nexus/">What is Nexus?</a>
-        <a href="/pilot-session/">What a pilot session looks like</a>
         <a href="/basketbrain/">BasketBrain</a>
         <a href="/worlds/">All worlds</a>
         <a href="https://nexus.stealth.education/?solo">Cadet Training</a>
