@@ -133,3 +133,5 @@ footer p{margin:0 0 .45rem}footer nav{margin-bottom:.85rem;display:flex;flex-wra
 .t-frontdoor{--bg:#fbf3f1;--surface:#fff;--ink:#2a1614;--muted:#5a3f3c;--line:#e4cfc9;--accent:#a33b38;--accent-ink:#fff;--head:#6d2422;--chip-bg:#f3ddd9;--chip-ink:#6d2422}
 .t-frontdoor header.site{border-bottom:5px solid #a33b38}
 .t-testament .hero-art img{max-height:36rem;width:auto;max-width:100%;margin:0 auto;object-fit:contain;background:#2a1a12}
+/* Trade mark notice */
+sup.tm{font-size:.62em;line-height:0;letter-spacing:0;vertical-align:super;font-weight:600}footer .tm-note{font-size:.88em}
