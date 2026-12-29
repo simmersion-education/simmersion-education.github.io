@@ -728,7 +728,7 @@
             <p>Safeguarding and practical details are agreed with the parent, group, school or club before any booking. For sessions at a school or organisation, the session follows that organisation’s own safeguarding rules, and a member of their staff stays responsible for the young people.</p>
             <p>Online, players use first names only, and there is no recording without permission. Parents and organisers are welcome to watch.</p>
             <p>If you have a question about fit, access or safety, ask first. An email is enough, and it does not confirm a booking.</p>
-            <p><a class="email" href="mailto:ed@edventures.uk?subject=Nexus%20session%20enquiry">ed@edventures.uk</a></p>
+            <p><a class="email" href="mailto:hello@stealth.education?subject=Nexus%20session%20enquiry">hello@stealth.education</a></p>
           </div>
         </div>
       </section>
@@ -745,10 +745,10 @@
       <section id="book" aria-labelledby="book-title">
         <div class="narrow">
           <h2 id="book-title">Send a booking request</h2>
-          <p>Tell Ed a little about your group. He will reply by email to agree a date. Nothing is paid through this form. You can also email <a href="mailto:ed@edventures.uk?subject=Nexus%20session%20enquiry">ed@edventures.uk</a>.</p>
+          <p>Tell Ed a little about your group. He will reply by email to agree a date. Nothing is paid through this form. You can also email <a href="mailto:hello@stealth.education?subject=Nexus%20session%20enquiry">hello@stealth.education</a>.</p>
           <div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
           <noscript>
-            <p class="form-status error">Email <a href="mailto:ed@edventures.uk?subject=Nexus%20session%20booking">ed@edventures.uk</a> instead.</p>
+            <p class="form-status error">Email <a href="mailto:hello@stealth.education?subject=Nexus%20session%20booking">hello@stealth.education</a> instead.</p>
           </noscript>
           <form id="booking-form" class="booking-form" novalidate>
             <p class="hint" id="form-hint">Required fields are marked with an asterisk.</p>
@@ -879,7 +879,7 @@
         <a href="/promo/">Promo film</a>
         <a href="https://edventures.uk/">Edventures</a>
       </nav>
-      <p>Contact: <a href="mailto:ed@edventures.uk">ed@edventures.uk</a></p>
+      <p>Contact: <a href="mailto:hello@stealth.education">hello@stealth.education</a></p>
       <p>© Stealth Education</p>
       <p class="tm-note">Stealth Education<sup class="tm">™</sup> — trade mark application pending (UK00004495570).</p>
     </footer>
@@ -926,7 +926,7 @@
           'Preferred dates: ' + data.preferredDates,
           'Message: ' + data.message
         ];
-        return 'mailto:ed@edventures.uk?subject=' +
+        return 'mailto:hello@stealth.education?subject=' +
           encodeURIComponent('Nexus session booking') +
           '&body=' + encodeURIComponent(lines.join('\n'));
       }
@@ -942,7 +942,7 @@
       function showFallback(data) {
         var link = document.createElement('a');
         link.href = mailtoHref(data);
-        link.textContent = 'ed@edventures.uk';
+        link.textContent = 'hello@stealth.education';
         status.className = 'form-status error';
         status.setAttribute('role', 'alert');
         status.replaceChildren(document.createTextNode('Email '), link, document.createTextNode(' instead.'));

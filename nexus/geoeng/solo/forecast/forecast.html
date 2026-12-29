@@ -169,8 +169,6 @@
 
 <body>
 
-  <!-- Sound cue -->
-  <audio id="panel-sound" src="panel-open.mp3" preload="auto"></audio>
 
   <!-- Scrollable map -->
   <div id="map-container">
@@ -221,13 +219,10 @@
   const panel = document.getElementById("panel");
   const header = document.getElementById("panel-header");
   const closeBtn = document.getElementById("close-panel");
-  const sound = document.getElementById("panel-sound");
 
   header.addEventListener("click", () => {
     if (!panel.classList.contains("expanded")) {
       panel.classList.add("expanded");
-      sound.currentTime = 0;
-      sound.play();
     }
   });
 

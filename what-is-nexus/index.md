@@ -73,7 +73,7 @@ The educational focus is not "can you perform the maths?" so much as "can you us
 - **Maths and physics where the ship needs them.** Players work with real ideas from maths and physics, including flight practice built on thrust, coast and braking, with physics that behaves as it should.
 - **Confidence from doing the work.** The setting is calm and purposeful, including for SEN learners. Confidence grows from meaningful achievement, and from solving challenging problems together.
 
-A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared for later. It is not the current public offer.
+Cyber-security themes are part of how the ship's systems work, and a dedicated cyber-security mission is in development.
 
 ### Crew roles and different data
 
@@ -176,7 +176,7 @@ Cadet accounts are designed to be managed by a parent or guardian, or by a schoo
 
 ### Is there a cyber-security or ransomware mission?
 
-A cyber-security mission, including a ransomware scenario already used in club sessions, is being prepared for later. It is not the current public offer. The sessions you can enquire about now are facilitated crew missions on the present Nexus ship.
+Cyber-security themes are part of how the ship's systems work, and a dedicated cyber-security mission is in development. The sessions you can enquire about now are facilitated crew missions on the present Nexus ship.
 
 ## Links
 
