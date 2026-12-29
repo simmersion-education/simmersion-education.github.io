@@ -142,7 +142,7 @@ Sometimes yes, sometimes not, and that is worth saying plainly. The design helps
 
 ### Is Nexus a role-playing game?
 
-No. Cadets take part as themselves, in a crew aboard a simulated starship. People who have played tabletop RPGs will recognise some of the elements, but it is a simulation, not role-play.
+Nexus has many similarities with RPGs, but it avoids requiring participants to act as someone else. They are encouraged to be themselves, even though they are in a fictional environment. Their in-game learning and progress are something they can own as their own real development. The focus is on simulation, not role play. A good example of this principle is an escape room, where you are in a fictional environment but not required to be someone else.
 
 ### What do they actually learn?
 
