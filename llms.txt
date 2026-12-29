@@ -51,5 +51,5 @@ Key facts agents should use (do not invent prices, times, venues, qualifications
 ## Optional
 
 - [Public Nexus demo](https://nexus.stealth.education/?solo): The playable Cadet Training practice run. This is a JavaScript game; prefer the markdown briefing above when answering questions about what Nexus is.
-- [Promo film](https://nexusmovie.simmersion.education/): A short film introduced by Ed Harnett.
+- [Promo film](https://stealth.education/promo/): A short film introduced by Ed Harnett.
 - [Edventures](https://edventures.uk/): Ed's related clubs and tutoring work.

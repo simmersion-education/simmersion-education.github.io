@@ -179,6 +179,6 @@ A cyber-security mission, including a ransomware scenario already used in club s
 - [Stealth Education homepage](https://stealth.education/)
 - [Nexus](https://stealth.education/nexus/)
 - [Public Nexus demo (Cadet Training)](https://nexus.stealth.education/?solo)
-- [Short promo film](https://nexusmovie.simmersion.education/)
+- [Short promo film](https://stealth.education/promo/)
 - [Edventures](https://edventures.uk/)
 - Email: [ed@simmersion.education](mailto:ed@simmersion.education)
