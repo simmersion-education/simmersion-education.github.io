@@ -1,6 +1,6 @@
 # Stealth Education
 
-> Stealth Education™ is a small education organisation led by Ed Harnett, based in Kidlington, Oxfordshire, UK. It builds structured, immersive learning worlds. Its first world, Nexus, is a Director-led team game in which crews aged 12 and up crew a starship together and solve problems. Sessions run in person in and around Kidlington (the Director travels to venues) or online, for home-ed groups, SEN settings, schools and clubs.
+> Stealth Education™ is a small education organisation led by Ed Harnett, based near Oxford, in Oxfordshire, UK. It builds structured, immersive learning worlds. Its first world, Nexus, is a Director-led team game in which crews aged 12 and up crew a starship together and solve problems. Sessions run in person in Oxford, or at a venue anywhere in Oxfordshire (the Director travels to venues and can bring laptops; travel and providing laptops may add a small cost), or online, for home-ed groups, SEN settings, schools and clubs.
 
 Website: https://stealth.education/
 Contact: hello@stealth.education
@@ -14,7 +14,7 @@ Nexus trains decision making in a technical world. "Conquer difficulties, not pe
 - What players learn: computing, networking and cyber-security (how systems connect, how data flows between stations, and how to spot and fix faults), science and maths where the ship needs it, teamwork and communication, systems thinking, and decision-making.
 - Format: a trained Director leads every session. "Director" is the title of the person who leads the session; parents, schools and clubs may hear the role described as the host, and the Director hosts the session. About 90 minutes: briefing about 10 minutes, live mission about 60 minutes, debrief about 15 minutes. A crew is usually 4 to 6 players, or up to about 10 with the Director's own laptops.
 - Equipment: each player needs a laptop or desktop with a keyboard, not a phone or tablet. Chrome or Edge is best. For in-person sessions, the Director can bring about ten laptops, set up and ready.
-- Where: in person in and around Kidlington, Oxfordshire, near Oxford (the Director travels to homes, halls, schools and clubs), or online on a hosted video call for groups anywhere.
+- Where: in person in Oxford, or at your venue anywhere in Oxfordshire (the Director travels to homes, halls, schools and clubs and can bring laptops; travel and providing laptops may add a small cost), or online on a hosted video call for groups anywhere.
 - Who runs it: Ed Harnett leads Stealth Education and runs Nexus sessions himself as Director.
 - Status: Nexus is still in playtesting, so booked sessions are pilots. January 2027 pilots are being planned.
 - Solo practice: Cadet Training is a free solo practice run in the browser, a taster rather than the crew mission: https://nexus.stealth.education/?solo

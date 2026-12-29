@@ -2,7 +2,7 @@
 
 Nexus trains decision making in a technical world.
 
-Nexus is a team game in which crews aged 12 and up work together on starship missions, using computing, networking, cyber-security, science, teamwork and communication. A trained Director leads each session, in person in and around Kidlington, Oxfordshire, or online for groups anywhere.
+Nexus is a team game in which crews aged 12 and up work together on starship missions, using computing, networking, cyber-security, science, teamwork and communication. A trained Director leads each session, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere.
 
 > Conquer difficulties, not people. Problem-solving is the real battle.
 
@@ -14,11 +14,11 @@ Cadets take part as themselves, working together as the crew of a simulated star
 - Not ready to book? [Register interest](https://stealth.education/book-a-pilot/#register-interest)
 - Email: [hello@stealth.education](mailto:hello@stealth.education)
 
-## What Nexus is
+## What is Nexus?
 
 Nexus is the first learning world from Stealth Education, and the one you can try now. Crews move between the ship's decks, take on roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.
 
-Learning sits in the work of the ship, not as an exercise bolted on afterwards. To steer, repair and decide, cadets use real ideas from maths and physics, and they have to explain their thinking to one another. Shipmind, the ship's supportive AI, can help, but the crew still has to do the work.
+Learning is integral to the game, including technical and scientific challenges. The crew can work with AI as an enabler, but not to replace their thinking.
 
 If you have played tabletop RPGs, you will recognise some of the elements. Nexus is not role-play: it is a simulation.
 
@@ -48,7 +48,7 @@ An Operations Autron, a shipboard support unit.
 
 A Mozimum carrier and Mosquito xautrons.
 
-## Who it is for
+## Who is it for?
 
 Nexus is for **ages 12 and up** as a guide. It is used with home-educating families and home-ed groups, SEN settings, schools and clubs, and with adults and teams. A family, teacher, club leader or team can try a session, in person in Oxfordshire or online from anywhere, and see whether it fits before you commit to anything more.
 
@@ -61,7 +61,7 @@ A GCSE-level tier for schools is being considered. That is not an offer yet, and
 
 ## What you learn
 
-> In a world where AI does the calculating, Nexus trains the judgement.
+> In a world where people offload work to AI, Nexus encourages agency and real systems thinking.
 
 The educational focus is not "can you perform the maths?" so much as "can you use information to make a good decision?" Crews spend more time interpreting data than calculating it. Information is not the answer. Information is the beginning of the investigation.
 
@@ -93,7 +93,7 @@ A typical facilitated session is a crew of four (Command, Engineering, Security 
 
 ## How a session runs
 
-Nexus is a team game played in a group, either in person in and around Kidlington, Oxfordshire (the Director travels to your venue) or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. For in-person sessions, the Director can bring about ten of his own laptops, set up and ready. See [what a pilot session looks like](https://stealth.education/pilot-session/). Email hello@stealth.education for the practical details.
+Nexus is a team game played in a group, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. For in-person sessions, the Director can bring about ten of his own laptops, set up and ready. See [what a pilot session looks like](https://stealth.education/pilot-session/). Email hello@stealth.education for the practical details.
 
 The shape is simple and predictable: a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director.
 
@@ -116,7 +116,7 @@ Nexus is still in playtesting, so this is a pilot. Book at https://stealth.educa
 
 Stealth Education builds immersive learning worlds: structured places to explore, decide and learn through action, rather than lessons or worksheets. Nexus is the first, and the one you can try now. Others are on the way.
 
-Ed Harnett leads Stealth Education, and is based in Kidlington, Oxfordshire. He has taught music, science and computer science at secondary school, and tutors a diverse range of students. He holds a Masters in Meteorology and a PGCE. He hosts Nexus sessions himself as Director. Clubs and tutoring with [Edventures](https://edventures.uk/) continue alongside this work.
+Ed Harnett leads Stealth Education, and is based near Oxford, in Oxfordshire. He has taught music, science and computer science at secondary school, and tutors a diverse range of students. He holds a Masters in Meteorology and a PGCE. He hosts Nexus sessions himself as Director. Clubs and tutoring with [Edventures](https://edventures.uk/) continue alongside this work.
 
 ## Questions people often ask
 
@@ -150,7 +150,7 @@ Crews practise computing, networking and cyber-security (how systems connect, ho
 
 ### How does a session run? Is it online or in person?
 
-Nexus is a team game played in a group, either in person in and around Kidlington, Oxfordshire (the Director travels to your venue) or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet; for in-person sessions the Director can bring about ten laptops. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Email hello@stealth.education for the practical details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
+Nexus is a team game played in a group, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet; for in-person sessions the Director can bring about ten laptops. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Email hello@stealth.education for the practical details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
 
 ### What is Cadet Training?
 
@@ -166,7 +166,7 @@ A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger gro
 
 ### Are you based in Oxford or Oxfordshire?
 
-Stealth Education is led by Ed Harnett and is based in Kidlington, Oxfordshire, near Oxford, United Kingdom. The Director leads every session, either in person in and around Kidlington and travelling to venues, or online for groups anywhere. Email hello@stealth.education for the practical details.
+Stealth Education is led by Ed Harnett and is based near Oxford, in Oxfordshire, United Kingdom. The Director leads every session, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere. Email hello@stealth.education for the practical details.
 
 ### How is data looked after?
 
