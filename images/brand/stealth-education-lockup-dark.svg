@@ -15,5 +15,5 @@
   <polygon points="478.0,324.0 234.0,405.0 213.0,453.0 472.0,331.0" fill="#D5E0EC" />
   <polygon points="522.0,324.0 766.0,405.0 787.0,453.0 528.0,331.0" fill="#D5E0EC" />
   <text x="500" y="558" text-anchor="middle" font-family="DejaVu Sans, Helvetica Neue, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="18" fill="#F8FAFC">STEALTH</text>
-  <text x="500" y="616" text-anchor="middle" font-family="DejaVu Sans, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="400" letter-spacing="13" fill="#94A3B8">EDUCATION</text>
+  <text x="506.5" y="630" text-anchor="middle" font-family="DejaVu Sans, Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="400" letter-spacing="13" fill="#94A3B8">EDUCATION</text>
 </svg>
