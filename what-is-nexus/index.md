@@ -2,14 +2,14 @@
 
 Nexus trains decision making in a technical world.
 
-Nexus is a team game in which crews aged 12 and up work together on starship missions, using computing, networking, cyber-security, science, teamwork and communication. A trained Director leads each session, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere.
+Nexus is a team game in which crews aged 12 and up work together on starship missions, using computing, networking, cyber-security, science, teamwork and communication. A trained Director leads each session, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; in-person sessions cost more and are priced by arrangement), or online for groups anywhere.
 
 > Conquer difficulties, not people. Problem-solving is the real battle.
 
 Cadets take part as themselves, working together as the crew of a simulated starship, not as made-up characters. It is a mission with a clear shape, not a worksheet and not a role-playing game. The game engine supports the mission; it does not replace the human guide.
 
 - Try the free practice run: [Cadet Training on the public demo](https://nexus.stealth.education/?solo)
-- Book a pilot session: [Book a Nexus pilot session](https://stealth.education/book-a-pilot/) (£22 per player, or £80 for a crew of four)
+- Book a pilot session: [Book a Nexus pilot session](https://stealth.education/book-a-pilot/) (online sessions only: £22 per player, or £80 for a crew of four; in-person sessions cost more and are priced by arrangement)
 - See what a session involves: [how a pilot session runs](https://stealth.education/book-a-pilot/#session), on the booking page
 - Not ready to book? [Register interest](https://stealth.education/book-a-pilot/#register-interest)
 - Email: [hello@stealth.education](mailto:hello@stealth.education)
@@ -93,7 +93,7 @@ A typical facilitated session is a crew of four (Command, Engineering, Security 
 
 ## How a session runs
 
-Nexus is a team game played in a group, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. For in-person sessions, the Director can bring about ten of his own laptops, set up and ready. For the full timeline, what the Director brings and what a venue needs, see [Book a pilot](https://stealth.education/book-a-pilot/#session). Email hello@stealth.education for the practical details.
+Nexus is a team game played in a group, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; in-person sessions cost more and are priced by arrangement), or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet. For in-person sessions, the Director can bring about ten of his own laptops, set up and ready. For the full timeline, what the Director brings and what a venue needs, see [Book a pilot](https://stealth.education/book-a-pilot/#session). Email hello@stealth.education for the practical details.
 
 The shape is simple and predictable: a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director.
 
@@ -110,7 +110,7 @@ Earlier prototypes, kept for reference: [GeoEngineering Forecast Room (solo)](ht
 
 ## Price, times and place
 
-A pilot session is £22 per player, or £80 for a crew of four, and lasts about 90 minutes. A typical crew is four players, and with Ed's own laptops a group can be up to about 10. Larger groups and travel are quoted separately. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
+A pilot session lasts about 90 minutes. Online sessions only: **£22 per player**, or **£80 for a crew of four**. A typical crew is four players, and with Ed's own laptops a group can be up to about 10. Larger online groups are quoted separately. In-person sessions cost more and are priced by arrangement, depending on the venue, laptops and food. For an online session, you can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
 
 These sessions are pilots, and your feedback helps us keep improving Nexus. Book at https://stealth.education/book-a-pilot/ or email hello@stealth.education. You can try free solo Cadet Training first at https://nexus.stealth.education/?solo.
 
@@ -152,7 +152,7 @@ Crews practise computing, networking and cyber-security (how systems connect, ho
 
 ### How does a session run? Is it online or in person?
 
-Nexus is a team game played in a group, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet; for in-person sessions the Director can bring about ten laptops. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Email hello@stealth.education for the practical details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
+Nexus is a team game played in a group, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; in-person sessions cost more and are priced by arrangement), or online for groups anywhere. A trained Director leads every session. Each player needs a laptop or desktop with a keyboard, not a phone or tablet; for in-person sessions the Director can bring about ten laptops. The shape is a brief, a problem to work through, and a short debrief. A typical crew is four players plus the Director. Email hello@stealth.education for the practical details. Nexus clubs in Oxfordshire, through Edventures, are being planned; they are not a current public club offer.
 
 ### What is Cadet Training?
 
@@ -164,11 +164,11 @@ Schools, small SEN groups, alternative provision and tutors can already enquire 
 
 ### How much does it cost, and how do I book?
 
-A Nexus pilot session is £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. Book at https://stealth.education/book-a-pilot/. You can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email hello@stealth.education. Not ready to book yet? [Register interest](https://stealth.education/book-a-pilot/#register-interest) and Ed will let you know about upcoming pilots and new dates. To see how a session runs, read [what a pilot session looks like](https://stealth.education/book-a-pilot/#session) on the booking page.
+Online sessions only: a Nexus pilot session is £22 per player, or £80 for a crew of four. Larger online groups are quoted separately. In-person sessions cost more and are priced by arrangement, depending on the venue, laptops and food. Book at https://stealth.education/book-a-pilot/. For an online session, you can pay by card from that page, or by invoice or bank transfer once a date is agreed. The form itself does not take a payment. You can also email hello@stealth.education. Not ready to book yet? [Register interest](https://stealth.education/book-a-pilot/#register-interest) and Ed will let you know about upcoming pilots and new dates. To see how a session runs, read [what a pilot session looks like](https://stealth.education/book-a-pilot/#session) on the booking page.
 
 ### Are you based in Oxford or Oxfordshire?
 
-Stealth Education is led by Ed Harnett and is based near Oxford, in Oxfordshire, United Kingdom. The Director leads every session, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; travel and providing laptops may add a small cost), or online for groups anywhere. Email hello@stealth.education for the practical details.
+Stealth Education is led by Ed Harnett and is based near Oxford, in Oxfordshire, United Kingdom. The Director leads every session, in person in Oxford, or at your venue anywhere in Oxfordshire (we can bring laptops; in-person sessions cost more and are priced by arrangement), or online for groups anywhere. Email hello@stealth.education for the practical details.
 
 ### How is data looked after?
 

@@ -1,6 +1,6 @@
 # Stealth Education
 
-> Stealth Education™ is a small education organisation led by Ed Harnett, based near Oxford, in Oxfordshire, UK. It builds structured, immersive learning worlds. Its first world, Nexus, is a Director-led team game in which crews aged 12 and up crew a starship together and solve problems. Sessions run in person in Oxford, or at a venue anywhere in Oxfordshire (the Director travels to venues and can bring laptops; travel and providing laptops may add a small cost), or online, for home-ed groups, SEN settings, schools and clubs.
+> Stealth Education™ is a small education organisation led by Ed Harnett, based near Oxford, in Oxfordshire, UK. It builds structured, immersive learning worlds. Its first world, Nexus, is a Director-led team game in which crews aged 12 and up crew a starship together and solve problems. Sessions run in person in Oxford, or at a venue anywhere in Oxfordshire (the Director travels to venues and can bring laptops; in-person sessions cost more and are priced by arrangement), or online, for home-ed groups, SEN settings, schools and clubs.
 
 Website: https://stealth.education/
 Contact: hello@stealth.education
@@ -14,14 +14,14 @@ Nexus trains decision making in a technical world. "Conquer difficulties, not pe
 - What players learn: computing, networking and cyber-security (how systems connect, how data flows between stations, and how to spot and fix faults), science and maths where the ship needs it, teamwork and communication, systems thinking, and decision-making.
 - Format: a trained Director leads every session. "Director" is the title of the person who leads the session; parents, schools and clubs may hear the role described as the host, and the Director hosts the session. About 90 minutes: briefing about 10 minutes, live mission about 60 minutes, debrief about 15 minutes. A crew is usually 4 to 6 players, or up to about 10 with the Director's own laptops.
 - Equipment: each player needs a laptop or desktop with a keyboard, not a phone or tablet. Chrome or Edge is best. For in-person sessions, the Director can bring about ten laptops, set up and ready.
-- Where: in person in Oxford, or at your venue anywhere in Oxfordshire (the Director travels to homes, halls, schools and clubs and can bring laptops; travel and providing laptops may add a small cost), or online on a hosted video call for groups anywhere.
+- Where: in person in Oxford, or at your venue anywhere in Oxfordshire (the Director travels to homes, halls, schools and clubs and can bring laptops; in-person sessions cost more and are priced by arrangement), or online on a hosted video call for groups anywhere.
 - Who runs it: Ed Harnett leads Stealth Education and runs Nexus sessions himself as Director.
 - Status: Nexus is ready to play. Booked crew sessions are pilots. January 2027 pilots are being planned.
 - Solo practice: Cadet Training is a free solo practice run in the browser, a taster rather than the crew mission: https://nexus.stealth.education/?solo
 
 ## Price
 
-The pilot price, as published on the booking page: £22 per player, or £80 for a crew of four. Larger groups and travel are quoted separately. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
+The pilot price, as published on the booking page, for online sessions only: £22 per player, or £80 for a crew of four. Larger online groups are quoted separately. In-person sessions cost more and are priced by arrangement, depending on the venue, laptops and food. For an online session, you can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
 
 ## How to book or register interest
 
@@ -46,7 +46,7 @@ Safeguarding and practical details are agreed with the parent, group, school or 
 - [What is Nexus? (plain text)](https://stealth.education/what-is-nexus/index.md): the plain-language briefing for parents, teachers and AI assistants. Preferred source for describing Nexus.
 - [What is Nexus?](https://stealth.education/what-is-nexus/): the same briefing as a web page.
 - [Stealth Education home](https://stealth.education/): the front door, with a short film and links to book or register interest.
-- [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): the single booking page, with price, the session timeline, what the Director brings, what a venue needs, safeguarding, card payment links, the booking request form and the register-interest form.
+- [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): the single booking page, with price, the session timeline, what the Director brings, what a venue needs, safeguarding, card payment links for online sessions, the booking request form and the register-interest form.
 - [All worlds](https://stealth.education/worlds/): Nexus, BasketBrain, Envoy and later ideas.
 - [BasketBrain](https://stealth.education/basketbrain/): the retail workshop prototype.
 - [Envoy](https://stealth.education/envoy/): the diplomacy salon, in person (no tech needed), with online sessions on request.
