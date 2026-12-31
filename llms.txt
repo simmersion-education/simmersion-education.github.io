@@ -37,7 +37,7 @@ Safeguarding and practical details are agreed with the parent, group, school or 
 ## Other Stealth Education worlds
 
 - BasketBrain: a facilitated retail workshop prototype. Learners run a supermarket shift hour by hour, balancing queues, staffing, stock and waste, then an honest debrief names the cause. It uses the plain retail terms "control vs chaos" and "shrinkage". In playtesting, not publicly released, no public price.
-- Envoy: social skills without social media, a Regency-era diplomacy role-play run as a facilitated salon, ready to play in person (no tech needed) or online.
+- Envoy: social skills without social media, a Regency-era diplomacy role-play run as a facilitated salon, ready to play in person (no tech needed). Online sessions on request: get in touch at hello@stealth.education.
 - Testament, MeteoMastery, AirHead, Vector and FrontDoor: early prototypes or ideas for later.
 - Edventures (https://edventures.uk/) is Ed Harnett's related clubs and tutoring work.
 
@@ -49,7 +49,7 @@ Safeguarding and practical details are agreed with the parent, group, school or 
 - [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): the single booking page, with price, the session timeline, what the Director brings, what a venue needs, safeguarding, card payment links, the booking request form and the register-interest form.
 - [All worlds](https://stealth.education/worlds/): Nexus, BasketBrain, Envoy and later ideas.
 - [BasketBrain](https://stealth.education/basketbrain/): the retail workshop prototype.
-- [Envoy](https://stealth.education/envoy/): the diplomacy salon, in person or online.
+- [Envoy](https://stealth.education/envoy/): the diplomacy salon, in person (no tech needed), with online sessions on request.
 - [Promo film](https://stealth.education/promo/): a short film introduced by Ed Harnett.
 - [Conversation Practice](https://stealth.education/conversation-practice/): a calm, 60-second taster with three everyday scenarios and gentle feedback.
 - [Asteroid Targeting Taster](https://stealth.education/targeting-taster/): a two-minute browser taster about heading and launch timing.
