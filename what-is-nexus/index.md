@@ -16,13 +16,13 @@ Cadets take part as themselves, working together as the crew of a simulated star
 
 ## What is Nexus?
 
-Nexus is the first learning world from Stealth Education, and the one you can try now. Crews move between the ship's decks, take on roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.
+Nexus is the first learning world from Stealth Education, and it is ready to play now. Crews move between the ship's decks, take on roles, and work together on problems that need careful thinking: a coolant leak, a systems fault, a plan that has to hold under pressure.
 
 Learning is integral to the game, including technical and scientific challenges. The crew can work with AI as an enabler, but not to replace their thinking.
 
 If you have played tabletop RPGs, you will recognise some of the elements. In Nexus, however, players focus on problem solving and authentic communication, not behaving as a fantasy character: being yourself in a simulated world, rather than role play.
 
-Nexus is currently in demo and playtesting. You can try the public demo in a browser today. Crew sessions are early pilots, and we agree a date with you.
+Nexus is ready to play. You can try the public demo in a browser today. Crew sessions are early pilots, and we agree a date with you.
 
 ## Crew, suits and Autrons
 
@@ -112,11 +112,11 @@ Earlier prototypes, kept for reference: [GeoEngineering Forecast Room (solo)](ht
 
 A pilot session is £22 per player, or £80 for a crew of four, and lasts about 90 minutes. A typical crew is four players, and with Ed's own laptops a group can be up to about 10. Larger groups and travel are quoted separately. You can pay by card from the booking page, or by invoice or bank transfer once a date is agreed. The booking form itself does not take a payment.
 
-Nexus is still in playtesting, so this is a pilot. Book at https://stealth.education/book-a-pilot/ or email hello@stealth.education. You can try free solo Cadet Training first at https://nexus.stealth.education/?solo.
+These sessions are pilots, and your feedback helps us keep improving Nexus. Book at https://stealth.education/book-a-pilot/ or email hello@stealth.education. You can try free solo Cadet Training first at https://nexus.stealth.education/?solo.
 
 ## About Stealth Education
 
-Stealth Education builds immersive learning worlds: structured places to explore, decide and learn through action, rather than lessons or worksheets. Nexus is the first, and the one you can try now. Others are on the way.
+Stealth Education builds immersive learning worlds: structured places to explore, decide and learn through action, rather than lessons or worksheets. Nexus was the first, and Nexus and Envoy are both ready to play now. More worlds are on the way.
 
 Ed Harnett leads Stealth Education, and is based near Oxford, in Oxfordshire. He has taught music, science and computer science at secondary school, and tutors a diverse range of students. He holds a Masters in Meteorology and a PGCE. He hosts Nexus sessions himself as Director. Clubs and tutoring with [Edventures](https://edventures.uk/) continue alongside this work.
 

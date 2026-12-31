@@ -16,7 +16,7 @@ Nexus trains decision making in a technical world. "Conquer difficulties, not pe
 - Equipment: each player needs a laptop or desktop with a keyboard, not a phone or tablet. Chrome or Edge is best. For in-person sessions, the Director can bring about ten laptops, set up and ready.
 - Where: in person in Oxford, or at your venue anywhere in Oxfordshire (the Director travels to homes, halls, schools and clubs and can bring laptops; travel and providing laptops may add a small cost), or online on a hosted video call for groups anywhere.
 - Who runs it: Ed Harnett leads Stealth Education and runs Nexus sessions himself as Director.
-- Status: Nexus is still in playtesting, so booked sessions are pilots. January 2027 pilots are being planned.
+- Status: Nexus is ready to play. Booked crew sessions are pilots. January 2027 pilots are being planned.
 - Solo practice: Cadet Training is a free solo practice run in the browser, a taster rather than the crew mission: https://nexus.stealth.education/?solo
 
 ## Price
@@ -37,7 +37,7 @@ Safeguarding and practical details are agreed with the parent, group, school or 
 ## Other Stealth Education worlds
 
 - BasketBrain: a facilitated retail workshop prototype. Learners run a supermarket shift hour by hour, balancing queues, staffing, stock and waste, then an honest debrief names the cause. It uses the plain retail terms "control vs chaos" and "shrinkage". In playtesting, not publicly released, no public price.
-- Envoy: social skills without social media, a Regency-era diplomacy role-play run as a facilitated salon, in person.
+- Envoy: social skills without social media, a Regency-era diplomacy role-play run as a facilitated salon, ready to play in person (no tech needed) or online.
 - Testament, MeteoMastery, AirHead, Vector and FrontDoor: early prototypes or ideas for later.
 - Edventures (https://edventures.uk/) is Ed Harnett's related clubs and tutoring work.
 
@@ -49,7 +49,7 @@ Safeguarding and practical details are agreed with the parent, group, school or 
 - [Book a Nexus pilot session](https://stealth.education/book-a-pilot/): the single booking page, with price, the session timeline, what the Director brings, what a venue needs, safeguarding, card payment links, the booking request form and the register-interest form.
 - [All worlds](https://stealth.education/worlds/): Nexus, BasketBrain, Envoy and later ideas.
 - [BasketBrain](https://stealth.education/basketbrain/): the retail workshop prototype.
-- [Envoy](https://stealth.education/envoy/): the in-person diplomacy salon.
+- [Envoy](https://stealth.education/envoy/): the diplomacy salon, in person or online.
 - [Promo film](https://stealth.education/promo/): a short film introduced by Ed Harnett.
 - [Conversation Practice](https://stealth.education/conversation-practice/): a calm, 60-second taster with three everyday scenarios and gentle feedback.
 - [Asteroid Targeting Taster](https://stealth.education/targeting-taster/): a two-minute browser taster about heading and launch timing.
